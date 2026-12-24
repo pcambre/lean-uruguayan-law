@@ -1,0 +1,15 @@
+{
+  "phase": 4,
+  "judged_at": "2026-12-15",
+  "total_faults_in_list": 35,
+  "sampled_n": 35,
+  "is_full_census": true,
+  "by_category": {
+    "extraction_fp": 0,
+    "genuine_missing": 2,
+    "pre_amendment_historical": 16,
+    "repealing_or_amending": 0,
+    "source_artifact": 17
+  },
+  "extraction_fp_pct": 0.0
+}

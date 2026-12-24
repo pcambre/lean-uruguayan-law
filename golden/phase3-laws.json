@@ -1,0 +1,342 @@
+{
+  "description": "Hand-verified Phase 3 golden corpus covering IMPO notasDelArticulo separation (M-02), Code enactment aliases (M-10), Track A Roman-range links, Ley 20.130 Título VII, and Ley 18.387 semicolon-grouped external code derogations.",
+  "phase": 3,
+  "norms": {
+    "leyes/20212-2023": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "453",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "578",
+          "live": true
+        }
+      ]
+    },
+    "leyes/20130-2023": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "10",
+          "live": true
+        },
+        {
+          "kind": "articulo",
+          "nr": "141",
+          "live": true
+        }
+      ]
+    },
+    "leyes/17016-1998": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "5",
+          "live": true
+        }
+      ]
+    },
+    "decretos-ley/14294-1974": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "capitulo",
+          "nr": "IX",
+          "live": true
+        },
+        {
+          "kind": "capitulo",
+          "nr": "XIII",
+          "live": true
+        }
+      ]
+    },
+    "decretos-ley/15605-1984": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "capitulo",
+          "nr": "V",
+          "live": true
+        },
+        {
+          "kind": "articulo",
+          "nr": "6",
+          "live": true,
+          "track_b_external": [
+            ["codigo-comercio/817-1865", "articulo", "1732"]
+          ]
+        }
+      ]
+    },
+    "leyes/11029-1948": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "capitulo",
+          "nr": "VI",
+          "live": true
+        },
+        {
+          "kind": "capitulo",
+          "nr": "XVII",
+          "live": true
+        }
+      ]
+    },
+    "leyes/18387-2008": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "154",
+          "live": true,
+          "track_b_internal": [["articulo", "153"]]
+        }
+      ]
+    },
+    "leyes/17835-2004": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "expected_url_aliases": {
+        "articulo:9_-12": "articulo:9"
+      },
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "9",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "10",
+          "live": true,
+          "track_a_internal": [["articulo", "9_-12"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "11",
+          "live": true,
+          "track_a_internal": [["articulo", "9_-12"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "12",
+          "live": true,
+          "track_a_internal": [["articulo", "9_-12"]]
+        }
+      ]
+    },
+    "leyes/16226-1991": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "410",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [],
+          "track_b_out_of_scope": [
+            ["tocaf-historical", "articulo", "91"],
+            ["tocaf-historical", "articulo", "109"]
+          ]
+        }
+      ]
+    },
+    "leyes/10757-1946": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "2",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["leyes/10050-1941", "articulo", "78"],
+            ["leyes/10050-1941", "articulo", "113"],
+            ["leyes/10050-1941", "articulo", "144"],
+            ["leyes/10050-1941", "articulo", "177"]
+          ]
+        }
+      ]
+    },
+    "leyes/9515-1935": {
+      "comment": "P1 año por cita: notas re-redactan otros numerales (24, 2019); la Constitución citada en los numerales 4 y 5 es la de 1934, no la de 1967.",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "35",
+          "live": true,
+          "track_b_internal": [
+            ["articulo", "19"],
+            ["seccion", "VII"]
+          ],
+          "track_b_external": [],
+          "track_b_out_of_scope": [
+            ["constitucion-historical", "articulo", "57"],
+            ["constitucion-historical", "articulo", "254"],
+            ["constitucion-historical", "articulo", "255"],
+            ["constitucion-historical", "articulo", "190"]
+          ]
+        }
+      ]
+    },
+    "leyes/13892-1970": {
+      "comment": "P1: solo cuenta el año pegado a la mención vinculada; 'Código Rural de 1875' más adelante no vuelve histórica la cita a la Ley 10.024 (Código Rural).",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "472",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["codigo-rural/10024-1941", "articulo", "73"]
+          ],
+          "track_b_out_of_scope": [
+            ["codigo-rural-historical", "articulo", "420"],
+            ["<anaphoric>", "articulo", "290"]
+          ]
+        }
+      ]
+    },
+    "leyes/12802-1960": {
+      "comment": "P1: un inciso final reformado en 1972 no se puede ubicar en el texto colapsado; la versión aplicable queda incierta en vez de vincular a la Constitución de 1967.",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "134",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [],
+          "track_b_out_of_scope": [
+            ["constitucion-version-uncertain", "articulo", "69"]
+          ]
+        }
+      ]
+    },
+    "leyes/19824-2019": {
+      "comment": "P2: secArticulo compuesto BIS-A. Cuatro claves distintas (26, 26-BIS, 26-BIS-A, 26-TER); la URL 26_BIS-A de la Ley 20.212 art. 601 apunta a 26-BIS-A.",
+      "expected_zero_diagnostics": ["duplicate_keys", "range_unparsed"],
+      "checked_nodes": [
+        {"kind": "articulo", "nr": "26", "live": true},
+        {"kind": "articulo", "nr": "26-BIS", "live": true},
+        {"kind": "articulo", "nr": "26-BIS-A", "live": true},
+        {"kind": "articulo", "nr": "26-TER", "live": true}
+      ]
+    },
+    "leyes/13032-1961": {
+      "comment": "Ley 10.757 = Ley Orgánica Militar en la redacción de 1946: sus artículos inexistentes (307-309, 15) se buscan en la Ley 10.050 que re-redactó.",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "400",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["leyes/10050-1941", "articulo", "307"],
+            ["leyes/10050-1941", "articulo", "308"],
+            ["leyes/10050-1941", "articulo", "309"]
+          ],
+          "track_b_out_of_scope": []
+        },
+        {
+          "kind": "articulo",
+          "nr": "401",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["leyes/10050-1941", "articulo", "15"]
+          ],
+          "track_b_out_of_scope": []
+        }
+      ]
+    },
+    "leyes/18590-2009": {
+      "comment": "Ley modificativa corta del CNA: 'artículo 134' sin norma es el del Código de la Niñez y la Adolescencia que re-redactó.",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "4",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["codigo-ninez-adolescencia/17823-2004", "articulo", "133"],
+            ["codigo-ninez-adolescencia/17823-2004", "articulo", "134"]
+          ],
+          "track_b_out_of_scope": []
+        }
+      ]
+    },
+    "leyes/20531-2026": {
+      "comment": "Título en mayúsculas tras la división: \"Capítulo IV - DE LAS FALTAS ... del Código Penal\" es del Código Penal.",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "106",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["codigo-penal/9155-1933", "articulo", "365-BIS"],
+            ["codigo-penal/9155-1933", "capitulo", "IV"]
+          ],
+          "track_b_out_of_scope": []
+        }
+      ]
+    }
+  }
+}

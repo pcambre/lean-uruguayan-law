@@ -1,0 +1,307 @@
+{
+  "seed": 20261217,
+  "judged_at": "2026-12-17",
+  "notes": "Stratified sample (30 internal + 30 external_in_scope) over the 3,648-norm Phase 4 corpus. 6 verdicts carried over by exact identity from cut-30e4321-1685; 54 new rows audited. 1 FP (S047: Ley 13.640 art. 355 misbinds Ley 12.464 art. 77 as internal).",
+  "verdicts": {
+    "S001": {
+      "identity": "b3871a364c16fd9411f0",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/14-2019 art. 1 hacia leyes/19367-2015 articulo 5. Fragmento: de la República y por el artículo 5° de la Ley N° 19.367 de 31 de diciembre de 20"
+    },
+    "S002": {
+      "identity": "5f214d8becfbcf02c927",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/18719-2010 art. 55 hacia leyes/17556-2002 articulo 38. Fragmento: régimen previsto en los artículos 30 a 43 de la Ley N° 17.556, de 18 de setiembre de 2"
+    },
+    "S003": {
+      "identity": "ac1b94fa585cce03068c",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/13738-1969 art. 14 hacia leyes/13659-1968 articulo 76. Fragmento: ipal a que se refiere el artículo 76 de la ley N° 13.659, de 2 de junio de 1968,"
+    },
+    "S004": {
+      "identity": "c7c1e8424766a4db95f3",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/16002-1988 art. 104 hacia decretos-ley/14985-1979 articulo 48. Fragmento: n Central, creado por el artículo 48 del decreto-ley 14.985, de 28 de diciembre d"
+    },
+    "S005": {
+      "identity": "f378e81d5b12200ded32",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos-ley/14950-1979 art. 3 hacia codigo-tributario/14306-1974 articulo 34. Fragmento: las disposiciones de los artículos 32, 33 y 34 del Código Tributario."
+    },
+    "S006": {
+      "identity": "ac7f40a2173c4bb84def",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/12804-1960 art. 310 hacia leyes/10589-1944 articulo 6. Fragmento: cido en el inciso 4° del artículo 6° de la ley número 10.589, de 23 de diciembre"
+    },
+    "S007": {
+      "identity": "024a31804bb8444a3dde",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/15851-1986 art. 40 hacia leyes/15809-1986 articulo 188. Fragmento: ional, autorizada por el artículo 188 de la ley 15.809, de 8 de abril de 1986, así"
+    },
+    "S008": {
+      "identity": "b4d49a7a40e9aad0f359",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/325-1984 art. 28 hacia decretos-ley/15514-1983 articulo 75. Fragmento: cancelación (ley 15.514, artículo 75)."
+    },
+    "S009": {
+      "identity": "9eb43378a38668076684",
+      "verdict": "tp",
+      "note": "Cita verificada en tocaf2012/150-2012 art. 177 hacia leyes/16134-1990 articulo 100. Fragmento: as o, en su caso, por el artículo 100 de la Ley N° 16.134, de 24 de setiembre de 1"
+    },
+    "S010": {
+      "identity": "b760daf8cefe42c959ee",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos-ley/14219-1974 art. 85 hacia leyes/13659-1968 articulo 29. Fragmento: sto en el numeral 4º del artículo 29 de la ley 13.659 de 2 de junio de 1968 o num"
+    },
+    "S011": {
+      "identity": "6a6eb564317d74b2e358",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/13695-1968 art. 21 hacia codigo-civil/16603-1994 articulo 1404. Fragmento: en su defecto regirá el artículo 1.404 del Código Civil. Sin embargo, cuando en la"
+    },
+    "S012": {
+      "identity": "c8461183a25c5a55df6b",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos-ley/14411-1975 art. 21 hacia leyes/12997-1961 articulo 88. Fragmento: curso establecido en los artículos 87 y 88 de la ley 12.997, de 28 de noviembre de 1961"
+    },
+    "S013": {
+      "identity": "4647299297813a71da11",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/110-1997 art. 2 hacia codigo-rural/10024-1941 articulo 221. Fragmento: a de la ectoparasitosis (Art. 221 del Código Rural)."
+    },
+    "S014": {
+      "identity": "919f5d5ccac9425d1a48",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/15767-1985 art. 41 hacia decretos-ley/14985-1979 articulo 60. Fragmento: Derógase el artículo 60 del decreto-ley 14.985, de 28 de diciembre d"
+    },
+    "S015": {
+      "identity": "b286b8afe7acebceeaf3",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/17930-2005 art. 474 hacia leyes/17296-2001 articulo 602. Fragmento: Deróganse los artículos 602 y 604 de la Ley Nº 17.296, de 21 de febrero de 200"
+    },
+    "S016": {
+      "identity": "07c1435127e62e795431",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/15903-1987 art. 592 hacia leyes/14057-1972 articulo 15. Fragmento: de 6 de febrero de 1968; artículos 14 y 15 de la ley 14.057, de 3 de febrero de 1972; ú"
+    },
+    "S017": {
+      "identity": "0efbe09ba0b6f7aa0bf9",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/18172-2007 art. 69 hacia leyes/17296-2001 articulo 106. Fragmento: partidas previstas en el artículo 106 de la Ley Nº 17.296, de 21 de febrero de 200"
+    },
+    "S018": {
+      "identity": "67b9b93bb2b95dee94ec",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/18387-2008 art. 256 hacia codigo-comercio/817-1865 articulo 1638. Fragmento: ntivo y de las Quiebras, artículos 1523 a 1781, inclusive, el Título XIX, de las Moratorias"
+    },
+    "S019": {
+      "identity": "66a27a7c390893651ea0",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/10793-1946 art. 29 hacia codigo-civil/16603-1994 articulo 1536. Fragmento: a forma permitida por el artículo 1536 del Código Civil, la nueva obligación conser"
+    },
+    "S020": {
+      "identity": "3a0244b0204c48f5bcf7",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/18131-2007 art. 2 hacia leyes/16713-1995 articulo 186. Fragmento: de junio de 1988, por el artículo 186 de la Ley Nº 16.713, de 3 de setiembre de 19"
+    },
+    "S021": {
+      "identity": "792d7562a936ae4933df",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/52-1975 art. 95 hacia decretos-ley/14252-1974 articulo 350. Fragmento: da en el apartado c) del artículo 350 de la ley que se reglamenta, deberán solicit"
+    },
+    "S022": {
+      "identity": "222c25f7a57e7addaaf9",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/20212-2023 art. 312 hacia leyes/13318-1964 articulo 54. Fragmento: la redacción dada por el artículo 54 de la Ley N° 13.318, de 28 de diciembre de 1"
+    },
+    "S023": {
+      "identity": "74d8c205eac25b82ba03",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/20446-2025 art. 382 hacia leyes/16170-1990 articulo 650. Fragmento: régimen dispuesto por el artículo 650 de la Ley N° 16.170, de 28 de diciembre de 1"
+    },
+    "S024": {
+      "identity": "064a4e56f6fff08cd1e5",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/195-2022 art. 4 hacia leyes/18719-2010 articulo 56. Fragmento: administración superior (artículo 56), adscriptos al cargo de Ministro (artículo"
+    },
+    "S025": {
+      "identity": "751cf8f91cf108899ee1",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/15913-1987 art. 8 hacia leyes/13349-1965 articulo 79. Fragmento: u redacción dada por los artículos 79 de la ley 13.349, de 29 de julio de 1965 y 6"
+    },
+    "S026": {
+      "identity": "d83856f6cb9fab36fa95",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/16871-1997 art. 14 hacia leyes/10751-1946 articulo 22. Fragmento: y destrucción según los artículos 22 y 23 de la Ley Nº 10.751, de 25 de junio de 1946,"
+    },
+    "S027": {
+      "identity": "574030763e34f23a44fa",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 260 de leyes/13737-1969, que existe. Cita: \"erógase el inciso 1º del artículo 260 de la ley 13.737, de 9 de enero de 1969. A p\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S028": {
+      "identity": "fca0ace581e48849e619",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/69-2024 art. 2 hacia leyes/15921-1987 articulo 14-TER. Fragmento: iones establecidas en el artículo 14 ter de la Ley N° 15.921, de 17 de diciembre de 1"
+    },
+    "S029": {
+      "identity": "305bd98bda52cfd6f946",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/578-1993 art. 13 hacia leyes/16339-1992 articulo 8. Fragmento: la mencionada Dirección (Art. 8 de la ley Nº 16.339). Dentro de las cuarenta"
+    },
+    "S030": {
+      "identity": "78798a983357380fa60e",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/346-2014 art. 23 hacia leyes/18930-2012 articulo 8. Fragmento: ación del literal A) del artículo 8° de la Ley N° 18.930, de 17 de julio de 2012."
+    },
+    "S031": {
+      "identity": "5e507ba6859eb6e75897",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos-ley/14650-1977 art. 27 hacia decretos-ley/14650-1977 articulo 17. Fragmento: volución o de acuerdo al artículo 17º de esta ley. (*)"
+    },
+    "S032": {
+      "identity": "23412c326c1fdabe09e9",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/328-2009 art. 2 hacia decretos/328-2009 articulo 1. Fragmento: sitos establecidos en el artículo 1º del presente decreto, deberán acordar entre"
+    },
+    "S033": {
+      "identity": "711c981e6266c7aebf76",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/15767-1985 art. 9 hacia leyes/15767-1985 articulo 8. Fragmento: tidas lo dispuesto en el artículo 8º de la presente ley. El remanente se aplicará"
+    },
+    "S034": {
+      "identity": "5c54a644b2d595b74a86",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/17292-2001 art. 78-BIS hacia leyes/17292-2001 articulo 67. Fragmento: sto en el literal A) del artículo 67 de la presente ley podrán celebrar con la So"
+    },
+    "S035": {
+      "identity": "0b67bd687acaa7c795fe",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/16333-1992 art. 12 hacia leyes/16333-1992 articulo 11. Fragmento: la forma indicada en el artículo 11 de la presente ley. A la suma de los montos"
+    },
+    "S036": {
+      "identity": "7e99699fe384a317d5d4",
+      "verdict": "tp",
+      "note": "Cita verificada en codigo-general-proceso/15982-1988 art. 387 hacia codigo-general-proceso/15982-1988 articulo 384. Fragmento: ga de conformidad con el artículo 384.3. A los efectos del literal f), se entenderá"
+    },
+    "S037": {
+      "identity": "bc935bfe2c9b9d110e9c",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/13958-1971 art. 7 hacia leyes/13958-1971 articulo 5. Fragmento: a que hace referencia el artículo 5.o de esta ley, en su parte final."
+    },
+    "S038": {
+      "identity": "66d69d5ac0e32b259f83",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/150-2007 art. 88 hacia decretos/150-2007 articulo 93. Fragmento: el último inciso de los artículos 92º y 93º. (*) Para ejercicios iniciados a partir del"
+    },
+    "S039": {
+      "identity": "bae6333fa1a83872c426",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 1175, que existe. Cita: \"aria de los legatarios. (Artículo 1175). Sin embargo, el cónyuge a quien por cuenta\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S040": {
+      "identity": "a28ea39cc2942f795c28",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 263, que existe. Cita: \"con lo dispuesto por los artículos 262 a 267. (*)\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S041": {
+      "identity": "a814040aa5a9312271fb",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/10589-1944 art. 2 hacia leyes/10589-1944 articulo 32. Fragmento: o con lo dispuesto en el artículo 32 de esta ley. \" 580.000 Total $ 38.060.400 GR"
+    },
+    "S042": {
+      "identity": "ce86a270a52ac4490a61",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/18211-2007 art. 61 hacia leyes/18211-2007 articulo 66. Fragmento: con lo dispuesto por el artículo 66 de la presente ley y su reglamentación. (*)"
+    },
+    "S043": {
+      "identity": "2eabb15e725e521ca0ba",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/16713-1995 art. 46 hacia leyes/16713-1995 articulo 14. Fragmento: ocial (inciso cuarto del artículo 14 de la presente ley) y la Caja de Jubilacione"
+    },
+    "S044": {
+      "identity": "9506a7f641f6bcdce5ef",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/150-2007 art. 24-BIS hacia decretos/150-2007 capitulo IV. Fragmento: rdo a lo dispuesto en el Capítulo IV del presente Decreto. (*)"
+    },
+    "S045": {
+      "identity": "757a833126068fe85b04",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/20130-2023 art. 45 hacia leyes/20130-2023 articulo 15. Fragmento: en jubilatorio anterior (artículos 12 y 15) o en el procedimiento de convergencia de re"
+    },
+    "S046": {
+      "identity": "4afc42e921a6bac5d7f2",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/18651-2010 art. 76 hacia leyes/18651-2010 articulo 67. Fragmento: En cumplimiento de los artículos 67 y 68 de la presente ley, establécese como priorid"
+    },
+    "S047": {
+      "identity": "272bd006ddc2f3976894",
+      "verdict": "fp",
+      "note": "En Ley 13.640 art. 355 la cita \"12.464, de 5 de diciembre de 1957 (artículo 77)\" corresponde a la Ley 12.464, no a la propia Ley 13.640."
+    },
+    "S048": {
+      "identity": "b88f51d41e61b82a06a5",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/13695-1968 art. 54 hacia leyes/13695-1968 articulo 51. Fragmento: sto en el inciso 1.o del artículo 51 e inciso 3o. del artículo 53 de esta ley."
+    },
+    "S049": {
+      "identity": "86e6828b7ebcfa63b5d1",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 25, que existe. Cita: \"r el asunto por equidad (artículo 25.1). (*)\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S050": {
+      "identity": "db20f786d7c4dff02360",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/17663-2003 art. 5 hacia leyes/17663-2003 articulo 2. Fragmento: de la aplicación de los artículos 1º y 2º de la presente ley serán inembargables. Esto"
+    },
+    "S051": {
+      "identity": "86f75f3ac1c14889fcec",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/24-2014 art. 6 hacia decretos/24-2014 articulo 1. Fragmento: miento para ampararse al artículo 1°: plazo). A los efectos de ampararse a lo pre"
+    },
+    "S052": {
+      "identity": "694d47fd0daed2694b1d",
+      "verdict": "tp",
+      "note": "Cita verificada en decretos/451-1988 art. 3 hacia decretos/451-1988 articulo 2. Fragmento: los actos que refiere el artículo 2 de este decreto se realizarán en el Registro"
+    },
+    "S053": {
+      "identity": "803d05da9eabd2e9f44b",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 85, que existe. Cita: \"ina, pero en el caso del artículo 85 deberá necesariamente concurrir donde fuere\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S054": {
+      "identity": "74bbebd04efa0505367e",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/12804-1960 art. 111 hacia leyes/12804-1960 articulo 123. Fragmento: to en el apartado 3° del artículo 123, exigiéndose al contribuyente el pago de los"
+    },
+    "S055": {
+      "identity": "a2842a064ad07ca17b33",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 24, que existe. Cita: \"sto en el numeral 5) del artículo 24. 160.3 El testigo que citado por el tribunal\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S056": {
+      "identity": "531bce769052ecb3e7bf",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/18242-2007 art. 31 hacia leyes/18242-2007 articulo 42. Fragmento: que se establecen en el artículo 42 de la presente ley."
+    },
+    "S057": {
+      "identity": "18ffe5dee8641cf312d1",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/17011-1998 art. 50 hacia leyes/17011-1998 articulo 54. Fragmento: en el inciso segundo del artículo 54 de la presente ley. El registro podrá ser ca"
+    },
+    "S058": {
+      "identity": "c9d965e409c466c4dcbb",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/18446-2008 art. 9 hacia leyes/18446-2008 articulo 68. Fragmento: en el inciso tercero del artículo 68 de esta ley. La violación de la prohibición"
+    },
+    "S059": {
+      "identity": "202466e12c7fcff95699",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/20130-2023 art. 26 hacia leyes/20130-2023 articulo 15. Fragmento: 31 de diciembre de 2032 (artículo 15), sin perjuicio de su aplicación parcial a q"
+    },
+    "S060": {
+      "identity": "25d2ecedfd6df11550f2",
+      "verdict": "tp",
+      "note": "Cita verificada en leyes/14095-1972 art. 18 hacia leyes/14095-1972 articulo 16. Fragmento: El Cuerpo creado por el artículo 16 solicitará a los Jueces de Instrucción de Tu"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+name: Lean
+
+on:
+  push:
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Public-repo security & privacy hygiene check
+        run: python3 -I tools/check_public_hygiene.py
+      - name: Anti-cheat source scan (no sorry, native_decide, axioms, or non-core imports)
+        run: python3 -I tools/check_lean_source.py
+      - name: Golden corpus verification
+        run: python3 -I tools/check_golden.py --cache-dir golden/fixtures
+      - name: Counts, precision (M-15), README, and export-bundle theorem parity
+        run: python3 -I tools/check_counts.py --verify-export
+      - name: Unit tests (extractor, precision identity, README metrics, release)
+        run: |
+          for t in tools/test_*.py; do
+            echo "== $t"
+            python3 -I "$t"
+          done
+      - name: Re-draw the audited precision sample from fixtures and compare
+        run: python3 -I tools/precision.py sample --check
+      - name: Regenerate and diff all Phase 4 norms, subdivisions, results, and README
+        run: |
+          python3 -I tools/check_subdivisions.py --phase 4 --cache-dir golden/fixtures
+          python3 -I tools/precision.py subdivision-fault-score
+          python3 -I tools/generate.py --phase 4 --cache-dir golden/fixtures
+          python3 -I tools/render_readme.py
+          git diff --exit-code UyLaw/ UyLaw.lean results/ README.md README.en.md
+
+  build:
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      # Installs elan and the toolchain pinned in lean-toolchain.
+      # No .lake cache: a cache hit would skip the kernel checks this job exists to run.
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1
+        with:
+          auto-config: false
+          use-github-cache: false
+      - name: Build and kernel-check UyLaw (parallel lake build of every module)
+        env:
+          LEAN_NUM_THREADS: "2"
+        run: |
+          # Every module except the root `UyLaw` (which only re-imports them all);
+          # a memory/disk line every 30 s makes a runner shutdown diagnosable.
+          (while sleep 30; do echo "monitor: mem_used_mb=$(free -m | awk '/Mem:/{print $3}') disk=$(df -h . | awk 'NR==2{print $4}')"; done) &
+          mods=$(find UyLaw -name '*.lean' | sed 's|\.lean$||; s|/|.|g' | sort)
+          lake build $mods uylaw-rules
+      - name: Audit theorem axioms (#print axioms)
+        run: python3 -I tools/check_lean_source.py --axioms

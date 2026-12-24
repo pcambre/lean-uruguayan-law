@@ -1,0 +1,36 @@
+{
+  "phase": 4,
+  "seed": 20261217,
+  "judged_at": "2026-12-15",
+  "n": 60,
+  "tp": 59,
+  "fp": 1,
+  "precision": 0.9833,
+  "precision_pct": 98.3,
+  "wilson_95_ci": [
+    0.9114,
+    0.9971
+  ],
+  "by_stratum": {
+    "external_in_scope": {
+      "n": 30,
+      "tp": 29,
+      "fp": 1,
+      "precision": 0.9667,
+      "wilson_95_ci": [
+        0.8333,
+        0.9941
+      ]
+    },
+    "internal": {
+      "n": 30,
+      "tp": 30,
+      "fp": 0,
+      "precision": 1.0,
+      "wilson_95_ci": [
+        0.8865,
+        1.0
+      ]
+    }
+  }
+}

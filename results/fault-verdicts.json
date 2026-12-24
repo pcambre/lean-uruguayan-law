@@ -1,0 +1,941 @@
+{
+  "seed": 20261217,
+  "judged_at": "2026-12-18",
+  "notes": "Censo completo tras A2 y A3. División, cadena de contenedores y ocurrencia contrastadas con el volcado previo. Tres altas verificadas contra las notas del Decreto 371/970.",
+  "verdicts": {
+    "F001": {
+      "identity": "de92d2124c5b70443741",
+      "category": "ambiguous_valid",
+      "note": "CAROU art. 251 -> CGP 'Capítulo II del Título V' (CGP has Título V in both Libro I and Libro II)",
+      "initial_fault_id": "F001"
+    },
+    "F002": {
+      "identity": "24c40dd747fb2c753939",
+      "category": "extraction_fp",
+      "note": "Código de Aguas art. 42 -> Código Rural art. 364: valid citation to Título III of the 1875 Rural Code (arts. 337-628, 'Del dominio y aprovechamiento de las aguas'), kept in force by art. 290 of the 1941 Code until Código de Aguas art. 199 (1978); extractor binds 'Código Rural' to the 1941 Code",
+      "initial_fault_id": "F002"
+    },
+    "F003": {
+      "identity": "5cd4fdb7d9ca980f2e13",
+      "category": "extraction_fp",
+      "note": "Código de Aguas art. 42 -> Código Rural art. 365: valid citation to Título III of the 1875 Rural Code (arts. 337-628, 'Del dominio y aprovechamiento de las aguas'), kept in force by art. 290 of the 1941 Code until Código de Aguas art. 199 (1978); extractor binds 'Código Rural' to the 1941 Code",
+      "initial_fault_id": "F003"
+    },
+    "F004": {
+      "identity": "0216719908496027a915",
+      "category": "ambiguous_valid",
+      "note": "Civil Code art. 947 -> 'Capítulo III, Título II del Libro Cuarto' (Libro IV has Parte I and Parte II, both with Título II)",
+      "initial_fault_id": "F004"
+    },
+    "F005": {
+      "identity": "24de554f08f5f5cc8371",
+      "category": "ambiguous_valid",
+      "note": "Civil Code art. 1168 -> 'Capítulo I, Título II del Libro Cuarto' (Libro IV has Parte I and Parte II, both with Título II)",
+      "initial_fault_id": "F005"
+    },
+    "F006": {
+      "identity": "4ab0d4fd73f975991559",
+      "category": "ambiguous_valid",
+      "note": "Civil Code art. 1313 -> 'Capítulo IV del siguiente Título' (relative container)",
+      "initial_fault_id": "F006"
+    },
+    "F007": {
+      "identity": "0860bbaf5a3ecacfa02e",
+      "category": "extraction_fp",
+      "note": "Código Rural art. 206 -> 'Capítulo III, Sección III, de este Código' (comma-inverted rank where Sección > Capítulo)",
+      "initial_fault_id": "F008"
+    },
+    "F008": {
+      "identity": "eec59350741424a0bab0",
+      "category": "extraction_fp",
+      "note": "Código Rural art. 290 -> 'Título I. Sección XVI': the article itself cites the 1875 Rural Code 'con los números que actualmente tienen' (Sección XVI = arts. 174-243 of 1875); extractor binds it internally to the 1941 Code",
+      "initial_fault_id": "F009"
+    },
+    "F009": {
+      "identity": "a48773d565e3450d1529",
+      "category": "ambiguous_valid",
+      "note": "Código Rural art. 51 -> Civil Code 'Sección II, Título IV, Libro II' (omits Capítulo within Título IV)",
+      "initial_fault_id": "F010"
+    },
+    "F010": {
+      "identity": "0d6525de5b26230d9979",
+      "category": "extraction_fp",
+      "note": "Error de extracción/atribución en decretos-ley/10314-1943:33: serán presentados en la Sección Tercera de la Secretaría General, la que les est",
+      "initial_fault_id": "F012"
+    },
+    "F011": {
+      "identity": "6bfb515f4edbccd68ee8",
+      "category": "extraction_fp",
+      "note": "Cita externa no resuelta en decretos-ley/14189-1974 art. 182 hacia decretos/716-1971 articulo 14: de Honor de la Policía (artículo 14 del Decreto Nº 716/971, de 1º de noviembre d",
+      "initial_fault_id": "F013"
+    },
+    "F012": {
+      "identity": "fc410b88204d4e20e39f",
+      "category": "extraction_fp",
+      "note": "\"Ley 14.106, artículos 235 a 242, y artículo 247, decreto 418/973\": el 247 es de la ley.",
+      "initial_fault_id": "F014"
+    },
+    "F013": {
+      "identity": "055650766ef523a48844",
+      "category": "extraction_fp",
+      "note": "\"Sección I del Capítulo VIII\" es del propio DL 14.219.",
+      "initial_fault_id": "F017"
+    },
+    "F014": {
+      "identity": "3f72368b01b84682bf1d",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/104-1968 tiene menos artículos en IMPO que el citado (84); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F018"
+    },
+    "F015": {
+      "identity": "a650cf9e6c660c4a63c7",
+      "category": "source_artifact",
+      "note": "DL 14.165 ratifica por referencia el Decreto 700/973; IMPO solo almacena los 4 artículos de ratificación.",
+      "initial_fault_id": "F019"
+    },
+    "F016": {
+      "identity": "2f1b4fea58afccd58dbd",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/14105-1973 aparece colapsada/resumida en IMPO (4 artículos).",
+      "initial_fault_id": "F020"
+    },
+    "F017": {
+      "identity": "6f0132cf2df8e397b10d",
+      "category": "genuine_missing",
+      "note": "Decreto 11/020 tiene 3 artículos en IMPO, pero su art. 2 cita \"artículo 5° del presente Decreto\"; el antecedente normativo es el art. 5 del Decreto 59/998 (con la constancia y redacción dada por el art. 1 del Decreto 11/020). Referencia inexistente en el texto consolidado de IMPO; requiere revisión normativa y contraste con Diario Oficial antes de atribuirlo como error del redactor.",
+      "initial_fault_id": "F024"
+    },
+    "F018": {
+      "identity": "61ee73c981b0eaa66e4a",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/120-2019 (leyes/18256-2008): cita a norma reglamentada atribuida como interna (capitulo I).",
+      "initial_fault_id": "F025"
+    },
+    "F019": {
+      "identity": "0c74158ec7f291e44bd9",
+      "category": "source_artifact",
+      "note": "Reglamento entero embebido en el art. 1 del Decreto 110/982.",
+      "initial_fault_id": "F026"
+    },
+    "F020": {
+      "identity": "1a620bc5dbfa09b2a7ca",
+      "category": "extraction_fp",
+      "note": "list_header_norm atribuyó el art. 63 interno del Decreto 148/2007 al Decreto-Ley 14.411.",
+      "initial_fault_id": "F030"
+    },
+    "F021": {
+      "identity": "cde295a7661380e9e56c",
+      "category": "source_artifact",
+      "note": "Decreto 15/019 art. 23 cita válidamente el art. 2° del Decreto 349/005 (Reglamento de Evaluación de Impacto Ambiental), pero IMPO embebe todo el reglamento dentro del art. 1 sin nodos separados.",
+      "initial_fault_id": "F031"
+    },
+    "F022": {
+      "identity": "624239458f7a1d150ebb",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/349-2005 aparece colapsada/resumida en IMPO (1 artículos).",
+      "initial_fault_id": "F032"
+    },
+    "F023": {
+      "identity": "0795ae559b9f1eaf6f2a",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina a Capítulos II y III del Título IX del Código Aeronáutico; el paréntesis descriptivo impidió adjuntar Título IX.",
+      "initial_fault_id": "F033"
+    },
+    "F024": {
+      "identity": "809561aeb10e68ecad2b",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina a división homónima (capitulo IV) en leyes/19307-2014 sin contenedor explícito en la cláusula.",
+      "initial_fault_id": "F035"
+    },
+    "F025": {
+      "identity": "c3806815114e5b47890f",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina a división homónima (capitulo III) en leyes/19307-2014 sin contenedor explícito en la cláusula.",
+      "initial_fault_id": "F036"
+    },
+    "F026": {
+      "identity": "3ec55f3301ccb4e27ce4",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/163-1986 (decretos-ley/14335-1974): cita a norma reglamentada atribuida como interna (capitulo VII).",
+      "initial_fault_id": "F038"
+    },
+    "F027": {
+      "identity": "c7679d27a24f124e0c72",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina a división homónima (seccion II) en leyes/19973-2021 sin contenedor explícito en la cláusula.",
+      "initial_fault_id": "F039"
+    },
+    "F028": {
+      "identity": "03c677f8f40da669e5b4",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/349-2005 aparece colapsada/resumida en IMPO (1 artículos).",
+      "initial_fault_id": "F042"
+    },
+    "F029": {
+      "identity": "274028d796fd476a484f",
+      "category": "extraction_fp",
+      "note": "Error de extracción/atribución en decretos/192-2003:1: ONOGRAMA DE OBRAS\" de la Sección 4 \"OBRAS NUEVAS\", del Anexo A \"BASES TECNICAS\"",
+      "initial_fault_id": "F045"
+    },
+    "F030": {
+      "identity": "b6bb56d5a59c87cc3917",
+      "category": "extraction_fp",
+      "note": "Error de extracción/atribución en decretos/192-2003:2: CTO Y CRONOGRAMA\", de la Sección 4 \"OBRAS NUEVAS\", del Anexo A \"BASES TECNICAS\"",
+      "initial_fault_id": "F046"
+    },
+    "F031": {
+      "identity": "0398b84d77ae155f418b",
+      "category": "extraction_fp",
+      "note": "Error de extracción/atribución en decretos/192-2003:3: 1 \"GENERALIDADES\", de la Sección 4 \"OBRAS NUEVAS\", del Anexo A \"BASES TECNICAS\"",
+      "initial_fault_id": "F047"
+    },
+    "F032": {
+      "identity": "044cc746f1069a82e52f",
+      "category": "source_artifact",
+      "note": "El texto del art. 15 contiene el encabezado \"Artículo 16 (Potestad sancionatoria)\": artículo fusionado en IMPO.",
+      "initial_fault_id": "F048"
+    },
+    "F033": {
+      "identity": "ad3e53a16902cc2e2277",
+      "category": "extraction_fp",
+      "note": "Error de extracción/atribución en decretos/220-1990:4: uales artículos 44 a 53 (Capítulo IV) pasarán a tener la numeración del 48 al 57",
+      "initial_fault_id": "F051"
+    },
+    "F034": {
+      "identity": "b48babc1a015664b9291",
+      "category": "source_artifact",
+      "note": "Decreto 220/990 art. 2 cita Capítulo III del Decreto 878/971; IMPO no estructura ese capítulo como nodo.",
+      "initial_fault_id": "F052"
+    },
+    "F035": {
+      "identity": "83f4bbae23bf3fa53e05",
+      "category": "source_artifact",
+      "note": "Decreto 220/990 art. 2 agrega Sección Sexta al Decreto 878/971; IMPO no expone esa sección como nodo.",
+      "initial_fault_id": "F053"
+    },
+    "F036": {
+      "identity": "91e28846a52b2cb1e17a",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/412-1992 tiene menos artículos en IMPO que el citado (8); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F054"
+    },
+    "F037": {
+      "identity": "913d495b3d94bac724d2",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/275-1999 aparece colapsada/resumida en IMPO (1 artículos).",
+      "initial_fault_id": "F057"
+    },
+    "F038": {
+      "identity": "abe8e83f89b8789774ee",
+      "category": "genuine_missing",
+      "note": "Decreto 242/019 solo tiene 26 artículos en IMPO, pero su art. 13 cita explícitamente el \"artículo 90 del presente Decreto\".",
+      "initial_fault_id": "F058"
+    },
+    "F039": {
+      "identity": "47c3b53798ccb87b2a89",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/256-2002 (leyes/15896-1987): cita a norma reglamentada atribuida como interna (articulo 81).",
+      "initial_fault_id": "F059"
+    },
+    "F040": {
+      "identity": "781bf612d2f2a34ec088",
+      "category": "ambiguous_valid",
+      "note": "Contenedor repetido en la norma destino; la cita es válida pero ambigua.",
+      "initial_fault_id": "F062"
+    },
+    "F041": {
+      "identity": "08e7aa7db734e6a72933",
+      "category": "ambiguous_valid",
+      "note": "Contenedor repetido en la norma destino; la cita es válida pero ambigua.",
+      "initial_fault_id": "F063"
+    },
+    "F042": {
+      "identity": "68afbf2720f23cba5290",
+      "category": "source_artifact",
+      "note": "Decreto 294/019 art. 4 cita el art. 2° del Decreto 349/005, pero IMPO embebe el reglamento entero dentro del art. 1 sin nodos separados.",
+      "initial_fault_id": "F064"
+    },
+    "F043": {
+      "identity": "7a9a4187d378d3e04218",
+      "category": "extraction_fp",
+      "note": "\"(Título IV, excluyendo los Capítulos IV y V del Código Penal)\": el Libro II, Título IV del Código Penal tiene Capítulos IV y V; el extractor no lleva el Título IV como contenedor y queda ambiguo.",
+      "initial_fault_id": "F065"
+    },
+    "F044": {
+      "identity": "65eb36d0baf3e5a7c61e",
+      "category": "extraction_fp",
+      "note": "\"(Título IV, excluyendo los Capítulos IV y V del Código Penal)\": el Libro II, Título IV del Código Penal tiene Capítulos IV y V; el extractor no lleva el Título IV como contenedor y queda ambiguo.",
+      "initial_fault_id": "F066"
+    },
+    "F045": {
+      "identity": "d52cbd4073dd1828e34c",
+      "category": "ambiguous_valid",
+      "note": "Ley 18.315 Título III, Capítulo V, Sección I: válido.",
+      "initial_fault_id": "F067"
+    },
+    "F046": {
+      "identity": "ed63ded3a692ce82e84a",
+      "category": "extraction_fp",
+      "note": "Capítulos del Reglamento Nacional de Faena (otra norma).",
+      "initial_fault_id": "F068"
+    },
+    "F047": {
+      "identity": "82d6eb87ced5e61e5b67",
+      "category": "extraction_fp",
+      "note": "Ley 17.292 Sección VII Título III existe (anidado).",
+      "initial_fault_id": "F069"
+    },
+    "F048": {
+      "identity": "7a6fa9e9dfa84d2a755a",
+      "category": "extraction_fp",
+      "note": "Ley 17.292 Sección VII Título III existe (anidado).",
+      "initial_fault_id": "F070"
+    },
+    "F049": {
+      "identity": "8b6771b90d52cb119b9e",
+      "category": "extraction_fp",
+      "note": "Atribución cruzada de artículo/división entre normas contiguas en decretos/325-1984 art. 122.",
+      "initial_fault_id": "F071"
+    },
+    "F050": {
+      "identity": "00fd16fdc2c1856213cf",
+      "category": "extraction_fp",
+      "note": "Atribución cruzada de artículo/división entre normas contiguas en decretos/325-1984 art. 139.",
+      "initial_fault_id": "F072"
+    },
+    "F051": {
+      "identity": "930fb5624b27bd8844ff",
+      "category": "extraction_fp",
+      "note": "Error de extracción/atribución en decretos/328-1976:1: r los artículos 60 a 68, Sección 6, Capítulo 2, Título 33 del T.O. 1976 en las c",
+      "initial_fault_id": "F073"
+    },
+    "F052": {
+      "identity": "6917bd24c7eca7aa0861",
+      "category": "extraction_fp",
+      "note": "Subsección VI de la Sección V del Capítulo II de la Ley 16.060 (anidado).",
+      "initial_fault_id": "F075"
+    },
+    "F053": {
+      "identity": "b584e25426b8cc6c8b75",
+      "category": "source_artifact",
+      "note": "IMPO solo trae capítulos I a IV del decreto; el texto cita capítulos posteriores.",
+      "initial_fault_id": "F076"
+    },
+    "F054": {
+      "identity": "26fac2450ad1a5273a0f",
+      "category": "source_artifact",
+      "note": "IMPO solo trae capítulos I a IV del decreto; el texto cita capítulos posteriores.",
+      "initial_fault_id": "F077"
+    },
+    "F055": {
+      "identity": "e30a7b8c11ab55fc3a57",
+      "category": "extraction_fp",
+      "note": "\"(Título IV, excluyendo los Capítulos IV y V del Código Penal)\": el Libro II, Título IV del Código Penal tiene Capítulos IV y V; el extractor no lleva el Título IV como contenedor y queda ambiguo.",
+      "initial_fault_id": "F078"
+    },
+    "F056": {
+      "identity": "6cde9420af01e6b772ac",
+      "category": "extraction_fp",
+      "note": "\"(Título IV, excluyendo los Capítulos IV y V del Código Penal)\": el Libro II, Título IV del Código Penal tiene Capítulos IV y V; el extractor no lleva el Título IV como contenedor y queda ambiguo.",
+      "initial_fault_id": "F079"
+    },
+    "F057": {
+      "identity": "116020f78ef3175a09fa",
+      "category": "source_artifact",
+      "note": "Decreto 356/976 art. 7 cita Capítulo X del Decreto 638/971; IMPO no expone ese capítulo como nodo.",
+      "initial_fault_id": "F082"
+    },
+    "F058": {
+      "identity": "d0f399698cfd1494c988",
+      "category": "source_artifact",
+      "note": "\"Capítulo VIII-\" es un encabezado dentro del texto del artículo.",
+      "initial_fault_id": "F083"
+    },
+    "F059": {
+      "identity": "e0f8a3310afa52020328",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/435-1994 aparece colapsada/resumida en IMPO (1 artículos).",
+      "initial_fault_id": "F085"
+    },
+    "F060": {
+      "identity": "9f731615ff8a427f8f5f",
+      "category": "extraction_fp",
+      "note": "Atribución cruzada de artículo/división entre normas contiguas en decretos/383-1978 art. 1-29.",
+      "initial_fault_id": "F086"
+    },
+    "F061": {
+      "identity": "afbe207b844bfb4f636d",
+      "category": "extraction_fp",
+      "note": "Error de extracción/atribución en decretos/40-1997:11: o Internacional y con el Cap. III de las normas Sanitarias del Mercosur.",
+      "initial_fault_id": "F087"
+    },
+    "F062": {
+      "identity": "162f05f13353a41e984d",
+      "category": "genuine_missing",
+      "note": "El decreto tiene 106 artículos; el número citado no existe.",
+      "initial_fault_id": "F089"
+    },
+    "F063": {
+      "identity": "2faf9a39b9fe1ff2efc2",
+      "category": "extraction_fp",
+      "note": "Nueva fila tras reasignación de norma en decretos/413-2023:73: revisto en el mencionado artículo 122 y en el artículo 68 del Decreto N° 399/995",
+      "initial_fault_id": "F090"
+    },
+    "F064": {
+      "identity": "05f896185b58da5669ad",
+      "category": "source_artifact",
+      "note": "IMPO devuelve arts. 1 y 3 a 11 del decreto; falta el 2.",
+      "initial_fault_id": "F095"
+    },
+    "F065": {
+      "identity": "2c05c3174b8c008cb462",
+      "category": "ambiguous_valid",
+      "note": "Título IV Capítulo I de la Ley 15.939: válido, desambiguado por el título.",
+      "initial_fault_id": "F096"
+    },
+    "F066": {
+      "identity": "e99ce0c34de37797ce34",
+      "category": "source_artifact",
+      "note": "Decreto 485/976 art. 1 deroga Capítulo I del Título VIII del Decreto 643/971; estructura ausente en IMPO.",
+      "initial_fault_id": "F101"
+    },
+    "F067": {
+      "identity": "0aeca684f42e06485402",
+      "category": "source_artifact",
+      "note": "Decreto 485/976 art. 1 deroga Capítulo V del Título VIII del Decreto 643/971; estructura ausente en IMPO.",
+      "initial_fault_id": "F102"
+    },
+    "F068": {
+      "identity": "4d3c7567eb854566aceb",
+      "category": "extraction_fp",
+      "note": "Error de extracción/atribución en decretos/597-1988:96: ista por el artículo 43, Capítulo 8, Título 1 del T.O. 1987, en los casos en que",
+      "initial_fault_id": "F103"
+    },
+    "F069": {
+      "identity": "f2afcf3650d8f185a2ec",
+      "category": "extraction_fp",
+      "note": "Art. 17 bis del DL 15.322 reglamentado.",
+      "initial_fault_id": "F104"
+    },
+    "F070": {
+      "identity": "be97aff3d22c61f19099",
+      "category": "source_artifact",
+      "note": "La nota general del Decreto 371/970 confirma la derogación de los artículos 2 a 4 de la reglamentación por el Decreto 619/992 art. 3. La ficha solo contiene un art. 1 vacío."
+    },
+    "F071": {
+      "identity": "d29ad34470b249d39424",
+      "category": "source_artifact",
+      "note": "La nota general del Decreto 371/970 confirma la derogación de los artículos 2 a 4 de la reglamentación por el Decreto 619/992 art. 3. La ficha solo contiene un art. 1 vacío."
+    },
+    "F072": {
+      "identity": "d2323e4171a94e56b359",
+      "category": "source_artifact",
+      "note": "La nota general del Decreto 371/970 confirma la derogación de los artículos 2 a 4 de la reglamentación por el Decreto 619/992 art. 3. La ficha solo contiene un art. 1 vacío."
+    },
+    "F073": {
+      "identity": "edd30947dfc7b777efa8",
+      "category": "genuine_missing",
+      "note": "Decreto 637/989 solo tiene 18 artículos en IMPO, pero su art. 7 cita explícitamente el \"artículo 23 del presente decreto\".",
+      "initial_fault_id": "F105"
+    },
+    "F074": {
+      "identity": "be8e3f547ac1ebdf7243",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina al Capítulo III del Título IV del Código Aeronáutico; el título entre guiones impidió adjuntar Título IV.",
+      "initial_fault_id": "F106"
+    },
+    "F075": {
+      "identity": "eb1f8d2bf308f2bfca5c",
+      "category": "source_artifact",
+      "note": "Texto de IMPO roto en ese punto.",
+      "initial_fault_id": "F108"
+    },
+    "F076": {
+      "identity": "853440eebf29e6aa7e4f",
+      "category": "source_artifact",
+      "note": "Decreto 692/986 art. 8-REGLAMENTACION cita el art. 7° de la reglamentación; IMPO numera esos nodos con sufijo -REGLAMENTACION.",
+      "initial_fault_id": "F109"
+    },
+    "F077": {
+      "identity": "d4f40585d54d3412c1f2",
+      "category": "source_artifact",
+      "note": "Decreto 692/986 art. 13-REGLAMENTACION cita el art. 4° de la presente Reglamentación; IMPO numera esos nodos con sufijo -REGLAMENTACION.",
+      "initial_fault_id": "F110"
+    },
+    "F078": {
+      "identity": "bfc835628de7a09ccd8d",
+      "category": "source_artifact",
+      "note": "Decreto 771/979 art. 8 cita Capítulo III del decreto; sin encabezados de capítulo en IMPO.",
+      "initial_fault_id": "F111"
+    },
+    "F079": {
+      "identity": "03cb4180a02af52dfc66",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/79-2020 art. 2 sin nodo seccion C (contexto de norma externa, tabla o reglamento embebido): iales comprendidas en la sección C, divisiones 10 a 33 y las clases 38210, 3822",
+      "initial_fault_id": "F112"
+    },
+    "F080": {
+      "identity": "11be9233ab09a9936ff2",
+      "category": "extraction_fp",
+      "note": "Cita externa no resuelta en decretos/800-1987 art. 2 hacia decretos/762-1973 articulo 14: cido en el Inciso 1º del artículo 14 del decreto 762/973, de 13 de setiembre de ",
+      "initial_fault_id": "F113"
+    },
+    "F081": {
+      "identity": "cca4d3fc8c4b4ce21029",
+      "category": "source_artifact",
+      "note": "Texto IMPO de leyes/17016-1998 no conserva encabezados de capitulo (XII).",
+      "initial_fault_id": "F114"
+    },
+    "F082": {
+      "identity": "f22502526290b38dc077",
+      "category": "source_artifact",
+      "note": "Texto IMPO de leyes/17016-1998 no conserva encabezados de capitulo (XIII).",
+      "initial_fault_id": "F115"
+    },
+    "F083": {
+      "identity": "2e69de58522994463df5",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/94-1988 (decretos-ley/15703-1985): cita a norma reglamentada atribuida como interna (capitulo VI).",
+      "initial_fault_id": "F117"
+    },
+    "F084": {
+      "identity": "a3ebc8e1e14fdbe63e46",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/412-1992 tiene menos artículos en IMPO que el citado (8); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F119"
+    },
+    "F085": {
+      "identity": "580a0fd03d5950cec573",
+      "category": "genuine_missing",
+      "note": "Ley 10.793 tiene 85 artículos en IMPO; art. 6 cita (artículo 100) sin mencionar otra norma.",
+      "initial_fault_id": "F124"
+    },
+    "F086": {
+      "identity": "1d9a8b2905448dd283ae",
+      "category": "extraction_fp",
+      "note": "Código Civil Libro III Título VI Capítulo V Sección II existe; contenedor anidado mal resuelto.",
+      "initial_fault_id": "F125"
+    },
+    "F087": {
+      "identity": "193f389061ffc9aaee6e",
+      "category": "extraction_fp",
+      "note": "Código Civil Libro III Título VI Capítulo V Sección II existe; contenedor anidado mal resuelto.",
+      "initial_fault_id": "F126"
+    },
+    "F088": {
+      "identity": "0e45bf537ac66c0d1c31",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/10895-1947 art. 5 sin nodo seccion C (contexto de norma externa, tabla o reglamento embebido): ar 4º (C) _____ \" 900.00 Sección C - Pagos A) Fijos: 1 Ayudante (figuraba con i",
+      "initial_fault_id": "F128"
+    },
+    "F089": {
+      "identity": "80fc2f0c78f70fe7d7c1",
+      "category": "source_artifact",
+      "note": "El texto IMPO de la Ley 10.940 no incluye encabezado de Capítulo VII.",
+      "initial_fault_id": "F129"
+    },
+    "F090": {
+      "identity": "a71d38c065306bfd1155",
+      "category": "ambiguous_valid",
+      "note": "División repetida sin desambiguación estructural completa en codigo-penal/9155-1933: taria, de acuerdo con el Capítulo II del Título VIII del Código Penal, en lo apl",
+      "initial_fault_id": "F131"
+    },
+    "F091": {
+      "identity": "4c850b71da96e0aee39e",
+      "category": "ambiguous_valid",
+      "note": "División repetida sin desambiguación estructural completa en codigo-civil/16603-1994: eclaratoria de ausencia (Capítulo II Título IV) del Código Civil) del jubilado y",
+      "initial_fault_id": "F134"
+    },
+    "F092": {
+      "identity": "d5fc73c0dca13219c490",
+      "category": "ambiguous_valid",
+      "note": "División repetida sin desambiguación estructural completa en codigo-penal/9155-1933: a las disposiciones del capítulo II, título VIII del Código Penal.(*)",
+      "initial_fault_id": "F135"
+    },
+    "F093": {
+      "identity": "40eb3e51d64840122174",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11490-1950 tiene menos artículos en IMPO que el citado (111); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F137"
+    },
+    "F094": {
+      "identity": "48cf0e1eef574cc716d1",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11490-1950 tiene menos artículos en IMPO que el citado (121); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F138"
+    },
+    "F095": {
+      "identity": "8c67dffaed01374cc8a8",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11490-1950 tiene menos artículos en IMPO que el citado (131); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F139"
+    },
+    "F096": {
+      "identity": "f36f917d8bf67b6ee8a8",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11490-1950 tiene menos artículos en IMPO que el citado (134); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F140"
+    },
+    "F097": {
+      "identity": "b240439be4626fd438c1",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11490-1950 tiene menos artículos en IMPO que el citado (135); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F141"
+    },
+    "F098": {
+      "identity": "cbf0ccafab84933ac3eb",
+      "category": "source_artifact",
+      "note": "Texto IMPO de leyes/10757-1946 no conserva encabezados de capitulo (VI).",
+      "initial_fault_id": "F142"
+    },
+    "F099": {
+      "identity": "8213ea49151952c4c028",
+      "category": "extraction_fp",
+      "note": "Error de extracción/atribución en leyes/12492-1958:15: y 4° apartados de dicho artículo 7° y por el artículo 3° de la ley N° 12.374, de",
+      "initial_fault_id": "F152"
+    },
+    "F100": {
+      "identity": "144e56bcbebf37460a05",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12738-1960 art. 6 sin nodo capitulo V (contexto de norma externa, tabla o reglamento embebido): con cargo al inciso 25, Capítulo V, \"Servicios Generales\" del Presupuesto Gener",
+      "initial_fault_id": "F153"
+    },
+    "F101": {
+      "identity": "e8a2193ce6f5f1a3bd33",
+      "category": "extraction_fp",
+      "note": "Error de extracción/atribución en leyes/12804-1960:371: cio de Trasmisiones: 32) Artículo 2° D) de la ley N° 8.007, de 22 de octubre de ",
+      "initial_fault_id": "F154"
+    },
+    "F102": {
+      "identity": "c494aa4f2b4c0c842039",
+      "category": "source_artifact",
+      "note": "Ley 13.032 art. 49 cita art. 7° de la Ley 12.011; texto ausente o reestructurado en IMPO.",
+      "initial_fault_id": "F158"
+    },
+    "F103": {
+      "identity": "9e21f5fa85c66cae22da",
+      "category": "extraction_fp",
+      "note": "Cita externa no resuelta en leyes/13145-1963 art. 2 hacia leyes/10050-1941 capitulo III: ulo V del Título II y el Capítulo III del Título V de la Ley Orgánica Militar N°",
+      "initial_fault_id": "F160"
+    },
+    "F104": {
+      "identity": "4e724db5647137aa81ac",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/12275-1956 aparece colapsada/resumida en IMPO (3 artículos).",
+      "initial_fault_id": "F161"
+    },
+    "F105": {
+      "identity": "85ffe27677161e39cc36",
+      "category": "source_artifact",
+      "note": "IMPO trae solo 149 artículos de la Ley 12.802; el 161 no está.",
+      "initial_fault_id": "F163"
+    },
+    "F106": {
+      "identity": "506390efd68e3e45166d",
+      "category": "source_artifact",
+      "note": "La referencia retoma la Ley 12.802 citada inmediatamente antes. El corpus solo llega al art. 149 y tampoco contiene el 161 de la misma oración.",
+      "initial_fault_id": "F164"
+    },
+    "F107": {
+      "identity": "4404c9793df07684f0ab",
+      "category": "source_artifact",
+      "note": "IMPO trae solo 261 artículos de la Ley 13.637; el 409 no está (antes candidato genuino).",
+      "initial_fault_id": "F166"
+    },
+    "F108": {
+      "identity": "de1a7fbf2c3269370637",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/13292-1964 tiene menos artículos en IMPO que el citado (89); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F167"
+    },
+    "F109": {
+      "identity": "74ac89405f6f278ffec4",
+      "category": "extraction_fp",
+      "note": "Cita externa no resuelta en leyes/13737-1969 art. 53 hacia leyes/13608-1967 capitulo III: l Título V, artículo 64, Capítulo 3, Numeral 9, de la ley N° 13.608, de 8 de set",
+      "initial_fault_id": "F169"
+    },
+    "F110": {
+      "identity": "d1764c121a60951c1324",
+      "category": "extraction_fp",
+      "note": "Ley 13.737 art. 314 -> Código Rural art. 412: valid citation to Título III of the 1875 Rural Code (arts. 337-628, 'Del dominio y aprovechamiento de las aguas'), kept in force by art. 290 of the 1941 Code until Código de Aguas art. 199 (1978); extractor binds 'Código Rural' to the 1941 Code",
+      "initial_fault_id": "F170"
+    },
+    "F111": {
+      "identity": "6bf38dc979a1d1b834c6",
+      "category": "extraction_fp",
+      "note": "Lista con atribución única final a la Ley 13.637.",
+      "initial_fault_id": "F176"
+    },
+    "F112": {
+      "identity": "b5e9fc9c030ebfbd984b",
+      "category": "source_artifact",
+      "note": "La Sección I de la Ley 14.100 tiene dos \"Capítulo V\" en IMPO.",
+      "initial_fault_id": "F177"
+    },
+    "F113": {
+      "identity": "089e8bb813362fa2dd9a",
+      "category": "extraction_fp",
+      "note": "\"artículo 197 inciso a)\" es de la propia Ley 14.106 (que sí tiene art. 197).",
+      "initial_fault_id": "F178"
+    },
+    "F114": {
+      "identity": "3169916c0050f5113222",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11285-1949 tiene menos artículos en IMPO que el citado (79); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F179"
+    },
+    "F115": {
+      "identity": "f5f89e2161867b8d514c",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/15757-1985 tiene menos artículos en IMPO que el citado (39); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F180"
+    },
+    "F116": {
+      "identity": "6ee139bf8bdd735d2745",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina a división homónima (capitulo I) en constitucion/1967-1967 sin contenedor explícito en la cláusula.",
+      "initial_fault_id": "F181"
+    },
+    "F117": {
+      "identity": "ae07c1500e994eac92f8",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/104-1968 tiene menos artículos en IMPO que el citado (23); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F183"
+    },
+    "F118": {
+      "identity": "4ef024cfcb127fd875e0",
+      "category": "ambiguous_valid",
+      "note": "Ley 15.903 art. 586 -> 'Sección 2 \"De los Contratos del Estado\"' (multiple Sección II exist)",
+      "initial_fault_id": "F184"
+    },
+    "F119": {
+      "identity": "e732565cb5e9b8770c28",
+      "category": "extraction_fp",
+      "note": "Nueva fila tras reasignación de norma en leyes/15903-1987:552: idades mencionadas en el artículo 451, conforme a los cometidos asignados por la",
+      "initial_fault_id": "F185"
+    },
+    "F120": {
+      "identity": "e7a82723823d35d09c02",
+      "category": "source_artifact",
+      "note": "Norma destino decretos-ley/14666-1977 tiene menos artículos en IMPO que el citado (74); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F186"
+    },
+    "F121": {
+      "identity": "586283fcb04a5508535c",
+      "category": "source_artifact",
+      "note": "Norma destino decretos-ley/14666-1977 tiene menos artículos en IMPO que el citado (75); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F187"
+    },
+    "F122": {
+      "identity": "997ce7a9e57d58da4555",
+      "category": "source_artifact",
+      "note": "Norma destino decretos-ley/14666-1977 tiene menos artículos en IMPO que el citado (76); posible anexo o texto consolidado/derogado.",
+      "initial_fault_id": "F188"
+    },
+    "F123": {
+      "identity": "76fef92515403b1c6f1f",
+      "category": "ambiguous_valid",
+      "note": "Ley 16.170 art. 659 -> 'Capítulo II, \"Del Control\" del Título III' (multiple Título III/Capítulo II exist)",
+      "initial_fault_id": "F189"
+    },
+    "F124": {
+      "identity": "476b282300bc540d9f31",
+      "category": "extraction_fp",
+      "note": "\"artículo 108\" es de la propia Ley 16.226; la ley nombrada después es otra.",
+      "initial_fault_id": "F190"
+    },
+    "F125": {
+      "identity": "576f8d57399b013827e6",
+      "category": "extraction_fp",
+      "note": "Las secciones de la Ley 16.736 existen; contenedor anidado mal resuelto.",
+      "initial_fault_id": "F191"
+    },
+    "F126": {
+      "identity": "793013e68cdd394b31b6",
+      "category": "extraction_fp",
+      "note": "Las secciones de la Ley 16.736 existen; contenedor anidado mal resuelto.",
+      "initial_fault_id": "F192"
+    },
+    "F127": {
+      "identity": "28c711094927196318f3",
+      "category": "ambiguous_valid",
+      "note": "Ley 17.060 art. 4 -> Código Penal 'Título IV, excluyendo los Capítulos IV y V' omits Libro II",
+      "initial_fault_id": "F194"
+    },
+    "F128": {
+      "identity": "3acf5d27d18d7c707c88",
+      "category": "ambiguous_valid",
+      "note": "Ley 17.060 art. 4 -> Código Penal 'Título IV, excluyendo los Capítulos IV y V' omits Libro II",
+      "initial_fault_id": "F195"
+    },
+    "F129": {
+      "identity": "41f0ae93540d5731df82",
+      "category": "extraction_fp",
+      "note": "La lista de excepciones remite a la Ley 16.072 caps. VI y VII.",
+      "initial_fault_id": "F196"
+    },
+    "F130": {
+      "identity": "35f98e378101e57c5bd5",
+      "category": "extraction_fp",
+      "note": "Código Tributario Capítulo V Sección I (anidado).",
+      "initial_fault_id": "F198"
+    },
+    "F131": {
+      "identity": "a014a3bdf8cfe038af49",
+      "category": "extraction_fp",
+      "note": "Sección III, Capítulo IV de la Ley 17.556 (anidado).",
+      "initial_fault_id": "F200"
+    },
+    "F132": {
+      "identity": "9bc460ac7e8e9348b12c",
+      "category": "source_artifact",
+      "note": "Ley 18.172 art. 256 cita Capítulo II de la Ley 16.169; IMPO no expone ese capítulo como nodo.",
+      "initial_fault_id": "F201"
+    },
+    "F133": {
+      "identity": "cafd945f5fd23fbc3c74",
+      "category": "ambiguous_valid",
+      "note": "Capítulo II de la Ley 17.613, arts. 14 a 21: válido.",
+      "initial_fault_id": "F203"
+    },
+    "F134": {
+      "identity": "5fe5d8c067b535d4c954",
+      "category": "genuine_missing",
+      "note": "Ley 18.996 art. 33 -> 'Sección II del Capítulo III de la Ley N° 18.172' (inverted hierarchy; Ley 18.172 has Capítulo III of Sección II)",
+      "initial_fault_id": "F206"
+    },
+    "F135": {
+      "identity": "24ce966c570fc8a9d2b1",
+      "category": "ambiguous_valid",
+      "note": "Capítulo I de la Ley 19.121: válido.",
+      "initial_fault_id": "F207"
+    },
+    "F136": {
+      "identity": "8e07cc511da753d3d150",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 166 -> external 'Estatuto del Personal Militar' Capítulo I",
+      "initial_fault_id": "F209"
+    },
+    "F137": {
+      "identity": "68a94e4087d0138d32c4",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 166 -> external 'Estatuto del Personal Militar' Capítulo II",
+      "initial_fault_id": "F210"
+    },
+    "F138": {
+      "identity": "382f6bce095cc8e5bc54",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 166 -> external 'Estatuto del Personal Militar' Sección 3",
+      "initial_fault_id": "F211"
+    },
+    "F139": {
+      "identity": "8a36111cdd199d545523",
+      "category": "extraction_fp",
+      "note": "Capítulo I Sección III de la Ley 16.060 (anidado).",
+      "initial_fault_id": "F212"
+    },
+    "F140": {
+      "identity": "192043781b4f41403620",
+      "category": "genuine_missing",
+      "note": "Ley 19.889 (LUC) art. 183 -> 'Capítulo XIX del Título VIII de la Ley N° 18.437'; Ley 18.437 only has Títulos I–V and Capítulo XIX is under Título III",
+      "initial_fault_id": "F214"
+    },
+    "F141": {
+      "identity": "a63949d73cb50426eb2d",
+      "category": "genuine_missing",
+      "note": "Ley 20.130 art. 10 -> 'Sección IV del Capítulo IV del Título VII'; Capítulo IV has only Secciones I–III (IV–V are in Capítulo III)",
+      "initial_fault_id": "F215"
+    },
+    "F142": {
+      "identity": "e6ef440a2b647e1a2b4d",
+      "category": "genuine_missing",
+      "note": "Ley 20.130 art. 10 -> 'Sección V del Capítulo IV del Título VII'; Capítulo IV has only Secciones I–III (IV–V are in Capítulo III)",
+      "initial_fault_id": "F216"
+    },
+    "F143": {
+      "identity": "c98f5b0dea88632d420c",
+      "category": "extraction_fp",
+      "note": "\"Capítulo II del Título VII\" es de la propia Ley 20.130.",
+      "initial_fault_id": "F217"
+    },
+    "F144": {
+      "identity": "a648e5b9e9f41ee75927",
+      "category": "genuine_missing",
+      "note": "La Ley 16.713 no tiene Sección III (se divide en títulos); error del texto fuente.",
+      "initial_fault_id": "F218"
+    },
+    "F145": {
+      "identity": "46fc64f3de6355f742ec",
+      "category": "extraction_fp",
+      "note": "Ley 20.531 art. 106 agrega el art. 365 BIS al Código Penal (\"Agrégase ... el artículo 365 BIS\"); es la cláusula que lo crea, no una remisión. La copia del Código Penal aún no lo incluye.",
+      "initial_fault_id": "F219"
+    },
+    "F146": {
+      "identity": "9c057860d00946a115c0",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina al Capítulo IV (De las faltas contra la integridad física) del Libro III del Código Penal; sin Libro explícito resulta homónimo.",
+      "initial_fault_id": "F220"
+    },
+    "F147": {
+      "identity": "2740e00a7ce574a6af0a",
+      "category": "ambiguous_valid",
+      "note": "Ley 5.392 art. 1 (1916) -> cita histórica válida a 'Sección I del Libro IV del Código de Comercio'; el Libro IV fue derogado en 2008 por la Ley 18.387 art. 256 y IMPO ya no conserva esa sección.",
+      "initial_fault_id": "F222"
+    },
+    "F148": {
+      "identity": "ff38c59aef8b4688c770",
+      "category": "ambiguous_valid",
+      "note": "Ley 5.392 art. 6 (1916) -> cita histórica válida a 'Sección Segunda del Libro IV del Código de Comercio'; el Libro IV fue derogado en 2008 por la Ley 18.387 art. 256 y IMPO ya no conserva esa sección.",
+      "initial_fault_id": "F223"
+    },
+    "F149": {
+      "identity": "32272394c8ceba177d8b",
+      "category": "source_artifact",
+      "note": "Ley 7.690: encabezados invertidos en IMPO.",
+      "initial_fault_id": "F224"
+    },
+    "F150": {
+      "identity": "814d349f54eeeaa2efc2",
+      "category": "source_artifact",
+      "note": "Errata tipográfica en el texto IMPO de la Ley 7.690 art. 134 (\"artículo 1924\", año de la ley, en lugar del artículo de delitos electorales).",
+      "initial_fault_id": "F225"
+    },
+    "F151": {
+      "identity": "49e222789d2d5bf5a87a",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9526-1935 art. 8 sin nodo articulo 250 (contexto de norma externa, tabla o reglamento embebido): Asamblea de Productores (artículo 250). La Junta deberá constituirse de inmediat",
+      "initial_fault_id": "F232"
+    },
+    "F152": {
+      "identity": "fb2c188606e895ff34e3",
+      "category": "ambiguous_valid",
+      "note": "Contenedor repetido en la norma destino; la cita es válida pero ambigua.",
+      "initial_fault_id": "F235"
+    },
+    "F153": {
+      "identity": "15a1393eb6c6945e54c3",
+      "category": "source_artifact",
+      "note": "TOCAF art. 44 -> 'artículos 482 y 486 de esta ley' (un-renumbered Ley 15.903 reference retained in consolidated TOCAF)",
+      "initial_fault_id": "F239"
+    },
+    "F154": {
+      "identity": "ce650d9896a6845df4b3",
+      "category": "source_artifact",
+      "note": "TOCAF art. 44 -> 'artículos 482 y 486 de esta ley' (un-renumbered Ley 15.903 reference retained in consolidated TOCAF)",
+      "initial_fault_id": "F240"
+    },
+    "F155": {
+      "identity": "6572fdd700cf63cde2f8",
+      "category": "source_artifact",
+      "note": "TOCAF art. 65 -> 'artículo 505 de la presente ley (artículo 66 del TOCAF)' (un-renumbered Ley 15.903 reference retained in TOCAF)",
+      "initial_fault_id": "F241"
+    },
+    "F156": {
+      "identity": "297d9df2bfeca2f4669f",
+      "category": "source_artifact",
+      "note": "TOCAF art. 123 -> 'artículo 482 de esta ley' (un-renumbered Ley 15.903 reference retained in consolidated TOCAF)",
+      "initial_fault_id": "F242"
+    }
+  },
+  "phase": 4
+}

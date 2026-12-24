@@ -1,0 +1,39 @@
+fault_id,seed,identity,scope,src_norm,src_nr,target_norm,target_kind,target_nr,occurrence,detail
+F001,20261216,8d0e44306490334cbafc,external_node_ambiguous,codigo-aduanero/19276-2014,251,codigo-general-proceso/15982-1988,capitulo,II,1,á por lo dispuesto en el Capítulo II del Título V del Código General del Proceso en cuanto fue
+F002,20261216,24c40dd747fb2c753939,external_node,codigo-aguas/14859-1978,42,codigo-rural/10024-1941,articulo,364,1,quirido al amparo de los artículos 364 y 365 del Código Rural. El uso y aprovechamiento d
+F003,20261216,5cd4fdb7d9ca980f2e13,external_node,codigo-aguas/14859-1978,42,codigo-rural/10024-1941,articulo,365,1,quirido al amparo de los artículos 364 y 365 del Código Rural. El uso y aprovechamiento d
+F004,20261216,a04beb38fb135cba141e,internal_ambiguous,codigo-civil/16603-1994,947,codigo-civil/16603-1994,capitulo,III,1,"Lo dispuesto en el Capítulo III, Título II del Libro Cuarto, sobre las obligaciones condicionales y a pl"
+F005,20261216,8605bea9357dcdad5a29,internal_ambiguous,codigo-civil/16603-1994,1168,codigo-civil/16603-1994,capitulo,I,1,"es e indivisibles, en el Capítulo I, Título II del Libro Cuarto. (Artículo 1384, inciso 2o.). El heredero be"
+F006,20261216,26405b94d53818d6ba80,internal_ambiguous,codigo-civil/16603-1994,1313,codigo-civil/16603-1994,capitulo,IV,1,de las enumeradas en el Capítulo IV del siguiente Título. (Artículo 2176). (*)
+F007,20261216,0a1d7f5e7a8fefb3640e,internal,codigo-proceso-penal-2017/19293-2014,81-BIS,codigo-proceso-penal-2017/19293-2014,articulo,344-BIS,1,"n privación de libertad (artículo 344 BIS), extorsión (artículo 345) y secuestro (artí"
+F008,20261216,ada9e0bf2cc170e74116,internal,codigo-rural/10024-1941,206,codigo-rural/10024-1941,seccion,III,1,"enas a que se refiere el Capítulo III, Sección III, de este Código."
+F009,20261216,8fa0db240389e5fe3979,internal,codigo-rural/10024-1941,290,codigo-rural/10024-1941,seccion,XVI,1,"nte tienen: A) Título I. Sección XVI. ""Tabladas, Corrales de Abasto y Mataderos""."
+F010,20261216,c7ba4884c5b653f3200b,external_node_ambiguous,codigo-rural/10024-1941,51,codigo-civil/16603-1994,seccion,II,1,"ativas del Código Civil, Sección II, Título IV, Libro II, ""De las Servidumbres de paso"" (artículos 58"
+F011,20261216,b0c2419d611052c594cb,internal,decretos/146-2009,2,decretos/146-2009,articulo,7,1,"dos en el numeral 4) del artículo 7, el deudor deberá justificar los mismos."
+F012,20261216,2b89a0261a8df47e4c46,internal,decretos/146-2009,3,decretos/146-2009,articulo,7,1,equisito impuesto por el artículo 7° numeral 4.
+F013,20261216,b62a64ed652edfb54610,internal,leyes/13737-1969,224,leyes/13737-1969,articulo,355,1,eficio establecido en el artículo 355. Serán acreedores al mismo todos los funcion
+F014,20261216,d1764c121a60951c1324,external_node,leyes/13737-1969,314,codigo-rural/10024-1941,articulo,412,1,"de las disposiciones del artículo 412 del Código Rural, las algas y demás vegetale"
+F015,20261216,347454b59d1b2594419e,internal,leyes/14106-1973,83,leyes/14106-1973,capitulo,V,1,"umana en el mar (SOLAS), Capítulo V, Seguridad a la Navegación, Regla 4 (avisos"
+F016,20261216,0245eac5463adaad0b3a,internal_ambiguous,leyes/15903-1987,586,leyes/15903-1987,seccion,II,1,"ontos establecidos en la Sección 2 ""De los Contratos del Estado"", serán ajustad"
+F017,20261216,e51101cc60a1e597f93d,internal_ambiguous,leyes/16170-1990,659,leyes/16170-1990,capitulo,II,1,"Agréganse en el Capítulo II, ""Del Control"" del Título III de las Normas"
+F018,20261216,3ca6191a0cfd990e2425,internal,leyes/17016-1998,7,leyes/17016-1998,articulo,68,1,iciones contenidas en el artículo 68 incorporado por la presente ley.
+F019,20261216,3d5ee9e7b197e4b10b1e,external_node_ambiguous,leyes/17060-1998,4,codigo-penal/9155-1933,capitulo,IV,1,"ítulo IV, excluyendo los Capítulos IV y V, del Código Penal) y contra la economía y la"
+F020,20261216,f5d33bc5a3f1a4510043,external_node_ambiguous,leyes/17060-1998,4,codigo-penal/9155-1933,capitulo,V,1,"ítulo IV, excluyendo los Capítulos IV y V, del Código Penal) y contra la economía y la"
+F021,20261216,767c776979d51bd3e7cf,internal,leyes/17951-2006,13,leyes/17951-2006,articulo,310,1,"delitos previstos en los artículos 310 (homicidio), 316 (lesiones personales), 317"
+F022,20261216,fe4b1245b5407ba770c1,internal,leyes/18590-2009,4,leyes/18590-2009,articulo,134,1,"nto a lo dispuesto en el artículo 134, el Instituto del Niño y Adolescente del Uru"
+F023,20261216,b519ccd755fab80a4732,external_node,leyes/18996-2012,33,leyes/18172-2007,seccion,II,1,"ibutivos dispuesta en la Sección II del Capítulo III de la Ley N° 18.172, de 31 de agosto de 2007"
+F024,20261216,d0cf8b8b0fa371c7dd8c,internal,leyes/19090-2013,3,leyes/19090-2013,articulo,380,1,"nueva redacción dada al artículo 380, salvo en el caso de los actos realizados co"
+F025,20261216,fa9fd31ac754115a80db,internal,leyes/19775-2019,146,leyes/19775-2019,articulo,310,1,"l del Hombre"" Capítulo I artículo 310 (Homicidio); y Ley N° 18.026, de 25 de setie"
+F026,20261216,78fe3888368c70ca3304,internal_ambiguous,leyes/19775-2019,166,leyes/19775-2019,capitulo,I,1,"to del Personal Militar"" Capítulos I, II (Sección 3), III, IV, V, VI, VII, VIII, IX,"
+F027,20261216,df18df120363c4d2f5ba,internal_ambiguous,leyes/19775-2019,166,leyes/19775-2019,capitulo,II,1,"to del Personal Militar"" Capítulos I, II (Sección 3), III, IV, V, VI, VII, VIII, IX,"
+F028,20261216,850529702a45cc0e0eb4,internal_ambiguous,leyes/19775-2019,166,leyes/19775-2019,seccion,III,1,"ilitar"" Capítulos I, II (Sección 3), III, IV, V, VI, VII, VIII, IX, hasta la pr"
+F029,20261216,146a83d5a252ed87516a,external_node,leyes/19889-2020,183,leyes/18437-2008,capitulo,XIX,1,"El Capítulo XIX del Título VIII ""COORDINACIÓN DEL SISTEMA NACIONAL DE EDUCAC"
+F030,20261216,b12c17b2c3662ffc89ca,internal,leyes/20130-2023,10,leyes/20130-2023,seccion,IV,1,s por vejez e invalidez (Sección IV del Capítulo IV del Título VII). E) El adicional a las prestaciones no cont
+F031,20261216,4829c5b626ab86a251d7,internal,leyes/20130-2023,10,leyes/20130-2023,seccion,V,1,por discapacidad severa (Sección V del Capítulo IV del Título VII). F) El suplemento solidario creado por la p
+F032,20261216,a065a6548780268b52e1,internal,leyes/5392-1916,5,leyes/5392-1916,articulo,1545,1,ición del inciso 2.° del artículo 1545 no será aplicada sino después de transcurrid
+F033,20261216,4cede558f10926d2c452,external_node,leyes/5392-1916,1,codigo-comercio/817-1865,seccion,I,1,iones comprendidas en la Sección I del Libro IV del Código de Comercio vigente (artículos 15
+F034,20261216,8bbd449f0726db6eee3b,external_node,leyes/5392-1916,6,codigo-comercio/817-1865,seccion,II,1,Las disposiciones de la Sección Segunda del Libro IV del Código de Comercio señaladas actualmente
+F035,20261216,15a1393eb6c6945e54c3,internal,tocaf2012/150-2012,44,tocaf2012/150-2012,articulo,482,1,"ones establecidas en los artículos 482 y 486 de esta ley, amplíase para los Entes Autónom"
+F036,20261216,ce650d9896a6845df4b3,internal,tocaf2012/150-2012,44,tocaf2012/150-2012,articulo,486,1,"ones establecidas en los artículos 482 y 486 de esta ley, amplíase para los Entes Autónom"
+F037,20261216,6572fdd700cf63cde2f8,internal,tocaf2012/150-2012,65,tocaf2012/150-2012,articulo,505,1,isos noveno y décimo del artículo 505 de la presente ley (artículo 66 del TOCAF).
+F038,20261216,297d9df2bfeca2f4669f,internal,tocaf2012/150-2012,123,tocaf2012/150-2012,articulo,482,1,"os casos previstos en el artículo 482 de esta ley, cuando la naturaleza de la oper"

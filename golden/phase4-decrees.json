@@ -1,0 +1,477 @@
+{
+  "description": "Hand-verified Phase 4 regulatory-decree pilot golden corpus (6 landmark Executive Decrees out of 880 cataloged): checks structural counts, parent chains, repealed articles, and Track A/B references.",
+  "phase": 4,
+  "norms": {
+    "decretos/414-2009": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "expected_counts_by_kind": {
+        "titulo": 5,
+        "capitulo": 9,
+        "articulo": 41
+      },
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "parents": [["capitulo", "I"], ["titulo", "I"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "7",
+          "live": false,
+          "parents": [["capitulo", "IV"], ["titulo", "I"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "8",
+          "live": false,
+          "parents": [["capitulo", "IV"], ["titulo", "I"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "18",
+          "live": false,
+          "parents": [["capitulo", "I"], ["titulo", "III"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "23",
+          "live": true,
+          "parents": [["capitulo", "II"], ["titulo", "IV"]],
+          "track_b_internal": [],
+          "track_b_external": [
+            ["leyes/18331-2008", "articulo", "35"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "33",
+          "live": true,
+          "parents": [["titulo", "V"]],
+          "track_b_external": [
+            ["leyes/18331-2008", "articulo", "35"]
+          ]
+        }
+      ]
+    },
+    "decretos/232-2010": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "expected_counts_by_kind": {
+        "titulo": 8,
+        "capitulo": 11,
+        "articulo": 62
+      },
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "parents": [["capitulo", "I"], ["titulo", "I"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "19",
+          "live": true,
+          "parents": [["capitulo", "II"], ["titulo", "II"]],
+          "track_b_external": [
+            ["leyes/18381-2008", "articulo", "11"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "20",
+          "live": true,
+          "parents": [["capitulo", "II"], ["titulo", "II"]],
+          "track_b_internal": [],
+          "track_b_external": [
+            ["leyes/18381-2008", "articulo", "9"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "58",
+          "live": true,
+          "parents": [["titulo", "VII"]],
+          "track_b_internal": [],
+          "track_b_external": [
+            ["leyes/18381-2008", "articulo", "31"],
+            ["constitucion/1967-1967", "articulo", "24"],
+            ["constitucion/1967-1967", "articulo", "25"]
+          ]
+        }
+      ]
+    },
+    "decretos/96-2015": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "expected_counts_by_kind": {
+        "capitulo": 3,
+        "articulo": 19
+      },
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "parents": [["capitulo", "I"]],
+          "track_a_internal": [
+            ["articulo", "2"],
+            ["articulo", "3"],
+            ["articulo", "18"]
+          ],
+          "track_b_external": [
+            ["codigo-aduanero/19276-2014", "seccion", "II"],
+            ["codigo-aduanero/19276-2014", "seccion", "III"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "2",
+          "live": true,
+          "parents": [["capitulo", "I"]],
+          "track_a_internal": [
+            ["articulo", "3"],
+            ["articulo", "18"]
+          ],
+          "track_b_internal": [["articulo", "10"]],
+          "track_b_external": [
+            ["codigo-aduanero/19276-2014", "articulo", "16"],
+            ["codigo-aduanero/19276-2014", "articulo", "17"],
+            ["codigo-aduanero/19276-2014", "articulo", "18"],
+            ["codigo-civil/16603-1994", "articulo", "2308"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "7",
+          "live": true,
+          "parents": [["capitulo", "II"]],
+          "track_a_internal": [["articulo", "18"]],
+          "track_b_external": [
+            ["codigo-aduanero/19276-2014", "articulo", "22"]
+          ]
+        }
+      ]
+    },
+    "decretos/146-2009": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "expected_counts_by_kind": {
+        "articulo": 5
+      },
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "parents": [],
+          "track_b_external": [
+            ["leyes/18387-2008", "articulo", "4"],
+            ["leyes/16060-1989", "articulo", "91"],
+            ["leyes/18083-2006", "articulo", "100"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "2",
+          "live": true,
+          "track_b_external": [
+            ["leyes/18387-2008", "articulo", "7"],
+            ["leyes/18387-2008", "articulo", "7"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "3",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["leyes/18387-2008", "articulo", "7"],
+            ["leyes/18387-2008", "articulo", "7"]
+          ]
+        }
+      ]
+    },
+    "decretos/327-2020": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "expected_counts_by_kind": {
+        "articulo": 3
+      },
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "parents": []
+        },
+        {
+          "kind": "articulo",
+          "nr": "2",
+          "live": true,
+          "parents": []
+        },
+        {
+          "kind": "articulo",
+          "nr": "3",
+          "live": true,
+          "parents": []
+        }
+      ]
+    },
+    "decretos/64-2020": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "expected_counts_by_kind": {
+        "capitulo": 5,
+        "articulo": 18
+      },
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "parents": [["capitulo", "I"]],
+          "track_a_internal": [["articulo", "2"]],
+          "track_b_external": [
+            ["leyes/19670-2018", "articulo", "37"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "5",
+          "live": true,
+          "parents": [["capitulo", "III"]],
+          "track_b_external": [
+            ["leyes/18331-2008", "articulo", "12"],
+            ["leyes/19670-2018", "articulo", "39"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "6",
+          "live": true,
+          "parents": [["capitulo", "III"]],
+          "track_a_internal": [["articulo", "7"]],
+          "track_b_external": [
+            ["leyes/18331-2008", "capitulo", "IV"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "10",
+          "live": true,
+          "parents": [["capitulo", "IV"]],
+          "track_b_external": [
+            ["leyes/19670-2018", "articulo", "40"],
+            ["leyes/18331-2008", "articulo", "4"]
+          ]
+        }
+      ]
+    },
+    "decretos/317-2010": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "12",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["leyes/18315-2008", "articulo", "92"],
+            ["leyes/18315-2008", "articulo", "93"],
+            ["leyes/18315-2008", "articulo", "94"],
+            ["leyes/18315-2008", "articulo", "95"],
+            ["leyes/18315-2008", "articulo", "96"],
+            ["leyes/18315-2008", "articulo", "97"],
+            ["leyes/18315-2008", "articulo", "98"],
+            ["leyes/18315-2008", "articulo", "99"],
+            ["leyes/18315-2008", "articulo", "100"],
+            ["leyes/18315-2008", "articulo", "101"],
+            ["leyes/18315-2008", "articulo", "102"],
+            ["leyes/18315-2008", "articulo", "103"],
+            ["leyes/18315-2008", "articulo", "104"],
+            ["leyes/18315-2008", "articulo", "105"],
+            ["leyes/18315-2008", "articulo", "106"],
+            ["leyes/18315-2008", "articulo", "107"],
+            ["leyes/18315-2008", "articulo", "108"],
+            ["leyes/18315-2008", "articulo", "109"],
+            ["leyes/18315-2008", "articulo", "110"],
+            ["leyes/18315-2008", "articulo", "111"],
+            ["leyes/18315-2008", "capitulo", "V"],
+            ["leyes/18315-2008", "seccion", "I"]
+          ]
+        }
+      ]
+    },
+    "decretos/150-2007": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "3-BIS",
+          "live": true,
+          "track_b_out_of_scope": [
+            ["<regulated_title>", "articulo", "7"],
+            ["<regulated_title>", "articulo", "7"],
+            ["<regulated_title>", "articulo", "21"],
+            ["<regulated_title>", "articulo", "7-TER"]
+          ]
+        }
+      ]
+    },
+    "decretos/290-2008": {
+      "comment": "P2: 'capítulo 87 de la NCM' es un capítulo arancelario, no una remisión normativa interna.",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "2",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [],
+          "track_b_out_of_scope": []
+        }
+      ]
+    },
+    "decretos/335-1990": {
+      "comment": "Track B: artículos inexistentes en el decreto, citados sin norma en un artículo que habla de la ley reglamentada, son de la Ley 16.060 (art. 2). Las autocitas del decreto se conservan (art. 16).",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "2",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["leyes/16060-1989", "articulo", "418"],
+            ["leyes/16060-1989", "articulo", "340"],
+            ["leyes/16060-1989", "articulo", "252"],
+            ["leyes/16060-1989", "articulo", "409"],
+            ["leyes/16060-1989", "articulo", "416"],
+            ["leyes/16060-1989", "articulo", "253"],
+            ["leyes/16060-1989", "articulo", "409"],
+            ["leyes/16060-1989", "articulo", "410"],
+            ["leyes/16060-1989", "articulo", "411"],
+            ["leyes/16060-1989", "articulo", "418"],
+            ["leyes/16060-1989", "articulo", "412"]
+          ],
+          "track_b_out_of_scope": []
+        },
+        {
+          "kind": "articulo",
+          "nr": "16",
+          "live": true,
+          "track_b_internal": [
+            ["articulo", "2"],
+            ["articulo", "3"],
+            ["articulo", "4"]
+          ],
+          "track_b_external": [],
+          "track_b_out_of_scope": []
+        }
+      ]
+    },
+    "decretos/158-2017": {
+      "comment": "El encabezado de las tasas de patentes remite al artículo 117 de la Ley 17.164. La Ley 18.719 da la redacción. El art. 45 pertenece a la ley de patentes.",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["leyes/17011-1998", "articulo", "99"],
+            ["leyes/18719-2010", "articulo", "395"],
+            ["leyes/17164-1999", "articulo", "117"],
+            ["leyes/18719-2010", "articulo", "400"],
+            ["leyes/17164-1999", "articulo", "45"]
+          ],
+          "track_b_out_of_scope": []
+        }
+      ]
+    },
+    "decretos/99-2015": {
+      "comment": "Autocita de decreto: \"artículo 14 del presente decreto\" es del decreto, no de la Constitución.",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "16",
+          "live": true,
+          "track_b_internal": [
+            ["articulo", "14"]
+          ],
+          "track_b_external": [],
+          "track_b_out_of_scope": []
+        }
+      ]
+    },
+    "decretos/241-2007": {
+      "comment": "Autocita de decreto: \"Artículo 2° de este Decreto\" no es del Decreto-Ley 14.411 nombrado antes.",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "track_b_internal": [
+            ["articulo", "2"]
+          ],
+          "track_b_external": [
+            ["decretos-ley/14411-1975", "articulo", "1"],
+            ["decretos-ley/14411-1975", "articulo", "5"]
+          ],
+          "track_b_out_of_scope": []
+        }
+      ]
+    },
+    "decretos/440-2022": {
+      "comment": "Título de la división entre paréntesis: las Secciones I y II del Libro I son del Decreto 500/991 nombrado después del paréntesis.",
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "24",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [],
+          "track_b_out_of_scope": [
+            ["Decreto N° 500/991", "seccion", "I"],
+            ["Decreto N° 500/991", "seccion", "II"]
+          ]
+        }
+      ]
+    }
+  }
+}

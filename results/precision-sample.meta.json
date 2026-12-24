@@ -1,0 +1,12 @@
+{
+  "phase": 4,
+  "seed": 20261219,
+  "per_stratum": 150,
+  "full_corpus": false,
+  "cache_dir": "golden/fixtures",
+  "norm_ids": [],
+  "population_by_stratum": {
+    "internal": 14700,
+    "external_in_scope": 26737
+  }
+}

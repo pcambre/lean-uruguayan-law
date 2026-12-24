@@ -1,0 +1,365 @@
+{
+  "description": "Hand-verified Phase 2 golden corpus covering rank-aware heading nesting, secArticulo repealed ranges, Latin/numeric suffixes, collapsed (*) amending articles, and cross-code references.",
+  "phase": 2,
+  "norms": {
+    "codigo-civil/16603-1994": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "range_unparsed",
+        "range_not_repealed",
+        "collapsed_unexplained",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "parents": [["titulo", "PRELIMINAR"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "21",
+          "live": true,
+          "parents": [["titulo", "I"], ["libro", "I"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "105",
+          "live": false,
+          "parents": [["capitulo", "III"], ["titulo", "V"], ["libro", "I"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "131",
+          "live": false,
+          "parents": [["seccion", "II"], ["capitulo", "IV"], ["titulo", "V"], ["libro", "I"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "140",
+          "live": false,
+          "parents": [["seccion", "II"], ["capitulo", "IV"], ["titulo", "V"], ["libro", "I"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "144",
+          "live": false,
+          "parents": [["seccion", "II"], ["capitulo", "IV"], ["titulo", "V"], ["libro", "I"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "1960",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "1977",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "1988",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "1990",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "1997",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "2001",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "2019",
+          "live": false,
+          "parents": [["seccion", "VI"], ["capitulo", "II"], ["titulo", "VII"], ["parte", "II"], ["libro", "IV"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "2050",
+          "live": false,
+          "parents": [["seccion", "VI"], ["capitulo", "II"], ["titulo", "VII"], ["parte", "II"], ["libro", "IV"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "2390",
+          "live": true,
+          "parents": [["titulo", "FINAL"], ["parte", "II"], ["libro", "IV"]]
+        }
+      ]
+    },
+    "codigo-comercio/817-1865": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "range_unparsed",
+        "range_not_repealed",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1764",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "1781",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "1785",
+          "live": false
+        },
+        {
+          "kind": "articulo",
+          "nr": "1786",
+          "live": true,
+          "parents": [["titulo", "FINAL"], ["libro", "IV"]]
+        }
+      ]
+    },
+    "codigo-penal/9155-1933": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "unrecognized_headings",
+        "range_unparsed",
+        "collapsed_unexplained",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "26",
+          "live": true,
+          "parents": [["capitulo", "I"], ["titulo", "II"], ["libro", "I"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "74",
+          "live": true
+        },
+        {
+          "kind": "articulo",
+          "nr": "149-BIS",
+          "live": true,
+          "parents": [["capitulo", "I"], ["titulo", "III"], ["libro", "II"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "272",
+          "live": true,
+          "parents": [["capitulo", "IV"], ["titulo", "X"], ["libro", "II"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "272-BIS",
+          "live": true,
+          "parents": [["capitulo", "IV"], ["titulo", "X"], ["libro", "II"]]
+        }
+      ]
+    },
+    "codigo-ninez-adolescencia/17823-2004": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "range_unparsed",
+        "range_not_repealed",
+        "collapsed_unexplained",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "35-BIS",
+          "live": true,
+          "parents": [["capitulo", "VII"]],
+          "track_b_external": [["codigo-penal/9155-1933", "articulo", "279-B"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "58",
+          "live": true,
+          "track_b_external": [
+            ["codigo-general-proceso/15982-1988", "articulo", "338"],
+            ["codigo-penal/9155-1933", "articulo", "239"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "120-6",
+          "live": true
+        },
+        {
+          "kind": "articulo",
+          "nr": "132-6",
+          "live": true,
+          "parents": [["capitulo", "XI"]],
+          "track_b_internal": [
+            ["articulo", "132-1"],
+            ["articulo", "132-2"],
+            ["articulo", "132-3"],
+            ["articulo", "132-4"],
+            ["articulo", "133"],
+            ["articulo", "140"]
+          ],
+          "track_b_external": [
+            ["codigo-general-proceso/15982-1988", "articulo", "350"]
+          ]
+        }
+      ]
+    },
+    "codigo-proceso-penal-2017/19293-2014": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "range_unparsed",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "369",
+          "live": true,
+          "track_b_external": [
+            ["codigo-general-proceso/15982-1988", "seccion", "VI"]
+          ]
+        }
+      ]
+    },
+    "codigo-rural/10024-1941": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "51",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": [
+            ["codigo-civil/16603-1994", "articulo", "581"],
+            ["codigo-civil/16603-1994", "articulo", "582"],
+            ["codigo-civil/16603-1994", "articulo", "583"],
+            ["codigo-civil/16603-1994", "articulo", "584"],
+            ["codigo-civil/16603-1994", "articulo", "585"],
+            ["codigo-civil/16603-1994", "articulo", "586"],
+            ["codigo-civil/16603-1994", "articulo", "587"],
+            ["codigo-civil/16603-1994", "articulo", "588"],
+            ["codigo-civil/16603-1994", "seccion", "II"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "176",
+          "live": true
+        },
+        {
+          "kind": "articulo",
+          "nr": "259",
+          "live": true,
+          "parents": [["capitulo", "III"], ["seccion", "III"]]
+        }
+      ]
+    },
+    "tocaf2012/150-2012": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "41",
+          "live": true,
+          "track_b_internal": [],
+          "track_b_external": []
+        }
+      ]
+    },
+    "codigo-aguas/14859-1978": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "unrecognized_headings",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "42",
+          "live": true,
+          "track_b_external": [
+            ["codigo-rural/10024-1941", "articulo", "364"],
+            ["codigo-rural/10024-1941", "articulo", "365"]
+          ]
+        }
+      ]
+    },
+    "leyes/19889-2020": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "unrecognized_headings",
+        "collapsed_unexplained",
+        "duplicate_keys"
+      ],
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "parents": [["capitulo", "I"], ["seccion", "I"]],
+          "track_b_internal": []
+        },
+        {
+          "kind": "articulo",
+          "nr": "2",
+          "live": true,
+          "parents": [["capitulo", "I"], ["seccion", "I"]],
+          "track_b_internal": []
+        },
+        {
+          "kind": "articulo",
+          "nr": "318",
+          "live": false,
+          "parents": [["capitulo", "III"], ["seccion", "V"]],
+          "track_b_internal": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,157 @@
+scope,src_norm,src_nr,target_norm,target_kind,target_nr,detail,containers
+external_node_ambiguous,codigo-aduanero/19276-2014,251,codigo-general-proceso/15982-1988,capitulo,II,á por lo dispuesto en el Capítulo II del Título V del Código General del Proceso en cuanto fue,titulo:V
+external_node,codigo-aguas/14859-1978,42,codigo-rural/10024-1941,articulo,364,quirido al amparo de los artículos 364 y 365 del Código Rural. El uso y aprovechamiento d,
+external_node,codigo-aguas/14859-1978,42,codigo-rural/10024-1941,articulo,365,quirido al amparo de los artículos 364 y 365 del Código Rural. El uso y aprovechamiento d,
+internal_ambiguous,codigo-civil/16603-1994,947,codigo-civil/16603-1994,capitulo,III,"Lo dispuesto en el Capítulo III, Título II del Libro Cuarto, sobre las obligaciones condicionales y a pl",titulo:II/libro:IV
+internal_ambiguous,codigo-civil/16603-1994,1168,codigo-civil/16603-1994,capitulo,I,"es e indivisibles, en el Capítulo I, Título II del Libro Cuarto. (Artículo 1384, inciso 2o.). El heredero be",titulo:II/libro:IV
+internal_ambiguous,codigo-civil/16603-1994,1313,codigo-civil/16603-1994,capitulo,IV,de las enumeradas en el Capítulo IV del siguiente Título. (Artículo 2176). (*),
+internal,codigo-rural/10024-1941,206,codigo-rural/10024-1941,seccion,III,"enas a que se refiere el Capítulo III, Sección III, de este Código.",capitulo:III
+internal,codigo-rural/10024-1941,290,codigo-rural/10024-1941,seccion,XVI,"nte tienen: A) Título I. Sección XVI. ""Tabladas, Corrales de Abasto y Mataderos"".",
+external_node_ambiguous,codigo-rural/10024-1941,51,codigo-civil/16603-1994,seccion,II,"ativas del Código Civil, Sección II, Título IV, Libro II, ""De las Servidumbres de paso"" (artículos 58",titulo:IV/libro:II
+internal,decretos-ley/10314-1943,33,decretos-ley/10314-1943,seccion,III,"serán presentados en la Sección Tercera de la Secretaría General, la que les estable",
+external_node,decretos-ley/14189-1974,182,decretos/716-1971,articulo,14,"de Honor de la Policía (artículo 14 del Decreto Nº 716/971, de 1º de noviembre d",
+external_node,decretos-ley/14189-1974,279,decretos/418-1973,articulo,247,", artículos 235 a 242, y artículo 247, decreto N.o 418/973, de 8 de junio de 1973",
+external_node,decretos-ley/14219-1974,102,leyes/13659-1968,seccion,I,"das en el Capítulo VII y Sección I del Capítulo VIII, los contratos de arrendamientos celebrados",capitulo:VIII
+external_node,decretos-ley/14252-1974,25,decretos/104-1968,articulo,84,"to por el apartado 7 del artículo 84 del Decreto Nº 104/968, de 6 de febrero de 1",
+external_node,decretos-ley/14252-1974,216,decretos-ley/14165-1974,articulo,9,"to a que se refieren los artículos 9° y siguientes de la Ley Nº 14.165, de 7 de ma",
+external_node,decretos-ley/14327-1974,1,leyes/14105-1973,articulo,578,"onarios amparados por el artículo 578 de la ley 14.105, de 14 de marzo de 1973.",
+internal,decretos/11-2020,2,decretos/11-2020,articulo,5,or el inciso segundo del artículo 5° del presente Decreto.,
+internal,decretos/120-2019,11,decretos/120-2019,capitulo,I,los artículos 1 y 2 del Capítulo I y en el artículo 8 del Capítulo II regirán t,
+external_node,decretos/124-2010,1,decretos/110-1982,articulo,30,Modifícase el artículo 30 del Decreto Reglamentario N° 110/82 de 26 de,
+external_node,decretos/148-2007,70,decretos-ley/14411-1975,articulo,63,1 del inciso segundo del artículo 63°. Cuando los beneficios salariales a que refi,
+external_node,decretos/15-2019,23,decretos/349-2005,articulo,2,"ido en el numeral 9° del artículo 2° y el artículo 23 del Decreto 349/005, de 21",
+external_node,decretos/15-2019,23,decretos/349-2005,articulo,23,"9° del artículo 2° y el artículo 23 del Decreto 349/005, de 21 de setiembre de 2",
+external_node_ambiguous,decretos/15-2024,1,codigo-aeronautico/14305-1974,capitulo,II,ase el Reglamento de los Capítulos II (Servicios de Transporte Aéreo Público) y II,
+external_node_ambiguous,decretos/160-2019,4,leyes/19307-2014,capitulo,IV,"rde a lo dispuesto en el Capítulo IV, artículos 130 al 133 de la Ley N° 19.307.",
+external_node_ambiguous,decretos/160-2019,5,leyes/19307-2014,capitulo,III,"rde a lo dispuesto en el Capítulo III, artículo 121 de la Ley N° 19307.",
+internal,decretos/163-1986,9,decretos/163-1986,capitulo,VII,anciones previstas en el Capítulo VII.,
+external_node_ambiguous,decretos/170-2024,3,leyes/19973-2021,seccion,II,con lo establecido en la Sección Segunda del Capítulo Cuatro de la Ley de Promoción d,
+external_node,decretos/182-2013,39,decretos/349-2005,articulo,19,"de lo establecido en el artículo 19 del Decreto 349/005, de 21 de setiembre de 2",
+internal,decretos/192-2003,1,decretos/192-2003,seccion,IV,"ONOGRAMA DE OBRAS"" de la Sección 4 ""OBRAS NUEVAS"", del Anexo A ""BASES TECNICAS""",
+internal,decretos/192-2003,2,decretos/192-2003,seccion,IV,"CTO Y CRONOGRAMA"", de la Sección 4 ""OBRAS NUEVAS"", del Anexo A ""BASES TECNICAS""",
+internal,decretos/192-2003,3,decretos/192-2003,seccion,IV,"1 ""GENERALIDADES"", de la Sección 4 ""OBRAS NUEVAS"", del Anexo A ""BASES TECNICAS""",
+internal,decretos/202-2024,15,decretos/202-2024,articulo,16,administrados por ARCE. Artículo 16 (Potestad sancionatoria).- ARCE elaborará pa,
+internal,decretos/220-1990,4,decretos/220-1990,capitulo,IV,uales artículos 44 a 53 (Capítulo IV) pasarán a tener la numeración del 48 al 57.,
+external_node,decretos/220-1990,2,decretos/878-1971,capitulo,III,"Agrégase al Capítulo III del decreto 878/971, la siguiente sección: S",
+external_node,decretos/220-1990,2,decretos/878-1971,seccion,VI,"1, la siguiente sección: SECCION SEXTA DEPARTAMENTO DE AUTOMOTORES ""ARTICULO 44) El",
+external_node,decretos/220-1998,34,decretos/412-1992,articulo,8,uarios definidos por los artículos 8º del Decreto Nº 412/992 de 1º de setiembre de,
+external_node,decretos/241-2000,1,decretos/275-1999,articulo,6,"e) del apartado 6.3 del artículo 6º del Decreto Nº 275/999, de 14 de setiembre d",
+internal,decretos/242-2019,13,decretos/242-2019,articulo,90,litación previstos en el artículo 90 del presente Decreto. Se deberá adjuntar al,
+internal,decretos/256-2002,23,decretos/256-2002,articulo,81,"autoridad indicada en el artículo 81, tomarán en debida consideración las obligac",
+external_node_ambiguous,decretos/294-2013,1,leyes/18437-2008,capitulo,I,"para la educación toda. (Capítulo I y II, Ley 18.437).",
+external_node_ambiguous,decretos/294-2013,1,leyes/18437-2008,capitulo,II,"para la educación toda. (Capítulo I y II, Ley 18.437).",
+external_node,decretos/294-2019,4,decretos/349-2005,articulo,2,"texto del numeral 34 del artículo 2° del Decreto N° 349/005, de 21 de setiembre d",
+external_node_ambiguous,decretos/30-2003,42,codigo-penal/9155-1933,capitulo,IV,"ítulo IV, excluyendo los Capítulos IV y V del Código Penal y arts. 8º, 9º y 30 de la l",
+external_node_ambiguous,decretos/30-2003,42,codigo-penal/9155-1933,capitulo,V,"ítulo IV, excluyendo los Capítulos IV y V del Código Penal y arts. 8º, 9º y 30 de la l",
+external_node_ambiguous,decretos/317-2010,12,leyes/18315-2008,seccion,I,"averiguación de delitos, Sección I, Denuncia, Artículos 92 a 111).",
+internal,decretos/32-2021,6,decretos/32-2021,capitulo,II,"to, serán aplicables los Capítulos II (Transporte) o IV (Documentación de tenencia",
+external_node,decretos/323-2001,1,leyes/17292-2001,seccion,VII,"ones que se amparen a la Sección VII, Titulo III de la Ley Nº 17.292 del 25 de enero de 2001,",titulo:III
+external_node,decretos/323-2001,25,leyes/17292-2001,seccion,VII,"orizontal previsto en la sección VII, titulo III, de la ley que se reglamenta. A tal efecto s",titulo:III
+external_node,decretos/325-1984,122,leyes/8733-1931,articulo,973,"o de Procedimiento Civil Artículo 973 inciso 2º, ley 8.733, de 17 de junio de 1931",
+external_node,decretos/325-1984,139,decretos-ley/15514-1983,articulo,135,"inscripción provisoria (Artículo 135, Ley 15.514, Artículo 54). Estas comunicacio",
+internal,decretos/328-1976,1,decretos/328-1976,seccion,VI,"r los artículos 60 a 68, Sección 6, Capítulo 2, Título 33 del T.O. 1976 en las condiciones que se esta",capitulo:II/titulo:33
+external_node,decretos/335-1990,3,leyes/16060-1989,seccion,VI,los indicados en la sub sección VI de la sección V del capitulo II de la Ley que se reglamenta.- Las obligacion,seccion:V/capitulo:II
+internal,decretos/354-1999,24,decretos/354-1999,capitulo,V,e indican en el presente Capítulo V así como en el Capítulo VI de este decreto.,
+internal,decretos/354-1999,24,decretos/354-1999,capitulo,VI,apítulo V así como en el Capítulo VI de este decreto. La Junta Asesora abrirá los,
+external_node_ambiguous,decretos/354-1999,1,codigo-penal/9155-1933,capitulo,IV,"ítulo IV, excluyendo los Capítulos IV y V del Código Penal), y contra la Economía y la",
+external_node_ambiguous,decretos/354-1999,1,codigo-penal/9155-1933,capitulo,V,"ítulo IV, excluyendo los Capítulos IV y V del Código Penal), y contra la Economía y la",
+external_node,decretos/356-1976,7,decretos/638-1971,capitulo,X,"n por lo dispuesto en el Capítulo X del decreto 638/971, de 5 de octubre de 1971",
+internal,decretos/364-2007,9,decretos/364-2007,capitulo,VIII,Capítulo VIII- De la Cancelación de los Proyectos declarad,
+external_node,decretos/379-2002,4,decretos/435-1994,articulo,2,"revia establecida por el artículo 2 del Decreto No. 435/994, de 21 de setiembre",
+external_node,decretos/383-1978,1-29,leyes/14106-1973,capitulo,VIII,rme a lo dispuesto en el Capítulo VIII y por aplicación del artículo 326 de la ley,
+internal,decretos/40-1997,11,decretos/40-1997,capitulo,III,o Internacional y con el Cap. III de las normas Sanitarias del Mercosur.,
+internal,decretos/413-2023,96,decretos/413-2023,articulo,107,ados conforme dispone el artículo 107 del presente Decreto o su integración al hab,
+external_node,decretos/413-2023,73,decretos/399-1995,articulo,122,"revisto en el mencionado artículo 122 y en el artículo 68 del Decreto N° 399/995,",
+internal,decretos/442-2011,10,decretos/442-2011,articulo,2,"cálculos definidos en el artículo 2° y elaborará, en conjunto con la Corporación",
+external_node_ambiguous,decretos/452-1988,4,leyes/15939-1987,capitulo,I,bosques en el Título IV. Capítulo I de la ley 15.939 y su respectiva reglamentac,
+external_node,decretos/485-1976,1,decretos/643-1971,capitulo,I,"Derógase el Título VIII, Capítulos I y V del decreto 643/971, del 5 de octubre de 197",titulo:VIII
+external_node,decretos/485-1976,1,decretos/643-1971,capitulo,V,"Derógase el Título VIII, Capítulos I y V del decreto 643/971, del 5 de octubre de 197",titulo:VIII
+internal,decretos/597-1988,96,decretos/597-1988,capitulo,VIII,"ista por el artículo 43, Capítulo 8, Título 1 del T.O. 1987, en los casos en que el solici",titulo:I
+internal,decretos/614-1992,2,decretos/614-1992,articulo,17-BIS,raciones previstas en el artículo 17 bis a que se refiere el artículo 2 de la ley 16.,
+external_node,decretos/619-1992,3,decretos/371-1970,articulo,2,"Derógase los artículos 2, 3 y 4 de la Reglamentación del artículo 78 de la L",
+external_node,decretos/619-1992,3,decretos/371-1970,articulo,3,"Derógase los artículos 2, 3 y 4 de la Reglamentación del artículo 78 de la L",
+external_node,decretos/619-1992,3,decretos/371-1970,articulo,4,"Derógase los artículos 2, 3 y 4 de la Reglamentación del artículo 78 de la L",
+internal,decretos/637-1989,7,decretos/637-1989,articulo,23,febrero de 1987 y por el artículo 23 del presente decreto y las elaboraciones de,
+external_node_ambiguous,decretos/647-1979,1,codigo-aeronautico/14305-1974,capitulo,III,se la Reglamentación del Capítulo III -Registro Nacional de Aeronaves- del Título,
+internal,decretos/69-2019,2,decretos/69-2019,articulo,302,"la redacción dada por el Artículo 302 de la Ley N° ocupados o vacantes, que tendrá",
+internal,decretos/692-1986,8-REGLAMENTACION,decretos/692-1986,articulo,7,"ción a que se refiere el artículo 7º inciso 1, ante la correspondiente oficina de",
+internal,decretos/692-1986,13-REGLAMENTACION,decretos/692-1986,articulo,4,"erdo a lo previsto en el artículo 4º, inciso d, de la presente Reglamentación.",
+internal,decretos/771-1979,8,decretos/771-1979,capitulo,III,onsiderarse integrado al Capítulo III del decreto; B) (*),
+internal,decretos/79-2020,2,decretos/79-2020,seccion,C,"iales comprendidas en la sección C, divisiones 10 a 33 y las clases 38210, 3822",
+external_node,decretos/800-1987,2,decretos/762-1973,articulo,14,"cido en el Inciso 1º del artículo 14 del decreto 762/973, de 13 de setiembre de 1",
+external_node,decretos/82-2001,2,leyes/17016-1998,capitulo,XII,terias reguladas por los Capítulos XII y XIII de la Ley Nº 17.016 de 22 de octubre de 1998,
+external_node,decretos/82-2001,2,leyes/17016-1998,capitulo,XIII,terias reguladas por los Capítulos XII y XIII de la Ley Nº 17.016 de 22 de octubre de 1998,
+internal,decretos/94-1988,13,decretos/94-1988,capitulo,VI,4 de diciembre de 1986 - Capítulo VI).,
+external_node,decretos/96-1990,9,decretos/412-1992,articulo,8,uarios definidos por los artículos 8° del Decreto Nº 412/992 de 1º de setiembre de,
+internal,leyes/10793-1946,6,leyes/10793-1946,articulo,100,e del sueldo respectivo (artículo 100).,
+internal,leyes/10793-1946,17,leyes/10793-1946,capitulo,V,"por lo dispuesto por el Libro III, Título VI, Capítulo V; Sección II del Código Civil; B) Las adjudic",titulo:VI/libro:III
+external_node_ambiguous,leyes/10793-1946,17,codigo-civil/16603-1994,seccion,II,", Título VI, Capítulo V; Sección II del Código Civil; B) Las adjudicaciones hech",
+internal,leyes/10895-1947,5,leyes/10895-1947,seccion,C,"ar 4º (C) _____ "" 900.00 Sección C - Pagos A) Fijos: 1 Ayudante (figuraba con i",
+internal,leyes/10940-1947,51,leyes/10940-1947,capitulo,VII,la forma prevista en el Capítulo VII de la ley.,
+external_node_ambiguous,leyes/11035-1948,8,codigo-penal/9155-1933,capitulo,II,"taria, de acuerdo con el Capítulo II del Título VIII del Código Penal, en lo aplicable. La negati",titulo:VIII
+external_node_ambiguous,leyes/11617-1950,37,codigo-civil/16603-1994,capitulo,II,eclaratoria de ausencia (Capítulo II Título IV) del Código Civil) del jubilado y las del af,titulo:IV
+external_node_ambiguous,leyes/11617-1950,56,codigo-penal/9155-1933,capitulo,II,"a las disposiciones del capítulo II, título VIII del Código Penal.(*)",titulo:VIII
+external_node,leyes/11925-1953,46,leyes/11490-1950,articulo,111,"31 de diciembre de 1936, artículos 111, 121, 131, 134 y 135; artículos 16 a 19 de la ley Nº 11.490, de 1",
+external_node,leyes/11925-1953,46,leyes/11490-1950,articulo,121,"31 de diciembre de 1936, artículos 111, 121, 131, 134 y 135; artículos 16 a 19 de la ley Nº 11.490, de 1",
+external_node,leyes/11925-1953,46,leyes/11490-1950,articulo,131,"31 de diciembre de 1936, artículos 111, 121, 131, 134 y 135; artículos 16 a 19 de la ley Nº 11.490, de 1",
+external_node,leyes/11925-1953,46,leyes/11490-1950,articulo,134,"31 de diciembre de 1936, artículos 111, 121, 131, 134 y 135; artículos 16 a 19 de la ley Nº 11.490, de 1",
+external_node,leyes/11925-1953,46,leyes/11490-1950,articulo,135,"31 de diciembre de 1936, artículos 111, 121, 131, 134 y 135; artículos 16 a 19 de la ley Nº 11.490, de 1",
+external_node,leyes/11925-1953,60,leyes/10757-1946,capitulo,VI,"Sustitúyense el Capítulo VI, de la Ley Orgánica Militar Nº 10.757, artíc",
+external_node,leyes/12492-1958,15,leyes/12374-1957,articulo,7,"y 4° apartados de dicho artículo 7° y por el artículo 3° de la ley N° 12.374, de",
+internal,leyes/12738-1960,6,leyes/12738-1960,capitulo,V,"con cargo al inciso 25, Capítulo V, ""Servicios Generales"" del Presupuesto Gener",
+external_node,leyes/12804-1960,371,leyes/8007-1926,articulo,2-D,"cio de Trasmisiones: 32) Artículo 2° D) de la ley N° 8.007, de 22 de octubre de 192",
+external_node,leyes/13032-1961,49,leyes/12011-1953,articulo,7,"l impuesto creado por el artículo 7° de la ley N° 12.011, del 16 de octubre de 19",
+external_node,leyes/13145-1963,2,leyes/10050-1941,capitulo,III,"ulo V del Título II y el Capítulo III del Título V de la Ley Orgánica Militar N° 10.050, refere",titulo:V
+external_node,leyes/13145-1963,12,leyes/12275-1956,articulo,11,"ormal determinados en el artículo 11 de la ley N° 12.275, el Poder Ejecutivo proc",
+external_node,leyes/13320-1964,125,leyes/12802-1960,articulo,161,"rdo a lo dispuesto en el artículo 161 de la ley Nº 12.802, de 30 de noviembre de 1",
+external_node,leyes/13320-1964,125,leyes/12802-1960,articulo,158,"noviembre de 1960, y el artículo 158 de la misma ley. El titular que resulte desi",
+internal,leyes/13637-1967,222,leyes/13637-1967,articulo,409,la redacción dada en el artículo 409 de esta ley. (*),
+external_node,leyes/13659-1968,5,leyes/13292-1964,articulo,89,"nte, lo dispuesto por el artículo 89.(*)",
+external_node,leyes/13737-1969,53,leyes/13608-1967,capitulo,III,"l Título V, artículo 64, Capítulo 3, Numeral 9, de la ley N° 13.608, de 8 de set",
+external_node,leyes/13737-1969,314,codigo-rural/10024-1941,articulo,412,"de las disposiciones del artículo 412 del Código Rural, las algas y demás vegetale",
+external_node,leyes/14057-1972,58,leyes/13782-1969,articulo,242,"de las leyes N° 13.637, artículo 242, de fecha 21 de diciembre de 1967, - de la l",
+internal,leyes/14100-1972,61,leyes/14100-1972,capitulo,V,impuestos creados en los Capítulos II y V de la Sección I.,seccion:I
+external_node,leyes/14106-1973,199,leyes/12801-1960,articulo,197,"vacantes de que trata el artículo 197, inciso c), se dará preferencia a los funcio",
+external_node,leyes/14106-1973,410,leyes/11285-1949,articulo,79,"nte al lapso mencionado (artículo 79 de la Ley Nº 11.285, de 2 de julio de 1949),",
+external_node,leyes/15783-1985,28,leyes/15757-1985,articulo,39,s casos indicados por el artículo 39. (*),
+external_node_ambiguous,leyes/15783-1985,35,constitucion/1967-1967,capitulo,I,"l período señalado en el Capítulo I, durante la vigencia y como consecuencia dir",
+external_node,leyes/15809-1986,380,decretos/104-1968,articulo,23,"e gastos (literal b) del artículo 23 del Decreto Nº 104/968, de 6 de febrero de 1",
+internal_ambiguous,leyes/15903-1987,586,leyes/15903-1987,seccion,II,"ontos establecidos en la Sección 2 ""De los Contratos del Estado"", serán ajustad",
+external_node,leyes/15903-1987,552,constitucion/1967-1967,articulo,451,"idades mencionadas en el artículo 451, conforme a los cometidos asignados por la C",
+external_node,leyes/16112-1990,17,decretos-ley/14666-1977,articulo,74,"9 de junio de 1977 y los artículos 74, 75, 76 numeral 3 y 78 de la misma ley, en la redacc",
+external_node,leyes/16112-1990,17,decretos-ley/14666-1977,articulo,75,"9 de junio de 1977 y los artículos 74, 75, 76 numeral 3 y 78 de la misma ley, en la redacc",
+external_node,leyes/16112-1990,17,decretos-ley/14666-1977,articulo,76,"9 de junio de 1977 y los artículos 74, 75, 76 numeral 3 y 78 de la misma ley, en la redacc",
+internal_ambiguous,leyes/16170-1990,659,leyes/16170-1990,capitulo,II,"Agréganse en el Capítulo II, ""Del Control"" del Título III de las Normas",
+external_node,leyes/16226-1991,117,leyes/9624-1936,articulo,108,"dores comprendidos en el articulo 108, si se extinguiere su vínculo laboral y sin",
+internal,leyes/16736-1996,93,leyes/16736-1996,seccion,II,"án a lo dispuesto por la Sección II, Capítulo I y la Sección VIII, Capítulos I y II de la pr",capitulo:I
+internal,leyes/16736-1996,93,leyes/16736-1996,seccion,VIII,"ción II, Capítulo I y la Sección VIII, Capítulos I y II de la presente ley. El Poder Ejecutivo regla",capitulo:I
+external_node_ambiguous,leyes/17060-1998,4,codigo-penal/9155-1933,capitulo,IV,"ítulo IV, excluyendo los Capítulos IV y V, del Código Penal) y contra la economía y la",
+external_node_ambiguous,leyes/17060-1998,4,codigo-penal/9155-1933,capitulo,V,"ítulo IV, excluyendo los Capítulos IV y V, del Código Penal) y contra la economía y la",
+external_node,leyes/17296-2001,637,leyes/16906-1998,capitulo,VI,"numeral b), 13, 14 y los Capítulos VI (Normas Tributarias) y VII (Disposiciones Fi",
+external_node_ambiguous,leyes/17738-2004,126,codigo-tributario/14306-1974,seccion,I,nidas en el Capítulo V - Sección Primera del Código Tributario (decreto-ley Nº 14.306,
+external_node,leyes/18046-2006,89,leyes/17556-2002,seccion,III,"o de lo dispuesto por la Sección III, Capítulo IV, de la Ley Nº 17.556, de 18 de setiembre de",capitulo:IV
+external_node,leyes/18172-2007,256,leyes/16169-1990,capitulo,II,"de 1990, regulada en el Capítulo II de la disposición citada, pasará a funcionar",
+external_node_ambiguous,leyes/18401-2008,50,leyes/17613-2002,capitulo,II,"a las establecidas en el Capítulo II de la Ley N° 17.613, de 27 de diciembre de 2",
+external_node,leyes/18996-2012,33,leyes/18172-2007,seccion,II,"ibutivos dispuesta en la Sección II del Capítulo III de la Ley N° 18.172, de 31 de agosto de 2007",capitulo:III
+external_node_ambiguous,leyes/19355-2015,523,leyes/19121-2013,capitulo,I,"ipios establecidos en el capítulo I de la Ley N° 19.121, de 20 de agosto de 2013",
+internal_ambiguous,leyes/19775-2019,166,leyes/19775-2019,capitulo,I,"to del Personal Militar"" Capítulos I, II (Sección 3), III, IV, V, VI, VII, VIII, IX,",
+internal_ambiguous,leyes/19775-2019,166,leyes/19775-2019,capitulo,II,"to del Personal Militar"" Capítulos I, II (Sección 3), III, IV, V, VI, VII, VIII, IX,",
+internal_ambiguous,leyes/19775-2019,166,leyes/19775-2019,seccion,III,"ilitar"" Capítulos I, II (Sección 3), III, IV, V, VI, VII, VIII, IX, hasta la pr",
+external_node_ambiguous,leyes/19820-2019,13,leyes/16060-1989,seccion,III,las disposiciones de la Sección III o de la Sección V del Capítulo I de la Ley N,
+external_node,leyes/19889-2020,183,leyes/18437-2008,capitulo,XIX,"El Capítulo XIX del Título VIII ""COORDINACIÓN DEL SISTEMA NACIONAL DE EDUCAC",titulo:VIII
+internal,leyes/20130-2023,10,leyes/20130-2023,seccion,IV,s por vejez e invalidez (Sección IV del Capítulo IV del Título VII). E) El adicional a las prestaciones no cont,capitulo:IV/titulo:VII
+internal,leyes/20130-2023,10,leyes/20130-2023,seccion,V,por discapacidad severa (Sección V del Capítulo IV del Título VII). F) El suplemento solidario creado por la p,capitulo:IV/titulo:VII
+external_node,leyes/20130-2023,10,leyes/18241-2007,capitulo,II,entarias y concordantes (Capítulo II del Título VII). B) La prestación no contributiva por inval,titulo:VII
+external_node,leyes/20208-2023,15,leyes/16713-1995,seccion,III,"desempleo previsto en la Sección III de la Ley N° 16.713, de 3 de setiembre de 19",
+external_node,leyes/20531-2026,106,codigo-penal/9155-1933,articulo,365-BIS,"de diciembre de 1933, el artículo 365 BIS),",
+external_node_ambiguous,leyes/20531-2026,106,codigo-penal/9155-1933,capitulo,IV,Agrégase al Capítulo IV - DE LAS FALTAS CONTRA LA INTEGRIDAD FÍSICA,
+external_node,leyes/5392-1916,1,codigo-comercio/817-1865,seccion,I,iones comprendidas en la Sección I del Libro IV del Código de Comercio vigente (artículos 15,libro:IV
+external_node,leyes/5392-1916,6,codigo-comercio/817-1865,seccion,II,Las disposiciones de la Sección Segunda del Libro IV del Código de Comercio señaladas actualmente,libro:IV
+internal_ambiguous,leyes/7690-1924,55,leyes/7690-1924,seccion,IV,"pción, de acuerdo con la Sección IV de esta ley.",
+internal,leyes/7690-1924,134,leyes/7690-1924,articulo,1924,"l delito que previene el artículo 1924, en sus numerales 3.º y 4.º, y estará sujeto",
+internal,leyes/9526-1935,8,leyes/9526-1935,articulo,250,"Asamblea de Productores (artículo 250). La Junta deberá constituirse de inmediato,",
+external_node_ambiguous,leyes/9624-1936,15,codigo-general-proceso/15982-1988,capitulo,I,rme al procedimiento del Capítulo I del Título VI del Código General del Proceso. En dicho cer,titulo:VI
+internal,tocaf2012/150-2012,44,tocaf2012/150-2012,articulo,482,"ones establecidas en los artículos 482 y 486 de esta ley, amplíase para los Entes Autónom",
+internal,tocaf2012/150-2012,44,tocaf2012/150-2012,articulo,486,"ones establecidas en los artículos 482 y 486 de esta ley, amplíase para los Entes Autónom",
+internal,tocaf2012/150-2012,65,tocaf2012/150-2012,articulo,505,isos noveno y décimo del artículo 505 de la presente ley (artículo 66 del TOCAF).,
+internal,tocaf2012/150-2012,123,tocaf2012/150-2012,articulo,482,"os casos previstos en el artículo 482 de esta ley, cuando la naturaleza de la oper",

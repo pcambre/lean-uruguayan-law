@@ -1,0 +1,46 @@
+{
+  "phase": 4,
+  "seed": 20261219,
+  "judged_at": "2026-12-18",
+  "n": 300,
+  "tp": 300,
+  "fp": 0,
+  "precision": 1.0,
+  "precision_pct": 100.0,
+  "wilson_95_ci": [
+    0.9874,
+    1.0
+  ],
+  "by_stratum": {
+    "external_in_scope": {
+      "n": 150,
+      "tp": 150,
+      "fp": 0,
+      "precision": 1.0,
+      "wilson_95_ci": [
+        0.975,
+        1.0
+      ]
+    },
+    "internal": {
+      "n": 150,
+      "tp": 150,
+      "fp": 0,
+      "precision": 1.0,
+      "wilson_95_ci": [
+        0.975,
+        1.0
+      ]
+    }
+  },
+  "population_by_stratum": {
+    "internal": 14700,
+    "external_in_scope": 26737
+  },
+  "weighted_precision": 1.0,
+  "weighted_95_ci": [
+    0.9713299707990444,
+    1.0
+  ],
+  "weighted_ci_method": "hypergeometric_bonferroni"
+}

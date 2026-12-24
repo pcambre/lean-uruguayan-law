@@ -1,0 +1,3065 @@
+{
+  "phase": 4,
+  "seed": 20261219,
+  "judged_at": "2026-12-18",
+  "notes": "Tras A2 y A3 se conservaron 287 dictámenes por identidad y se revisaron las 13 entradas nuevas con los textos locales de IMPO. Se juzgan norma, tipo, número y padres explícitos de la cita. Un destino ausente o ambiguo no invalida por sí solo la extracción. Muestra reutilizada en el desarrollo.",
+  "verdicts": {
+    "S001": {
+      "identity": "9b010cd6b081ad1e6be0",
+      "verdict": "tp",
+      "note": "leyes/19355-2015 art. 508 → leyes/16112-1990 articulo 6. con lo establecido en el artículo 6° de la Ley N° 16.112, de 30 de mayo de 1990,"
+    },
+    "S002": {
+      "identity": "53219a5d1f92518dc569",
+      "verdict": "tp",
+      "note": "leyes/19670-2018 art. 280 → leyes/16320-1992 articulo 305. 20 CT. 042 034 x 61324.2 ART. 305 LEY N° 16.320/2 042 034 x 61324.3 ART. 305 L"
+    },
+    "S003": {
+      "identity": "fa935a79e30222495d4d",
+      "verdict": "tp",
+      "note": "leyes/17295-2001 art. 10 → leyes/16311-1992 articulo 1. e Viñedos, creado por el artículo 1º de la Ley Nº 16.311, de 15 de octubre de 199"
+    },
+    "S004": {
+      "identity": "7ff42db2e3eb603d3628",
+      "verdict": "tp",
+      "note": "leyes/14100-1972 art. 138 → leyes/10793-1946 articulo 58. ir lo que establecen los artículos 57, 58, 59, 60, 61, 62 y 67 de la Ley Nº 10.793, de 25 de setiembre de 1"
+    },
+    "S005": {
+      "identity": "ff9c063323a9d02ac0a0",
+      "verdict": "tp",
+      "note": "leyes/15903-1987 art. 631 → decretos-ley/14701-1977 articulo 110. do, serán aplicables los artículos 109 a 115 del decreto ley 14.701, de 12 de setiembre d"
+    },
+    "S006": {
+      "identity": "92ec08347f3e0a2b37c0",
+      "verdict": "tp",
+      "note": "leyes/19355-2015 art. 533 → leyes/18719-2010 articulo 160. d con lo previsto en los artículos 157 a 160 de la Ley N° 18.719, de 27 de diciembre de 2"
+    },
+    "S007": {
+      "identity": "7df9cd7ae9f98a590f14",
+      "verdict": "tp",
+      "note": "decretos/99-1998 art. 55 → leyes/19535-2017 articulo 133. 997 y el apartado B) del artículo 133 de la Ley N° 19.535 de 25 de setiembre de 20"
+    },
+    "S008": {
+      "identity": "7882fe566a4493aa3671",
+      "verdict": "tp",
+      "note": "leyes/20531-2026 art. 133 → leyes/17115-1999 articulo 3. rímese el literal I) del artículo 3° de la Ley N° 17.115, de 21 de junio de 1999."
+    },
+    "S009": {
+      "identity": "e60ca64787f955105d6b",
+      "verdict": "tp",
+      "note": "decretos-ley/14987-1980 art. 7 → decretos-ley/14157-1974 articulo 192. numeral 2, inciso A) del artículo 192 de la ley 14.157, (Orgánica de las Fuerzas A"
+    },
+    "S010": {
+      "identity": "968c535117ecdadd548c",
+      "verdict": "tp",
+      "note": "leyes/18719-2010 art. 222 → leyes/15809-1986 articulo 9. ido en el literal c) del artículo 9° de la Ley N° 15.809, de 8 de abril de 1986,"
+    },
+    "S011": {
+      "identity": "f14482df5b258d645d27",
+      "verdict": "tp",
+      "note": "leyes/18719-2010 art. 824 → leyes/18597-2009 articulo 14. Derógase el artículo 14 de la Ley N° 18.597, de 21 de setiembre de 2"
+    },
+    "S012": {
+      "identity": "c516d05fbf9c0dc225af",
+      "verdict": "tp",
+      "note": "leyes/18731-2011 art. 3 → leyes/18211-2007 articulo 61. res, determinados en los artículos 61 y 66 de la Ley N° 18.211, de 5 de diciembre de 20"
+    },
+    "S013": {
+      "identity": "066873a741c94feda549",
+      "verdict": "tp",
+      "note": "leyes/20531-2026 art. 19 → tocaf2012/150-2012 articulo 33. 87, y sus modificativas (artículo 33 del TOCAF 2012),"
+    },
+    "S014": {
+      "identity": "a05227a74a5f2b29c988",
+      "verdict": "tp",
+      "note": "leyes/17292-2001 art. 69 → codigo-tributario/14306-1974 articulo 91. las disposiciones de los artículos 91, 92 y concordantes del Código Tributario. La acc"
+    },
+    "S015": {
+      "identity": "09c1b1fee7f5e2a1fc40",
+      "verdict": "tp",
+      "note": "decretos/294-2000 art. 19 → leyes/16170-1990 articulo 309. cias establecidas en los artículos 305º a 309º de la Ley Nº 16.170, de 28 de diciembre de 1"
+    },
+    "S016": {
+      "identity": "1bba03e42b10ccf59ae0",
+      "verdict": "tp",
+      "note": "leyes/13586-1967 art. 52 → leyes/13318-1964 articulo 123. idos en los términos del artículo 123 de la Ley de Ordenamiento Financiero N.o 13."
+    },
+    "S017": {
+      "identity": "d65e421748c4b704d4d2",
+      "verdict": "tp",
+      "note": "leyes/14106-1973 art. 193 → leyes/12802-1960 articulo 69. diferente. Deróganse el artículo 69 de la Ley Nº 12.802, de 30 de noviembre de 1"
+    },
+    "S018": {
+      "identity": "78b42220601eb74c2911",
+      "verdict": "tp",
+      "note": "decretos/178-2013 art. 18 → decretos/232-2010 articulo 26. minos establecidos en el artículo 26 literal C) del Decreto N° 232/010, de 2 de a"
+    },
+    "S019": {
+      "identity": "4b876e413682cadcf101",
+      "verdict": "tp",
+      "note": "decretos/52-2021 art. 4 → leyes/18406-2008 articulo 2. dientes al literal Ñ del artículo 2 de la referida ley, para el siguiente año. E"
+    },
+    "S020": {
+      "identity": "2f4025bcc1fb62d26565",
+      "verdict": "tp",
+      "note": "leyes/12376-1957 art. 176 → leyes/11923-1953 articulo 24. Derógase el artículo 24 de la ley N° 11.923, de 27 de marzo de 1953."
+    },
+    "S021": {
+      "identity": "5ab0ad7e4ad77670d9ac",
+      "verdict": "tp",
+      "note": "leyes/18222-2007 art. 2 → leyes/17829-2004 articulo 3. gible establecido por el artículo 3º de la Ley Nº 17.829, de 18 de setiembre de 2"
+    },
+    "S022": {
+      "identity": "74fc0f09a9a679ec6934",
+      "verdict": "tp",
+      "note": "leyes/16320-1992 art. 32 → leyes/16226-1991 articulo 5. la redacción dada por el artículo 5º de la ley 16.226, de 29 de octubre de 1991,"
+    },
+    "S023": {
+      "identity": "33ac28c1b4425cd4ec74",
+      "verdict": "tp",
+      "note": "decretos/232-2023 art. 11 → leyes/20130-2023 articulo 163. la redacción dada por el artículo 163 de la Ley N° 20.130, de 2 de mayo de 2023, t"
+    },
+    "S024": {
+      "identity": "a6fb4b6b78f7ce8ebe9f",
+      "verdict": "tp",
+      "note": "leyes/17296-2001 art. 559 → leyes/16713-1995 articulo 57. d de lo dispuesto por el artículo 57 de la Ley Nº 16.713, de 3 de setiembre de 19"
+    },
+    "S025": {
+      "identity": "d461a7e40cf719aa26a5",
+      "verdict": "tp",
+      "note": "La derogación enumera los arts. 2, 3 y 4 del reglamento aprobado por el Decreto 371/970. La nota de destino lo confirma aunque falta el nodo."
+    },
+    "S026": {
+      "identity": "63b1de6e5252b9a3e6c8",
+      "verdict": "tp",
+      "note": "decretos/229-2023 art. 29 → leyes/20130-2023 articulo 285. gundo del numeral 2) del artículo 285 de la Ley N.° 20.130, de 2 de mayo de 2023 s"
+    },
+    "S027": {
+      "identity": "ffdbf37572bd210e11dc",
+      "verdict": "tp",
+      "note": "leyes/19775-2019 art. 173 → decretos-ley/14157-1974 articulo 168. al B) del numeral 1) del artículo 9°, 15 a 20, 22, 23, 31 a 40, 50 a 75, 77 a 104, 115, 116, 118 a 126, 130 a 180, 211 a 221, 227 a 240, 244 a 247 del Decreto-Ley N° 14.157, de 21 de febrero"
+    },
+    "S028": {
+      "identity": "72e0785917ab1c2fb300",
+      "verdict": "tp",
+      "note": "decretos/354-1999 art. 20 → leyes/17060-1998 articulo 4. sto por el numeral 3 del artículo 4º de la Ley Nº 17.060, tendrán la obligación d"
+    },
+    "S029": {
+      "identity": "f53f1a617a1b76da24ea",
+      "verdict": "tp",
+      "note": "decretos/399-2019 art. 12 → leyes/19820-2019 articulo 12. efiere el literal F) del artículo 12 de la Ley N° 19.820, de 18 de setiembre de 2"
+    },
+    "S030": {
+      "identity": "1b29e854921510b49990",
+      "verdict": "tp",
+      "note": "leyes/19535-2017 art. 169 → leyes/17283-2000 articulo 14. ntarias previstas por el artículo 14 de la Ley N° 17.283, de 28 de noviembre de 2"
+    },
+    "S031": {
+      "identity": "63bcec2b8768faab119c",
+      "verdict": "tp",
+      "note": "leyes/18387-2008 art. 256 → codigo-civil/16603-1994 articulo 2365. a Parte II del Libro IV, artículos 2359 a 2389, inclusive (excepto el primer inciso del art"
+    },
+    "S032": {
+      "identity": "42440d48b71e2b34fdb4",
+      "verdict": "tp",
+      "note": "leyes/15939-1987 art. 69 → leyes/16736-1996 articulo 285. o a lo establecido en el artículo 285 de la Ley N° 16.736, de 5 de enero de 1996,"
+    },
+    "S033": {
+      "identity": "94ebcfb35814a09466f4",
+      "verdict": "tp",
+      "note": "decretos/231-2015 art. 13 → leyes/18996-2012 articulo 24. sto en el Numeral 3) del Artículo 24 de la Ley N° 18.996, de 7 de noviembre de 20"
+    },
+    "S034": {
+      "identity": "69a496ef293c232e1965",
+      "verdict": "tp",
+      "note": "leyes/13640-1967 art. 207 → leyes/13318-1964 articulo 30. \"Expreso\" creado por el artículo 30 de la ley N.o 13.318, de 28 de diciembre de"
+    },
+    "S035": {
+      "identity": "1522624f6d045cbb9009",
+      "verdict": "tp",
+      "note": "leyes/20130-2023 art. 74 → leyes/17437-2001 articulo 65. e 24 de octubre de 2008; artículos 58 a 62, 65, 66, 68 a 72 de la Ley N° 17.437, de 20 de diciembre de 2"
+    },
+    "S036": {
+      "identity": "ab40519032056aac1e7f",
+      "verdict": "tp",
+      "note": "leyes/16170-1990 art. 558 → leyes/15903-1987 articulo 401. s en lo dispuesto por el artículo 401 de la ley 15.903, de 10 de noviembre de 1987"
+    },
+    "S037": {
+      "identity": "adaafb24ae3021a2a9c8",
+      "verdict": "tp",
+      "note": "decretos/252-2024 art. 2 → decretos/256-2015 articulo 1. la redacción dada por el artículo 1° del Decreto N° 256/015, de 23 de setiembre d"
+    },
+    "S038": {
+      "identity": "adda6523e25147e40f5e",
+      "verdict": "tp",
+      "note": "decretos/11-2000 art. 13 → leyes/17164-1999 articulo 31. nteresados de acuerdo al Artículo 31 de la Ley Nº 17.164 y aquéllas a que refiere"
+    },
+    "S039": {
+      "identity": "afe2276acae5c32c0cc1",
+      "verdict": "tp",
+      "note": "leyes/14106-1973 art. 276 → leyes/13637-1967 articulo 198. ción lo dispuesto por el artículo 198 de la Ley Nº 13.637, de 21 de diciembre de 1"
+    },
+    "S040": {
+      "identity": "c27fdbe3f0bc7502f931",
+      "verdict": "tp",
+      "note": "leyes/15851-1986 art. 117 → decretos-ley/14263-1974 articulo 1. se de lo dispuesto en el artículo 1 del decreto ley 14.263 de 5 de setiembre de"
+    },
+    "S041": {
+      "identity": "8852d01cdff9404a2f04",
+      "verdict": "tp",
+      "note": "leyes/10062-1941 art. 17 → leyes/9940-1940 articulo 125. vo. Serán aplicables los artículos 124, 125 y 126 de la ley número 9.940."
+    },
+    "S042": {
+      "identity": "e2c4c65b37caf348e4f5",
+      "verdict": "tp",
+      "note": "decretos-ley/14189-1974 art. 596 → leyes/13728-1968 articulo 38. eajuste previstos en los artículos 38 y siguientes de la ley N.o 13.728, de 17 de"
+    },
+    "S043": {
+      "identity": "7dbbc01dae9d2aa88103",
+      "verdict": "tp",
+      "note": "leyes/18406-2008 art. 7 → constitucion/1967-1967 articulo 191. con lo preceptuado en el artículo 191 de la Constitución de la República, con la i"
+    },
+    "S044": {
+      "identity": "ea7221494b4c6d6323e1",
+      "verdict": "tp",
+      "note": "leyes/16099-1989 art. 25 → codigo-penal/9155-1933 articulo 197. n la pena prevista en el artículo 197 del Código Penal."
+    },
+    "S045": {
+      "identity": "2635b684728a0e56a285",
+      "verdict": "tp",
+      "note": "leyes/17904-2005 art. 20 → leyes/17296-2001 articulo 465. personal otorgada por el artículo 465 de la Ley N° 17.296, de 21 de febrero de 200"
+    },
+    "S046": {
+      "identity": "cd2502e9cf3fb04a03ea",
+      "verdict": "tp",
+      "note": "decretos/220-1998 art. 46 → leyes/16906-1998 articulo 8. efiere el literal B) del artículo 8º de la Ley Nº 16.906, de 7 de enero de 1998,"
+    },
+    "S047": {
+      "identity": "d6cdb7b9336143070a1f",
+      "verdict": "tp",
+      "note": "decretos/199-2007 art. 3 → decretos/203-2014 articulo 4. logos establecidos en el artículo 4° del Decreto N° 203/014 de 22 de julio de 201"
+    },
+    "S048": {
+      "identity": "374a40e419e9df9636b9",
+      "verdict": "tp",
+      "note": "leyes/16736-1996 art. 86 → leyes/16226-1991 articulo 34. Social, creados por los artículos 34, 35, 36 y 37 de la Ley Nº 16.226, de 29 de octubre de 199"
+    },
+    "S049": {
+      "identity": "8140ed28c90b294c8c78",
+      "verdict": "tp",
+      "note": "decretos/149-2017 art. 3 → leyes/19355-2015 articulo 320. o) cargos creados por el artículo 320 de la Ley N° 19.355 de 19 de diciembre de 20"
+    },
+    "S050": {
+      "identity": "285ff973c70d11a3ef3a",
+      "verdict": "tp",
+      "note": "leyes/16713-1995 art. 89 → leyes/18331-2008 articulo 14. resencial o electrónica (artículo 14 de la Ley N° 18.331, de 11 de agosto de 2008"
+    },
+    "S051": {
+      "identity": "61883cb7e141e1311bd8",
+      "verdict": "tp",
+      "note": "leyes/18308-2008 art. 65 → leyes/13728-1968 articulo 18. erios dispuestos por los artículos 12, 14, 18 literal A) y 19 de la Ley N° 13.728, de 17 d"
+    },
+    "S052": {
+      "identity": "49c83c73a770ef0729bb",
+      "verdict": "tp",
+      "note": "decretos/52-1975 art. 63 → decretos-ley/14252-1974 articulo 348. ntas del apartado B) del artículo 348 de la ley que se reglamenta en los casos de"
+    },
+    "S053": {
+      "identity": "2a9fb5bd8de23bd5bb21",
+      "verdict": "tp",
+      "note": "leyes/17296-2001 art. 616 → codigo-general-proceso/15982-1988 articulo 462. les, lo dispuesto en los artículos 452 a 471 del Código General del Proceso (concurso civ"
+    },
+    "S054": {
+      "identity": "b9b4321a4c7f1a7ea5e7",
+      "verdict": "tp",
+      "note": "decretos/346-2014 art. 8 → leyes/19288-2014 articulo 1. o a lo dispuesto por los artículos 1° y 13 de la Ley N° 19.288, de 26 de setiembre de 2"
+    },
+    "S055": {
+      "identity": "85c174b811b7ccbd423d",
+      "verdict": "tp",
+      "note": "leyes/18440-2008 art. 3 → leyes/18407-2008 articulo 45. del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del literal D)- y 83 a 96, en e"
+    },
+    "S056": {
+      "identity": "d7087bab43a59221c588",
+      "verdict": "tp",
+      "note": "decretos/70-2013 art. 8 → leyes/19039-2012 articulo 23. ajuste establecido en el Artículo 23° de la Ley N° 19.039 de 28 de diciembre de 20"
+    },
+    "S057": {
+      "identity": "18b39cc791b798b67d33",
+      "verdict": "tp",
+      "note": "decretos/214-1996 art. 6 → leyes/16736-1996 articulo 204. efectos previstos en el artículo 204 literal F) de la Ley Nº 16.736 de 5 de enero"
+    },
+    "S058": {
+      "identity": "938c3d70bd744c653d6f",
+      "verdict": "tp",
+      "note": "leyes/20212-2023 art. 264 → leyes/18362-2008 articulo 44. Empresas previsto en el artículo 44 de la Ley N° 18.362, de 6 de octubre de 2008"
+    },
+    "S059": {
+      "identity": "cb79573921a0d85105b1",
+      "verdict": "tp",
+      "note": "leyes/18362-2008 art. 65 → leyes/18172-2007 articulo 33. de lo dispuesto por los artículos 21 y 28 a 50 de la Ley Nº 18.172, de 31 de agosto de 2007"
+    },
+    "S060": {
+      "identity": "777ef07ff0423c79f3b8",
+      "verdict": "tp",
+      "note": "decretos/294-2009 art. 2 → leyes/17296-2001 articulo 376. d de lo dispuesto por el art. 376 de la Ley 17296 del 21 de febrero de 2001; e"
+    },
+    "S061": {
+      "identity": "6f5d7fca314978a3d23e",
+      "verdict": "tp",
+      "note": "codigo-proceso-penal-2017/19293-2014 art. 107 → codigo-general-proceso/15982-1988 articulo 71. las disposiciones de los artículos 71.3, 71.4, 78, 84, 87 y 89 del Código General del Proceso."
+    },
+    "S062": {
+      "identity": "f343f1be3396ffda04b0",
+      "verdict": "tp",
+      "note": "leyes/17930-2005 art. 247 → leyes/17703-2003 articulo 33. erá el establecido en el artículo 33 de la Ley Nº 17.703, de 27 de octubre de 200"
+    },
+    "S063": {
+      "identity": "3471287d94795a3cfd2c",
+      "verdict": "tp",
+      "note": "codigo-aguas/14859-1978 art. 198 → codigo-civil/16603-1994 articulo 580. Deróganse los artículos 558 a 580 y 752 a 757 del Código Civil. (*)"
+    },
+    "S064": {
+      "identity": "30965bb567c2d9f337be",
+      "verdict": "tp",
+      "note": "decretos/10-1993 art. 1 → leyes/16320-1992 articulo 40. la redacción dada por el artículo 40 de la ley 16.320 de 1º de noviembre de 1992."
+    },
+    "S065": {
+      "identity": "1d804e906ce3449bb086",
+      "verdict": "tp",
+      "note": "decretos/335-1990 art. 4 → leyes/16060-1989 articulo 415. ínima de 5 días hábiles (artículo 415) y de 2 días hábiles en el caso de asamblea"
+    },
+    "S066": {
+      "identity": "a2cccb14d996bec81ba9",
+      "verdict": "tp",
+      "note": "leyes/20075-2022 art. 304 → leyes/19355-2015 articulo 469. nciar lo dispuesto en el artículo 469 de la Ley N° 19.355, de 19 de diciembre de 2"
+    },
+    "S067": {
+      "identity": "4b420feca8f8147c5a86",
+      "verdict": "tp",
+      "note": "decretos/229-2023 art. 23 → codigo-civil/16603-1994 articulo 247. ptantes al amparo de los artículos 243 a 251 del Código Civil, cuando acrediten haber int"
+    },
+    "S068": {
+      "identity": "ccd549d5dbf07b7ba688",
+      "verdict": "tp",
+      "note": "leyes/17556-2002 art. 123 → leyes/17296-2001 articulo 273. pecial autorizada por el artículo 273 de la mencionada ley se hará en el régimen d"
+    },
+    "S069": {
+      "identity": "b891b8d1f921e84ec10c",
+      "verdict": "tp",
+      "note": "leyes/20506-2026 art. 16 → leyes/20446-2025 articulo 401. de Empleo, creada por el artículo 401 de la Ley N° 20.446, de 16 de diciembre de 2"
+    },
+    "S070": {
+      "identity": "0b91948c9ad1769465af",
+      "verdict": "tp",
+      "note": "leyes/16170-1990 art. 438 → leyes/16002-1988 articulo 84. la redacción dada por el artículo 84 de la ley 16.002, de 25 de noviembre de 1988"
+    },
+    "S071": {
+      "identity": "a49880dd7dd31ff5746a",
+      "verdict": "tp",
+      "note": "decretos/247-1989 art. 12 → leyes/15939-1987 articulo 22. ciones previstas por los artículos 22 y 69 de la Ley Forestal 15.939 de 28 de diciembre"
+    },
+    "S072": {
+      "identity": "bb287195b6458a9a1b37",
+      "verdict": "tp",
+      "note": "decretos/262-1994 art. 11 → codigo-tributario/14306-1974 articulo 21. en el Código Tributario (art. 21, siguientes, concordantes y modificativos)."
+    },
+    "S073": {
+      "identity": "82f12c96c2f39d246f09",
+      "verdict": "tp",
+      "note": "decretos/150-2007 art. 42 → leyes/18083-2006 articulo 70. tación dispuesto por los artículos 70 y siguientes de la Ley N° 18.083, de 27 de d"
+    },
+    "S074": {
+      "identity": "95ef34caee5368e73d5e",
+      "verdict": "tp",
+      "note": "leyes/19355-2015 art. 342 → leyes/18846-2011 articulo 18. orales emergentes de los artículos 15 a 19 y 21 a 23 de la citada ley, las que serán fiscalizadas"
+    },
+    "S075": {
+      "identity": "b3d0ebf8ccc73e80dff4",
+      "verdict": "tp",
+      "note": "leyes/18362-2008 art. 65 → leyes/18172-2007 articulo 38. de lo dispuesto por los artículos 21 y 28 a 50 de la Ley Nº 18.172, de 31 de agosto de 2007"
+    },
+    "S076": {
+      "identity": "90f1d41933ead5b11a29",
+      "verdict": "tp",
+      "note": "decretos/166-2017 art. 3 → leyes/19484-2017 articulo 29. jurada a que refiere el artículo 29 de la Ley N° 19.484 de 5 de enero de 2017, l"
+    },
+    "S077": {
+      "identity": "38640e79f74049ba1788",
+      "verdict": "tp",
+      "note": "decretos-ley/14189-1974 art. 342 → leyes/14106-1973 articulo 348. Derógase el artículo 348 de la ley N.o 14.106, de 14 de marzo de 1973"
+    },
+    "S078": {
+      "identity": "adc9bbb03bbe35af1a27",
+      "verdict": "tp",
+      "note": "leyes/19775-2019 art. 173 → decretos-ley/14157-1974 articulo 172. al B) del numeral 1) del artículo 9°, 15 a 20, 22, 23, 31 a 40, 50 a 75, 77 a 104, 115, 116, 118 a 126, 130 a 180, 211 a 221, 227 a 240, 244 a 247 del Decreto-Ley N° 14.157, de 21 de febrero"
+    },
+    "S079": {
+      "identity": "69739d6119194c99b297",
+      "verdict": "tp",
+      "note": "leyes/14100-1972 art. 210 → leyes/13695-1968 articulo 135. ximo establecidos por el artículo 135 de la Ley Nº 13.695, de 24 de octubre de 196"
+    },
+    "S080": {
+      "identity": "03d3062b9a5e7bfc04f4",
+      "verdict": "tp",
+      "note": "leyes/16462-1994 art. 25 → leyes/16170-1990 articulo 76. ntaje a que refieren los artículos 76 y 83 de la Ley Nº 16.170, de 28 de diciembre de 1"
+    },
+    "S081": {
+      "identity": "ea5e6949cb7b5d1cde35",
+      "verdict": "tp",
+      "note": "leyes/18387-2008 art. 256 → codigo-civil/16603-1994 articulo 2378. a Parte II del Libro IV, artículos 2359 a 2389, inclusive (excepto el primer inciso del art"
+    },
+    "S082": {
+      "identity": "47fe7a535e71032ce6df",
+      "verdict": "tp",
+      "note": "leyes/12132-1954 art. 20 → leyes/11452-1950 articulo 16. gación establecida en el artículo 16 de la ley N° 11.452, de 30 de junio de 1950,"
+    },
+    "S083": {
+      "identity": "1c6c43f6a4f58c42ec6a",
+      "verdict": "tp",
+      "note": "leyes/18256-2008 art. 22 → leyes/9515-1935 articulo 35. y en el numeral 24) del artículo 35 y en el artículo 36 de la Ley N° 9.515, de 2"
+    },
+    "S084": {
+      "identity": "03a779118b8d728b86ec",
+      "verdict": "tp",
+      "note": "leyes/18242-2007 art. 9 → leyes/19355-2015 articulo 747. perar la dispuesta en el artículo 747 de la Ley N° 19.355, de 19 de diciembre de 2"
+    },
+    "S085": {
+      "identity": "af59d6aea3794075f153",
+      "verdict": "tp",
+      "note": "leyes/19924-2020 art. 580 → codigo-tributario/14306-1974 articulo 91. o a lo dispuesto por los artículos 91 y 92 del Código Tributario. Será preceptiva la re"
+    },
+    "S086": {
+      "identity": "72a13fd6c8a8497deb5e",
+      "verdict": "tp",
+      "note": "leyes/20506-2026 art. 34 → leyes/19973-2021 articulo 5. Deróganse los artículos 1° al 28, 36 al 50 de la Ley N° 19.973, de 13 de agosto de 2021"
+    },
+    "S087": {
+      "identity": "90857c90353a020e7c7d",
+      "verdict": "tp",
+      "note": "decretos/221-2013 art. 1 → codigo-ninez-adolescencia/17823-2004 articulo 27. orme a lo indicado en el art. 27 numerales 1 y 3 del Código de la Niñez y la"
+    },
+    "S088": {
+      "identity": "684c5e340d3fedc72286",
+      "verdict": "tp",
+      "note": "leyes/16170-1990 art. 661 → constitucion/1967-1967 articulo 214. stal establecidos por el artículo 214 de la Constitución de la República, correspo"
+    },
+    "S089": {
+      "identity": "3330c6c5e1d7c019745b",
+      "verdict": "tp",
+      "note": "decretos-ley/14416-1975 art. 62 → leyes/14106-1973 articulo 647. Deróganse los artículos 647, 648, 649 y 653 de la ley 14.106, de 14 de marzo de 1973 y 3"
+    },
+    "S090": {
+      "identity": "de4e1424dcc940501087",
+      "verdict": "tp",
+      "note": "codigo-general-proceso/15982-1988 art. 349 → codigo-civil/16603-1994 articulo 295. stiones previstas en los artículos 289 a 300 del Código Civil y 206 a 210 del Código de l"
+    },
+    "S091": {
+      "identity": "0fb6660a39e1f897cbea",
+      "verdict": "tp",
+      "note": "leyes/18362-2008 art. 379 → leyes/17930-2005 articulo 329. de lo establecido en los artículos 327 y 329 de la Ley Nº 17.930, de 19 de diciembre de 2"
+    },
+    "S092": {
+      "identity": "456b177ac178ab8d0ff0",
+      "verdict": "tp",
+      "note": "leyes/18362-2008 art. 280 → leyes/18046-2006 articulo 97. supuestal previsto en el artículo 97 de la Ley Nº 18.046, de 24 de octubre de 200"
+    },
+    "S093": {
+      "identity": "cdc4f6bc07c7ba368f05",
+      "verdict": "tp",
+      "note": "leyes/16194-1991 art. 3 → leyes/15783-1985 articulo 35. das en el literal F) del Artículo 35 de la ley 15.783, de 28 de noviembre de 1985"
+    },
+    "S094": {
+      "identity": "cf40c2750fe458d25916",
+      "verdict": "tp",
+      "note": "leyes/19288-2014 art. 16 → leyes/18930-2012 articulo 6. re el inciso segundo del artículo 6° de la Ley N° 18.930, de 17 de julio de 2012,"
+    },
+    "S095": {
+      "identity": "4f4eb12da9d8c569098e",
+      "verdict": "tp",
+      "note": "decretos/72-2009 art. 2 → leyes/18395-2008 articulo 11. en el inciso primero del artículo 11 de la ley que se reglamenta y el literal B)"
+    },
+    "S096": {
+      "identity": "2c9e535603521389f800",
+      "verdict": "tp",
+      "note": "decretos/413-2023 art. 57 → leyes/20130-2023 articulo 109. la redacción dada por el artículo 109 de la Ley N° 20.130, de 2 de mayo de 2023. 3"
+    },
+    "S097": {
+      "identity": "f28231b2d9ba56625205",
+      "verdict": "tp",
+      "note": "leyes/19438-2016 art. 41 → leyes/19121-2013 articulo 90. de la aplicación de los artículos 53 a 55 y 89 a 100 de la Ley N° 19.121, de 20 de agosto de 2013"
+    },
+    "S098": {
+      "identity": "ec209fdd598d67dd9c90",
+      "verdict": "tp",
+      "note": "leyes/19996-2021 art. 153 → leyes/16736-1996 articulo 294. inoristas, creada por el artículo 294 de la Ley N° 16.736, de 5 de enero de 1996,"
+    },
+    "S099": {
+      "identity": "2b6da90dc226a9dc49f8",
+      "verdict": "tp",
+      "note": "leyes/14106-1973 art. 632 → leyes/13640-1967 articulo 378. fiere el apartado I) del artículo 378 de la ley 13.640, de 26 de diciembre de 1967"
+    },
+    "S100": {
+      "identity": "c3bc038e68aba7e0e064",
+      "verdict": "tp",
+      "note": "leyes/18834-2011 art. 103 → leyes/18172-2007 articulo 347. o de lo dispuesto por el artículo 347 de la Ley N° 18.172, de 31 de agosto de 2007"
+    },
+    "S101": {
+      "identity": "2df97f6c1a23ff7d9a0a",
+      "verdict": "tp",
+      "note": "decretos/197-2006 art. 1 → leyes/16170-1990 articulo 410. tratación previsto en el artículo 410 de la Ley 16.170 de 28 de diciembre de 1990,"
+    },
+    "S102": {
+      "identity": "51f6f2d681eac5e3c92c",
+      "verdict": "tp",
+      "note": "decretos/77-2017 art. 3 → leyes/18627-2009 articulo 26. lores a que refieren los artículos 23 a 33 y 59 a 62 de la Ley N° 18.627, de 2 de diciembre de 20"
+    },
+    "S103": {
+      "identity": "cc81e37858b9faafdc02",
+      "verdict": "tp",
+      "note": "leyes/16226-1991 art. 384 → leyes/16002-1988 articulo 130. ción lo dispuesto por el artículo 130 de la Ley Nº 16.002, de 25 de noviembre de 1"
+    },
+    "S104": {
+      "identity": "1f87fae4bae71db77954",
+      "verdict": "tp",
+      "note": "decretos/160-2019 art. 88 → leyes/19307-2014 articulo 188. ual en aplicación de los artículos 187 y 188 de la Ley N° 19.307. La Contaduría General d"
+    },
+    "S105": {
+      "identity": "a9cb71339e447f19f65a",
+      "verdict": "tp",
+      "note": "decretos/381-2009 art. 14 → leyes/18412-2008 articulo 22. e el párrafo segundo del artículo 22 de la Ley corresponde a los montos brutos in"
+    },
+    "S106": {
+      "identity": "84e70294dbbaa438dbf5",
+      "verdict": "tp",
+      "note": "leyes/19889-2020 art. 206 → leyes/18437-2008 articulo 79. Deróganse los artículos 42, 43, 49, 50, 66, 71, 79, 80, 86, 95 y 109, así como todas las disposiciones incluidas"
+    },
+    "S107": {
+      "identity": "cc7f1e989092926810e7",
+      "verdict": "tp",
+      "note": "decretos/221-2011 art. 11 → leyes/16713-1995 articulo 186. e Salud al amparo de los Artículos 186 y 187 de la Ley N° 16.713 y del Artículo 63 de la"
+    },
+    "S108": {
+      "identity": "161b32ffea39b2015abf",
+      "verdict": "tp",
+      "note": "leyes/19093-2013 art. 3 → leyes/18876-2011 articulo 7. cha de derogación de los artículos 1° a 12 de la Ley N° 18.876 de 29 de diciembre de 20"
+    },
+    "S109": {
+      "identity": "da28f31c8fe4c8f26625",
+      "verdict": "tp",
+      "note": "decretos-ley/15220-1981 art. 1 → leyes/10751-1946 articulo 5. y demás gastos comunes (artículo 5º de la ley 10.751, de 25 de junio de 1946), d"
+    },
+    "S110": {
+      "identity": "89c9a0ba86de8a446642",
+      "verdict": "tp",
+      "note": "leyes/12570-1958 art. 16 → leyes/6962-1919 articulo 18-BIS. ido, a que se refiere el artículo 18 bis de la ley N° 6.962, de 6 de octubre de 1919,"
+    },
+    "S111": {
+      "identity": "545aa07ede8191df45fe",
+      "verdict": "tp",
+      "note": "leyes/20075-2022 art. 45 → leyes/18719-2010 articulo 91. la redacción dada por el artículo 91 de la Ley N° 18.719, de 27 de diciembre de 2"
+    },
+    "S112": {
+      "identity": "300bfd45865ad2148556",
+      "verdict": "tp",
+      "note": "decretos/120-2014 art. 27 → leyes/19172-2013 articulo 40. anciones previstas en el artículo 40 de la Ley No. 19.172."
+    },
+    "S113": {
+      "identity": "e0a526042a1cedad554b",
+      "verdict": "tp",
+      "note": "decretos/222-2008 art. 14 → leyes/18240-2007 articulo 8. meses establecido en el artículo 8º de la Ley que se reglamenta, por voluntad de"
+    },
+    "S114": {
+      "identity": "145178e93385d011e333",
+      "verdict": "tp",
+      "note": "leyes/20212-2023 art. 631 → leyes/18719-2010 articulo 152. la redacción dada por el artículo 152 de la Ley N° 18.719, de 27 de diciembre de 2"
+    },
+    "S115": {
+      "identity": "6f4ee7f8ce4c92fad6ca",
+      "verdict": "tp",
+      "note": "decretos-ley/14754-1978 art. 38 → leyes/12381-1957 articulo 24. e 12 de febrero de 1957, artículo 24º; 12.761, de 23 de agosto de 1960, artículo 1"
+    },
+    "S116": {
+      "identity": "faf1d4e7c1b8e59c6c72",
+      "verdict": "tp",
+      "note": "leyes/17142-1999 art. 4 → leyes/10589-1944 articulo 22. igación a que refiere el artículo 22 de la Ley Nº 10.589, de 23 de diciembre de 1"
+    },
+    "S117": {
+      "identity": "1311a2f00b69e0f1d4cd",
+      "verdict": "tp",
+      "note": "leyes/18387-2008 art. 262 → codigo-aeronautico/14305-1974 articulo 54. go de Comercio y por los artículos 52 a 57 inclusive del Código Aeronáutico no resultan"
+    },
+    "S118": {
+      "identity": "6b713ba813a04ef70388",
+      "verdict": "tp",
+      "note": "leyes/16060-1989 art. 191 → leyes/10793-1946 articulo 38. efectos previstos en el artículo 38 de la Ley Nº 10.793, de 25 de setiembre de 1"
+    },
+    "S119": {
+      "identity": "1e85fa24ca1e532443f2",
+      "verdict": "tp",
+      "note": "leyes/14100-1972 art. 59 → leyes/12804-1960 articulo 105. Deróganse los artículos 102, 103, 104, 105, 106, 108 y 110 de la Ley Nº 12.804, de 30 de noviembre de 1"
+    },
+    "S120": {
+      "identity": "a68e7eb978e37a3b3335",
+      "verdict": "tp",
+      "note": "decretos/34-2024 art. 8 → leyes/20130-2023 articulo 12. sto en el literal D) del artículo 12 de la Ley N° 20.130, 2 de mayo de 2023, es e"
+    },
+    "S121": {
+      "identity": "726d0e1c68d0e78aee75",
+      "verdict": "tp",
+      "note": "leyes/17234-2000 art. 18 → leyes/16112-1990 articulo 6. on lo establecido en los artículos 6 de la Ley N° 16.112, de 30 de mayo de 1990,"
+    },
+    "S122": {
+      "identity": "1d6e2857f4a9ab589144",
+      "verdict": "tp",
+      "note": "leyes/16320-1992 art. 292 → leyes/15809-1986 articulo 418. icio establecido por los artículos 418 de la Ley Nº 15.809, de 8 de abril de 1986,"
+    },
+    "S123": {
+      "identity": "8ce3fd89006e96edb2f7",
+      "verdict": "tp",
+      "note": "leyes/13737-1969 art. 187 → leyes/10436-1943 articulo 3. de 1940. e) Inciso B del artículo 3° de la ley N° 10.436, de 31 de julio de 1943,"
+    },
+    "S124": {
+      "identity": "5c77aed3f7097087ba9d",
+      "verdict": "tp",
+      "note": "decretos/45-2018 art. 1 → leyes/17930-2005 articulo 52. a que hace referencia el artículo 52 de la Ley N° 17.930 de 19 de diciembre de 20"
+    },
+    "S125": {
+      "identity": "1b6932572032c8a61b51",
+      "verdict": "tp",
+      "note": "leyes/18719-2010 art. 51 → constitucion/1967-1967 articulo 221. anos y organismos de los artículos 220 y 221 de la Constitución de la República y Gobiern"
+    },
+    "S126": {
+      "identity": "82e9876fc985679101a5",
+      "verdict": "tp",
+      "note": "leyes/20531-2026 art. 123 → leyes/19149-2013 articulo 123. la redacción dada por el artículo 123 de la Ley N° 19.149, de 24 de octubre de 201"
+    },
+    "S127": {
+      "identity": "cc97ce75efd9770004f2",
+      "verdict": "tp",
+      "note": "decretos-ley/14189-1974 art. 273 → leyes/14106-1973 articulo 231. Párrafo que antecede los artículos 231, 232 y 234 de la ley N.o 14.106, de 14 de marzo de 1973"
+    },
+    "S128": {
+      "identity": "98c20f98a4b3487bd3a6",
+      "verdict": "tp",
+      "note": "leyes/19438-2016 art. 6 → leyes/19355-2015 articulo 149. de lo establecido por el artículo 149 de la Ley N° 19.355, de 19 de diciembre de 2"
+    },
+    "S129": {
+      "identity": "734bd8d5b3768423abf8",
+      "verdict": "tp",
+      "note": "leyes/16170-1990 art. 712 → leyes/15809-1986 articulo 70. e a lo dispuesto por los artículos 69 y 70 de la ley 15.809, de 8 de abril de 1986. El"
+    },
+    "S130": {
+      "identity": "6127408e2d34f2ce2569",
+      "verdict": "tp",
+      "note": "decretos/241-2016 art. 1 → decretos/147-2014 articulo 2. Incorpórense al artículo 2° del Decreto N° 147/014 de 23 de mayo de 2014"
+    },
+    "S131": {
+      "identity": "334b12e96b5a337a5c03",
+      "verdict": "tp",
+      "note": "leyes/17556-2002 art. 163 → leyes/15903-1987 articulo 451. ismos comprendidos en el artículo 451 de la Ley Nº 15.903, de 10 de noviembre de 1"
+    },
+    "S132": {
+      "identity": "cceadf506f6317298df7",
+      "verdict": "tp",
+      "note": "leyes/19355-2015 art. 586 → leyes/18996-2012 articulo 285. la redacción dada por el artículo 285 de la Ley N° 18.996, de 7 de noviembre de 20"
+    },
+    "S133": {
+      "identity": "85c2ddeac821bb0f0ba4",
+      "verdict": "tp",
+      "note": "leyes/19924-2020 art. 179 → leyes/18996-2012 articulo 16. en el inciso primero del artículo 16 de la Ley N° 18.996, de 7 de noviembre de 20"
+    },
+    "S134": {
+      "identity": "8aab0e46e6d9a9837baa",
+      "verdict": "tp",
+      "note": "leyes/12492-1958 art. 15 → leyes/12374-1957 articulo 3. cho artículo 7° y por el artículo 3° de la ley N° 12.374, de 17 de enero de 1957."
+    },
+    "S135": {
+      "identity": "eb83c121afb8081bf073",
+      "verdict": "tp",
+      "note": "decretos-ley/14402-1975 art. 1 → leyes/13728-1968 articulo 112. o productor de vivienda (artículo 112 de la ley 13.728, de 17 de diciembre de 1968"
+    },
+    "S136": {
+      "identity": "2c669160127333744fb4",
+      "verdict": "tp",
+      "note": "Capítulo II de la Ley N° 17.613, artículos 14 a 21 inclusive."
+    },
+    "S137": {
+      "identity": "2a63d2d79163a982ebb2",
+      "verdict": "tp",
+      "note": "leyes/19355-2015 art. 584 → leyes/18602-2009 articulo 34. la redacción dada por el artículo 34 de la Ley N° 18.602, de 21 de setiembre de 2"
+    },
+    "S138": {
+      "identity": "f4540860b8a6cdbfe9b7",
+      "verdict": "tp",
+      "note": "decretos/17-2012 art. 86 → constitucion/1967-1967 articulo 223. gún lo establecido en el artículo 223 de la Constitución."
+    },
+    "S139": {
+      "identity": "0a413799aeb3b8aef066",
+      "verdict": "tp",
+      "note": "decretos-ley/15322-1982 art. 15 → leyes/12804-1960 articulo 53. tades establecidas en el artículo 53 de la Ley Nº 12.804, de 30 de noviembre de 1"
+    },
+    "S140": {
+      "identity": "57b07c265c676ee60581",
+      "verdict": "tp",
+      "note": "leyes/13032-1961 art. 18 → leyes/12804-1960 articulo 256. Derógase el artículo 256 de la ley número 12.804, de 30 de noviembre"
+    },
+    "S141": {
+      "identity": "c13475de52c0be58a0bb",
+      "verdict": "tp",
+      "note": "codigo-rural/10024-1941 art. 136 → codigo-civil/16603-1994 articulo 2235. asos contemplados en los artículos 2235 y 2236 del Código Civil. El procedimiento será el e"
+    },
+    "S142": {
+      "identity": "7e44a7cfe27fb39ae148",
+      "verdict": "tp",
+      "note": "leyes/13318-1964 art. 114 → leyes/12802-1960 articulo 115. de 25 de enero de 1934, artículo 115 de la ley Nº 12.802, de 30 de noviembre de 1"
+    },
+    "S143": {
+      "identity": "5d658f9c2a59a6f19275",
+      "verdict": "tp",
+      "note": "leyes/16065-1989 art. 19 → constitucion/1967-1967 articulo 191. ente su vida financiera (artículo 191 de la Constitución). La reglamentación deter"
+    },
+    "S144": {
+      "identity": "479d469319cc77c77708",
+      "verdict": "tp",
+      "note": "decretos/825-2008 art. 10 → leyes/18396-2008 articulo 3. os literales A) y B) del artículo 3º de la ley que se reglamenta, en el caso de l"
+    },
+    "S145": {
+      "identity": "55d1c9c62d7b84251802",
+      "verdict": "tp",
+      "note": "leyes/18719-2010 art. 866 → leyes/17556-2002 articulo 71. la redacción dada por el artículo 71 de la Ley N° 17.556, de 18 de setiembre de 2"
+    },
+    "S146": {
+      "identity": "2924f7660edf1c659ee6",
+      "verdict": "tp",
+      "note": "decretos/218-2016 art. 11 → leyes/16226-1991 articulo 471. esupuestal creada por el artículo 471 de la Ley N° 16.226 de 29 de octubre de 1991"
+    },
+    "S147": {
+      "identity": "152a8c56dbddc21b31d9",
+      "verdict": "tp",
+      "note": "codigo-proceso-penal-2017/19293-2014 art. 224 → codigo-penal/9155-1933 articulo 345. go Penal). G) Extorsión (artículo 345 del Código Penal). H) Secuestro (artículo 34"
+    },
+    "S148": {
+      "identity": "5410621d01216533363a",
+      "verdict": "tp",
+      "note": "Al amparo de lo establecido en el Capítulo V de la Ley N° 13.728."
+    },
+    "S149": {
+      "identity": "9220d067586e740f67b7",
+      "verdict": "tp",
+      "note": "leyes/19355-2015 art. 183 → leyes/18996-2012 articulo 16. uneración prevista en el artículo 16 de la Ley N° 18.996, de 7 de noviembre de 20"
+    },
+    "S150": {
+      "identity": "b6452217150d09226553",
+      "verdict": "tp",
+      "note": "decretos/127-2024 art. 21 → leyes/18331-2008 articulo 23. iii) lo dispuesto por el artículo 23 de la Ley N° 18.331, de 11 de agosto de 2008"
+    },
+    "S151": {
+      "identity": "486752d8c9355f0ee951",
+      "verdict": "tp",
+      "note": "decretos-ley/14800-1978 art. 9 → decretos-ley/14800-1978 articulo 7. normas contenidas en los artículos 3º a 8º de la presente ley regirán a partir del 1º d"
+    },
+    "S152": {
+      "identity": "be31e35cf76380b35fbc",
+      "verdict": "tp",
+      "note": "leyes/19775-2019 art. 34 → leyes/19775-2019 articulo 38. mecanismo previsto en el artículo 38 de la presente ley (transversalidad). C) Ser"
+    },
+    "S153": {
+      "identity": "566beb39e2bfc195a820",
+      "verdict": "tp",
+      "note": "leyes/18795-2011 art. 9 → leyes/18795-2011 articulo 10. al como se definen en el artículo 10 de la presente ley, como contraprestación po"
+    },
+    "S154": {
+      "identity": "c31f4c8422cd1866b1fb",
+      "verdict": "tp",
+      "note": "leyes/16713-1995 art. 95-BIS → leyes/16713-1995 articulo 45. recursos previstos en el artículo 45 de esta ley, se volcarán en dicho subfondo h"
+    },
+    "S155": {
+      "identity": "18c65f000f843bb4b04d",
+      "verdict": "tp",
+      "note": "decretos/458-1988 art. 8 → decretos/458-1988 articulo 1. to de lo dispuesto en el artículo 1 de este decreto, así como de las disposicion"
+    },
+    "S156": {
+      "identity": "f4d2ab36ceb70336e045",
+      "verdict": "tp",
+      "note": "leyes/20130-2023 art. 49 → leyes/20130-2023 articulo 288. o de lo dispuesto por el artículo 288 en el ámbito de afiliación de la Dirección N"
+    },
+    "S157": {
+      "identity": "1c8e81f5e5fd91896f22",
+      "verdict": "tp",
+      "note": "leyes/18159-2007 art. 17 → leyes/18159-2007 articulo 14. ciones dispuestas por el artículo 14 de la presente ley. Si correspondiere la san"
+    },
+    "S158": {
+      "identity": "e8db980248e09adb20ef",
+      "verdict": "tp",
+      "note": "decretos/257-2026 art. 5 → decretos/257-2026 articulo 1. ida en el literal C) del artículo 1° del presente Decreto, deberá acreditar que l"
+    },
+    "S159": {
+      "identity": "1b3568b857b0dda6621d",
+      "verdict": "tp",
+      "note": "decretos/379-2018 art. 59 → decretos/379-2018 articulo 8. en el inciso segundo del artículo 8° del presente decreto."
+    },
+    "S160": {
+      "identity": "7f6258419971adc8ce98",
+      "verdict": "tp",
+      "note": "codigo-aeronautico/14305-1974 art. 30 → codigo-aeronautico/14305-1974 articulo 36. ales determinadas en los artículos 36 y 37. (*)"
+    },
+    "S161": {
+      "identity": "782c94059bd2f4c1a8f5",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 1101 → codigo-civil/16603-1994 articulo 890. ará sujeto a reducción. (Artículo 890). (*)"
+    },
+    "S162": {
+      "identity": "387d109d63d20618e433",
+      "verdict": "tp",
+      "note": "leyes/13596-1967 art. 4 → leyes/13596-1967 articulo 7. ensual establecido en el artículo 7o. Derógase el artículo 86 de la ley Nro. 13."
+    },
+    "S163": {
+      "identity": "a3f5a32fda2c6d7c4e19",
+      "verdict": "tp",
+      "note": "leyes/18786-2011 art. 12 → leyes/18786-2011 articulo 18. mientos definidos en los artículos 15, 16, 17 y 18 de la presente ley. En caso que la CND ceda"
+    },
+    "S164": {
+      "identity": "69d8b26dfef0357ae0e4",
+      "verdict": "tp",
+      "note": "decretos-ley/14219-1974 art. 61 → decretos-ley/14219-1974 articulo 24. do A) del numeral 4º del artículo 24, cuando acrediten que la promesa está inscri"
+    },
+    "S165": {
+      "identity": "9c31a33cc894bf5d5091",
+      "verdict": "tp",
+      "note": "leyes/19775-2019 art. 52 → leyes/19775-2019 articulo 39. scala establecida en los artículos 39 y 45 de la presente ley."
+    },
+    "S166": {
+      "identity": "7b80928eebc976a9e582",
+      "verdict": "tp",
+      "note": "codigo-comercio/817-1865 art. 189 → codigo-comercio/817-1865 articulo 186. a en falencia o quiebra (artículo 186)."
+    },
+    "S167": {
+      "identity": "484e82f31517897066e7",
+      "verdict": "tp",
+      "note": "decretos/150-2007 art. 73 → decretos/150-2007 articulo 14. el penúltimo inciso del artículo 14 del Decreto N° 150/007, de 26 de abril de 20"
+    },
+    "S168": {
+      "identity": "d93546d0cbf3624b46d7",
+      "verdict": "tp",
+      "note": "decretos/325-1984 art. 152 → decretos/325-1984 articulo 147. plazos a que aluden los artículos 146, 147 y 148 se contarán en días calendario corridos, y s"
+    },
+    "S169": {
+      "identity": "0ace441627c84658e456",
+      "verdict": "tp",
+      "note": "leyes/18456-2008 art. 7 → leyes/18456-2008 articulo 4. en el inciso primero del artículo 4° de la presente ley, se deberá radicar la den"
+    },
+    "S170": {
+      "identity": "4e9ee895287b9df8e53f",
+      "verdict": "tp",
+      "note": "leyes/11035-1948 art. 11 → leyes/11035-1948 articulo 8. on lo que establecen los artículos 8º y 9º de esta ley."
+    },
+    "S171": {
+      "identity": "99c974496198a44dd6ac",
+      "verdict": "tp",
+      "note": "decretos/220-1998 art. 124 → decretos/220-1998 articulo 117. gimen establecido en los artículos 115º a 117º del presente decreto. No podrá deducirse el"
+    },
+    "S172": {
+      "identity": "f7a608b1385d10b24982",
+      "verdict": "tp",
+      "note": "decretos/241-1999 art. 13 → decretos/241-1999 articulo 11. r tope establecido en el artículo 11º de este Decreto y hasta un máximo de U$S 12."
+    },
+    "S173": {
+      "identity": "25eab778e9869e322074",
+      "verdict": "tp",
+      "note": "leyes/13296-1964 art. 16 → leyes/13296-1964 articulo 13. ales establecidos en los artículos 13 y 14 de la presente ley, se aplicarán a los traba"
+    },
+    "S174": {
+      "identity": "2883e3f779b626bc07f0",
+      "verdict": "tp",
+      "note": "decretos/223-2001 art. 10 → decretos/223-2001 articulo 12. rtivos de conformidad al art. 12 del presente Decreto."
+    },
+    "S175": {
+      "identity": "f8229d09babcf264ab17",
+      "verdict": "tp",
+      "note": "leyes/18829-2011 art. 12 → leyes/18829-2011 articulo 26. to de lo dispuesto en el artículo 26 de la presente ley. C) La renuncia expresa a"
+    },
+    "S176": {
+      "identity": "1c64d69cae8b69abc66b",
+      "verdict": "tp",
+      "note": "leyes/17930-2005 art. 243 → leyes/17930-2005 articulo 242. namiento referidos en el artículo 242 de la presente ley, se fija como mínimo para"
+    },
+    "S177": {
+      "identity": "1f4fb32c2aa02ccbe15c",
+      "verdict": "tp",
+      "note": "decretos/149-2007 art. 35 → decretos/149-2007 articulo 34. entas del literal c) del artículo 34: 12% (doce por ciento). c) En el caso de las"
+    },
+    "S178": {
+      "identity": "7527aa655d8ee1d5e495",
+      "verdict": "tp",
+      "note": "leyes/13835-1970 art. 196 → leyes/13835-1970 articulo 123. sto en el literal A) del artículo 123. En el plazo de un año, el Poder Ejecutivo r"
+    },
+    "S179": {
+      "identity": "46a4b017bc4abbbc9de2",
+      "verdict": "tp",
+      "note": "codigo-general-proceso/15982-1988 art. 379 → codigo-general-proceso/15982-1988 articulo 377. ales 1), 4), 5) y 6) del artículo 377 el ejecutante podrá solicitar, siempre que l"
+    },
+    "S180": {
+      "identity": "b506fe0226b3200c69db",
+      "verdict": "tp",
+      "note": "leyes/18719-2010 art. 166 → leyes/18719-2010 articulo 163. rsonal contemplado en el artículo 163 de la presente ley, en los grados de Soldado"
+    },
+    "S181": {
+      "identity": "bbf7930478879a388496",
+      "verdict": "tp",
+      "note": "Capítulo IX de este decreto."
+    },
+    "S182": {
+      "identity": "f812fd2555deef5cade9",
+      "verdict": "tp",
+      "note": "leyes/16713-1995 art. 40 → leyes/16713-1995 articulo 75. fecha lo dispuesto en el artículo 75 de la presente ley.(*)"
+    },
+    "S183": {
+      "identity": "11ec8179a961347b1b5b",
+      "verdict": "tp",
+      "note": "leyes/18627-2009 art. 9 → leyes/18627-2009 articulo 8. dicas no incluidas en el artículo 8º de la presente ley que brinden información b"
+    },
+    "S184": {
+      "identity": "d435bf0dfb650abd8d57",
+      "verdict": "tp",
+      "note": "Capítulo I del título II, Del mandato. El título explícito coincide."
+    },
+    "S185": {
+      "identity": "631f786f857a7e4eca94",
+      "verdict": "tp",
+      "note": "leyes/13782-1969 art. 16 → leyes/13782-1969 articulo 4. nes introducidas por los artículos 1°, 3°, 4°, 5°, 6° y 14 de esta ley, regirán para los Ejercicios ini"
+    },
+    "S186": {
+      "identity": "202466e12c7fcff95699",
+      "verdict": "tp",
+      "note": "leyes/20130-2023 art. 26 → leyes/20130-2023 articulo 15. 31 de diciembre de 2032 (artículo 15), sin perjuicio de su aplicación parcial a q"
+    },
+    "S187": {
+      "identity": "73f0aade69ddaea5c463",
+      "verdict": "tp",
+      "note": "decretos/92-1998 art. 15 → decretos/92-1998 articulo 9. e con la restricción del artículo 9º inciso 2º del presente Decreto, de forma de"
+    },
+    "S188": {
+      "identity": "bc894ca0d34ed35e49db",
+      "verdict": "tp",
+      "note": "decretos/325-1984 art. 119 → decretos/325-1984 articulo 121. os a que se refieren los artículo 121 y 122. (*)"
+    },
+    "S189": {
+      "identity": "4fb075959b819038267a",
+      "verdict": "tp",
+      "note": "leyes/19678-2018 art. 33 → leyes/19678-2018 articulo 18. egún lo dispuesto en los artículos 18 a 22 de la presente ley. F) Si se tratara del seg"
+    },
+    "S190": {
+      "identity": "51cd7d41861141a89438",
+      "verdict": "tp",
+      "note": "codigo-general-proceso/15982-1988 art. 328 → codigo-general-proceso/15982-1988 articulo 56. n por lo dispuesto en el artículo 56.1.(*)"
+    },
+    "S191": {
+      "identity": "07563368fdd30e571b82",
+      "verdict": "tp",
+      "note": "leyes/20446-2025 art. 618 → leyes/20446-2025 articulo 613. en el inciso tercero del artículo 613 de esta ley, se considerará únicamente el mo"
+    },
+    "S192": {
+      "identity": "c596c43ac01b47812ace",
+      "verdict": "tp",
+      "note": "leyes/19484-2017 art. 27 → leyes/19484-2017 articulo 24. dades a que refieren los artículos 23, 24, 25 y 29 de la presente ley."
+    },
+    "S193": {
+      "identity": "bb6ab7c2ee746401a4f3",
+      "verdict": "tp",
+      "note": "codigo-aguas/14859-1978 art. 3 → codigo-aguas/14859-1978 articulo 190. casos previstos por los artículos 174 y 190; 5º Establecer cánones para el aprovechamien"
+    },
+    "S194": {
+      "identity": "c2c08552d79690692a5a",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 441 → codigo-civil/16603-1994 articulo 1979. e la sociedad conyugal. (Artículos 1979 y 1984). (*)"
+    },
+    "S195": {
+      "identity": "a1bac93eeb6e24c79456",
+      "verdict": "tp",
+      "note": "leyes/8153-1927 art. 17 → leyes/8153-1927 articulo 2. adas en el inciso B) del artículo 2.° el plazo del desalojo será de quince días."
+    },
+    "S196": {
+      "identity": "f0126720b18a55348cd0",
+      "verdict": "tp",
+      "note": "codigo-aeronautico/14305-1974 art. 36 → codigo-aeronautico/14305-1974 articulo 32. itos a que se refiere el artículo 32. 4º Cuando se produzca la destrucción, desar"
+    },
+    "S197": {
+      "identity": "2877929d399655aad4a5",
+      "verdict": "tp",
+      "note": "leyes/18627-2009 art. 9 → leyes/18627-2009 articulo 8. rsonas mencionadas en el artículo 8º de la presente ley que brinden información c"
+    },
+    "S198": {
+      "identity": "8fd04167aadb7bcd47fc",
+      "verdict": "tp",
+      "note": "decretos-ley/14841-1978 art. 12 → decretos-ley/14841-1978 articulo 2. ción a que se refiere el artículo 2º de la presente ley, caducará a los sesenta d"
+    },
+    "S199": {
+      "identity": "692b4f89119603af36e2",
+      "verdict": "tp",
+      "note": "codigo-comercio/817-1865 art. 644 → codigo-comercio/817-1865 articulo 202. á ser pública o privada (artículo 202)."
+    },
+    "S200": {
+      "identity": "f90f0d2aa984eedafe1b",
+      "verdict": "tp",
+      "note": "decretos/325-1984 art. 141 → decretos/325-1984 articulo 135. inscripción provisoria (Artículo 135 inciso 2º). El Registrador podrá notar de ha"
+    },
+    "S201": {
+      "identity": "1439a7f5da660659c4d1",
+      "verdict": "tp",
+      "note": "leyes/16226-1991 art. 87 → leyes/16226-1991 articulo 78. neficio mencionado en el artículo 78, salvo que en el ínterin corresponda aplicar"
+    },
+    "S202": {
+      "identity": "c49984081841a65e6358",
+      "verdict": "tp",
+      "note": "decretos/77-2017 art. 16 → decretos/77-2017 articulo 29. una cuenta preexistente (artículos 19 y 29). Para el caso de personas jurídicas u otras"
+    },
+    "S203": {
+      "identity": "a6533eea643d2e72f6bb",
+      "verdict": "tp",
+      "note": "codigo-general-proceso/15982-1988 art. 478 → codigo-general-proceso/15982-1988 articulo 281. prema Corte de Justicia (artículos 281 a 292). Si la Suprema Corte de Justicia entendiere"
+    },
+    "S204": {
+      "identity": "3e13176265f9d5423e9a",
+      "verdict": "tp",
+      "note": "decretos/150-2007 art. 62-BIS → decretos/150-2007 articulo 38-BIS. entos a que refieren los artículos 38 a 38 ter del presente Decreto y los contratos de créd"
+    },
+    "S205": {
+      "identity": "54fd2783682379b276e4",
+      "verdict": "tp",
+      "note": "codigo-ninez-adolescencia/17823-2004 art. 120-5 → codigo-ninez-adolescencia/17823-2004 articulo 132-1. con las previsiones del artículo 132.1 literal C) de este Código. Estos niños, niña"
+    },
+    "S206": {
+      "identity": "c3b26630050bbb758c09",
+      "verdict": "tp",
+      "note": "leyes/13484-1966 art. 11 → leyes/13484-1966 articulo 6. o de lo dispuesto en los artículos 4°, 5°, 6°, 7° y 8°, los establecimientos de la industria panade"
+    },
+    "S207": {
+      "identity": "f85568939f4812cc6f05",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 2391 → codigo-civil/16603-1994 articulo 1112. resulte de aplicación el artículo 1112, siempre que la enajenación del donatario ha"
+    },
+    "S208": {
+      "identity": "00b1fa4a81ba0dc12a84",
+      "verdict": "tp",
+      "note": "decretos/284-2008 art. 8 → decretos/284-2008 articulo 1. caderías definidas en el Artículo 1° de la presente reglamentación, deberán inclu"
+    },
+    "S209": {
+      "identity": "886f83143ecadf34af55",
+      "verdict": "tp",
+      "note": "codigo-comercio/817-1865 art. 540 → codigo-comercio/817-1865 articulo 154. y el vendedor la acepta (artículo 154), o siéndole entregada contra su voluntad, n"
+    },
+    "S210": {
+      "identity": "ddde997a5c48cebf30bc",
+      "verdict": "tp",
+      "note": "leyes/16226-1991 art. 118 → leyes/16226-1991 articulo 108. es, lo dispuesto por los artículos 108 y siguientes inclusive, de la presente ley."
+    },
+    "S211": {
+      "identity": "7f5548eac44a9eae8af8",
+      "verdict": "tp",
+      "note": "leyes/19848-2019 art. 6 → leyes/19848-2019 articulo 16. Registro previsto en el artículo 16 de la presente ley."
+    },
+    "S212": {
+      "identity": "6dbe9a70cc76db09108d",
+      "verdict": "tp",
+      "note": "decretos/366-2016 art. 10 → decretos/366-2016 articulo 9. o a la establecido en el artículo 9° de este decreto, aún mantengan recursos disp"
+    },
+    "S213": {
+      "identity": "3f4ba2e3f9ca9f4a15ef",
+      "verdict": "tp",
+      "note": "leyes/16736-1996 art. 690 → leyes/16736-1996 articulo 667. Los artículos 665 a 677 inclusive de la presente ley así como el art"
+    },
+    "S214": {
+      "identity": "349b556011624f26a49d",
+      "verdict": "tp",
+      "note": "leyes/13586-1967 art. 63 → leyes/13586-1967 articulo 61. réstamos previstos en el artículo 61 pudiendo aumentar el importe máximo fijado e"
+    },
+    "S215": {
+      "identity": "b060dc74cbd3b6f6be92",
+      "verdict": "tp",
+      "note": "decretos/77-2017 art. 20 → decretos/77-2017 articulo 17. cuentas a que refiere el artículo 17 del presente decreto, la acreditación de que"
+    },
+    "S216": {
+      "identity": "4a7d8f6c70f75f277d3c",
+      "verdict": "tp",
+      "note": "leyes/17684-2003 art. 19 → leyes/17684-2003 articulo 18. alidades descritas en el artículo 18. B) Dentro de los treinta días siguientes, l"
+    },
+    "S217": {
+      "identity": "4b978ef6208e54ec3dad",
+      "verdict": "tp",
+      "note": "decretos/274-2017 art. 9 → decretos/274-2017 articulo 14. cio de lo previsto en el artículo 4°, 14° y 13° del presente que les resultará de aplicación"
+    },
+    "S218": {
+      "identity": "8898706b933043a773f7",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 758 → codigo-civil/16603-1994 articulo 1335. rle el dominio de ella. (Artículos 1252, 1335, 1337 y 1680). (*)"
+    },
+    "S219": {
+      "identity": "137413bfd0af07c10e36",
+      "verdict": "tp",
+      "note": "leyes/19775-2019 art. 68 → leyes/19775-2019 articulo 83. érminos previstos por el artículo 83 de la presente ley. D) Cuando pase a esta si"
+    },
+    "S220": {
+      "identity": "ee79fbce7257cd28997d",
+      "verdict": "tp",
+      "note": "leyes/20130-2023 art. 151 → leyes/20130-2023 articulo 133. os no comprendidos en el artículo 133, se aplicará lo dispuesto por los artículos"
+    },
+    "S221": {
+      "identity": "a1f5b8b43983d64fca61",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 1682 → codigo-civil/16603-1994 articulo 1425. icarán las reglas de los artículos 1425 y 1428. (*)"
+    },
+    "S222": {
+      "identity": "3d4f91d3481ae56e4dee",
+      "verdict": "tp",
+      "note": "leyes/15903-1987 art. 573 → leyes/15903-1987 articulo 468. tancias previstas en los artículo 464, 466 y 468 de esta ley. 7) A los funcionarios que tenga"
+    },
+    "S223": {
+      "identity": "09a46014039e66e235a9",
+      "verdict": "tp",
+      "note": "codigo-proceso-penal-2017/19293-2014 art. 264 → codigo-proceso-penal-2017/19293-2014 articulo 273-TER. alvo en los casos de los artículos 224.1, 272, 273, 273 BIS y 273 TER de este Código, quien tendrá que resolver lo"
+    },
+    "S224": {
+      "identity": "ab1377e9ed3d8b52ad97",
+      "verdict": "tp",
+      "note": "decretos-ley/14411-1975 art. 27 → decretos-ley/14411-1975 articulo 4. fectados a la obra o no (Artículo 4º). 5º La simultaneidad, para una misma empres"
+    },
+    "S225": {
+      "identity": "b08b07e9b7d4e8d8e7ba",
+      "verdict": "tp",
+      "note": "leyes/7690-1924 art. 10 → leyes/7690-1924 articulo 7. s casos previstos por el artículo 7°, los suplentes gozarán, durante el desempeño"
+    },
+    "S226": {
+      "identity": "d9012c6409bf6693f5a6",
+      "verdict": "tp",
+      "note": "decretos/383-1978 art. 1-39 → decretos/383-1978 articulo 1-35. de lo establecido en el artículo 35, la antigüedad y continuidad del peticionant"
+    },
+    "S227": {
+      "identity": "00fd340b79c5c6c72cc7",
+      "verdict": "tp",
+      "note": "decretos/120-2014 art. 101 → decretos/120-2014 articulo 95. forme lo dispuesto en el artículo 95."
+    },
+    "S228": {
+      "identity": "bb80344a4492480123ea",
+      "verdict": "tp",
+      "note": "leyes/13033-1961 art. 39 → leyes/13033-1961 articulo 24. recursos previstos en el artículo 24 no establecidos en leyes ya vigentes, sólo s"
+    },
+    "S229": {
+      "identity": "658e93625ef70851658b",
+      "verdict": "tp",
+      "note": "leyes/12802-1960 art. 28 → leyes/12802-1960 articulo 28. o de lo dispuesto en los artículos 23 al 30 de la presente ley y distribuirá las tareas"
+    },
+    "S230": {
+      "identity": "4942ea033da892a99c1a",
+      "verdict": "tp",
+      "note": "codigo-comercio/817-1865 art. 1464 → codigo-comercio/817-1865 articulo 1454. cooperado al salvamento (artículos 1454 y 1455). Recíprocamente los capitanes o dueños del"
+    },
+    "S231": {
+      "identity": "3733e15dad53938b82d9",
+      "verdict": "tp",
+      "note": "El IV figura en la enumeración de capítulos de la presente ley."
+    },
+    "S232": {
+      "identity": "435699a496865b66e501",
+      "verdict": "tp",
+      "note": "leyes/8196-1928 art. 12 → leyes/8196-1928 articulo 5. os a que se refieren los artículos 5.º y 6.º, explicación de la falta de presenta"
+    },
+    "S233": {
+      "identity": "943587c39761eb32d809",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 2202 → codigo-civil/16603-1994 articulo 1440. l domicilio del deudor. (Artículo 1440)."
+    },
+    "S234": {
+      "identity": "4b097b6562e89458738c",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 893 → codigo-civil/16603-1994 articulo 778. o ha quedado sin efecto (artículos 778, inciso 3º, 1011, inciso 2º). Aumentadas así"
+    },
+    "S235": {
+      "identity": "cd89d45126265dae9f83",
+      "verdict": "tp",
+      "note": "leyes/19678-2018 art. 33 → leyes/19678-2018 articulo 20. egún lo dispuesto en los artículos 18 a 22 de la presente ley. F) Si se tratara del seg"
+    },
+    "S236": {
+      "identity": "a615a7812ccf4fbc631a",
+      "verdict": "tp",
+      "note": "codigo-penal/9155-1933 art. 343 → codigo-penal/9155-1933 articulo 340. de energía eléctrica) El artículo 340 se aplica a la sustracción de energía eléctr"
+    },
+    "S237": {
+      "identity": "129fc9e8b3aebc233eb8",
+      "verdict": "tp",
+      "note": "leyes/9496-1935 art. 40 → leyes/9496-1935 articulo 38. ciones dispuestas por el artículo 38."
+    },
+    "S238": {
+      "identity": "b404bee7271da2293caa",
+      "verdict": "tp",
+      "note": "decretos/66-2025 art. 6 → decretos/66-2025 articulo 4. marco del literal b) del artículo 4° deberá ser realizada por la entidad afectada"
+    },
+    "S239": {
+      "identity": "e1312b15123ecf8aaa02",
+      "verdict": "tp",
+      "note": "decretos/99-1998 art. 47 → decretos/99-1998 articulo 50. o a lo establecido en el artículo 50 de este decreto. d) Escribano designado y su"
+    },
+    "S240": {
+      "identity": "7a5225aee243fce299a2",
+      "verdict": "tp",
+      "note": "leyes/20130-2023 art. 14 → leyes/20130-2023 articulo 262. icos establecidos en los artículos 261 y 262 de la presente ley. En caso de informe no fa"
+    },
+    "S241": {
+      "identity": "f83ea8e8acff55230136",
+      "verdict": "tp",
+      "note": "leyes/13102-1962 art. 12 → leyes/13102-1962 articulo 13. o de lo dispuesto en los artículos 4, 5 y 13 de la presente ley dará lugar a una multa eq"
+    },
+    "S242": {
+      "identity": "bacbf75608956a752295",
+      "verdict": "tp",
+      "note": "decretos/183-2018 art. 87 → decretos/183-2018 articulo 42. os literales b) y c) del artículo 42 de la presente reglamentación."
+    },
+    "S243": {
+      "identity": "65a66153e9703a1a84ee",
+      "verdict": "tp",
+      "note": "leyes/17060-1998 art. 4 → leyes/17060-1998 articulo 10. blicos enumerados en los artículos 10 y 11 de la presente ley. Estará compuesta de tres"
+    },
+    "S244": {
+      "identity": "23e5d852f6e5a28a226a",
+      "verdict": "tp",
+      "note": "leyes/17502-2002 art. 7 → leyes/17502-2002 articulo 5. os literales a) y b) del artículo 5º, el organismo contratante será agente de ret"
+    },
+    "S245": {
+      "identity": "cace3b93324bfc117c0a",
+      "verdict": "tp",
+      "note": "leyes/16060-1989 art. 483 → leyes/16060-1989 articulo 7. forma ni a inscripción (artículos 6º y 7º). La celebración y el contenido del contrato"
+    },
+    "S246": {
+      "identity": "c535bcaf1e281d263222",
+      "verdict": "tp",
+      "note": "decretos/14-2010 art. 4 → decretos/14-2010 articulo 1. plazo establecido por el Artículo 1° del presente Decreto, los beneficiarios del"
+    },
+    "S247": {
+      "identity": "afcf7bc6d91b7ec4c9de",
+      "verdict": "tp",
+      "note": "decretos/371-2010 art. 11 → decretos/371-2010 articulo 4. quisitos previstos en el artículo 4°, podrán presentarse a la contratación o adqu"
+    },
+    "S248": {
+      "identity": "4ec4096ba82982b3bb5c",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 1585 → codigo-civil/16603-1994 articulo 1595. 0 unidades reajustables (artículo 1595 si mediare desconocimiento de la parte (Artí"
+    },
+    "S249": {
+      "identity": "2b81990d595aca54c6c1",
+      "verdict": "tp",
+      "note": "leyes/13292-1964 art. 30 → leyes/13292-1964 articulo 27. 6.o, 7.o, 8.o y 9.o del artículo 27, si se efectuare traslación de dominio por a"
+    },
+    "S250": {
+      "identity": "b2dc3325fbae07749018",
+      "verdict": "tp",
+      "note": "leyes/20292-2024 art. 13 → leyes/20292-2024 articulo 10. la redacción dada por el artículo 10 de la presente ley en lo dispuesto en los nu"
+    },
+    "S251": {
+      "identity": "bc8292f5bc76a3029103",
+      "verdict": "tp",
+      "note": "leyes/18731-2011 art. 3 → leyes/18731-2011 articulo 1. sto en el numeral 2) del artículo 1° de la presente ley, podrán optar en cualquie"
+    },
+    "S252": {
+      "identity": "7eba6165fee2ae3360cb",
+      "verdict": "tp",
+      "note": "Sección III del presente Capítulo. Coinciden la norma y la sección, con padre relativo."
+    },
+    "S253": {
+      "identity": "78d5c6c04d1ca568a16b",
+      "verdict": "tp",
+      "note": "decretos/308-2015 art. 8 → decretos/308-2015 articulo 12. ones establecidas en los artículos 9° y 12 del presente decreto. A tal fin, dictará los"
+    },
+    "S254": {
+      "identity": "e5c58223631b3e08d298",
+      "verdict": "tp",
+      "note": "leyes/16713-1995 art. 6 → leyes/16713-1995 articulo 59. con lo dispuesto por el artículo 59. En el caso de incapacidad parcial, los requ"
+    },
+    "S255": {
+      "identity": "4dc3139be512f4e1fee3",
+      "verdict": "tp",
+      "note": "leyes/16811-1997 art. 26 → leyes/16811-1997 articulo 15. efiere el literal B) del artículo 15 de la presente ley. El resto del personal se"
+    },
+    "S256": {
+      "identity": "97ea987d358b4ef5c3f9",
+      "verdict": "tp",
+      "note": "decretos-ley/10314-1943 art. 55 → decretos-ley/10314-1943 articulo 6. erecho que le acuerda el artículo 6°, letra C), apartado 5º de retirar de inmedia"
+    },
+    "S257": {
+      "identity": "dddc4a0cbc6081d7e479",
+      "verdict": "tp",
+      "note": "Capítulo IV del siguiente Título. Coinciden norma, tipo y número. El padre relativo sigue ambiguo en el censo."
+    },
+    "S258": {
+      "identity": "eb3b8f629a05e4f04382",
+      "verdict": "tp",
+      "note": "leyes/14106-1973 art. 356 → leyes/14106-1973 articulo 10. ados a que se refiere el artículo 10, apartado 1) de la presente ley; Grado 5 act"
+    },
+    "S259": {
+      "identity": "abe8e83f89b8789774ee",
+      "verdict": "tp",
+      "note": "decretos/242-2019 art. 13 → decretos/242-2019 articulo 90. litación previstos en el artículo 90 del presente Decreto. Se deberá adjuntar al"
+    },
+    "S260": {
+      "identity": "bcc646f2d9cb430d107b",
+      "verdict": "tp",
+      "note": "codigo-general-proceso/15982-1988 art. 372 → codigo-general-proceso/15982-1988 articulo 354. mación de acuerdo con el artículo 354.5, requiriendo que se cumpla con la obligación"
+    },
+    "S261": {
+      "identity": "e47ad11a0edb86246d89",
+      "verdict": "tp",
+      "note": "decretos/148-2007 art. 44-OCTIES → decretos/148-2007 articulo 26-BIS. en el primer inciso del artículo 26° bis) o 29° ter). El criterio comunicado podrá se"
+    },
+    "S262": {
+      "identity": "03f4ae3a1375d953b909",
+      "verdict": "tp",
+      "note": "decretos/52-1975 art. 120 → decretos/52-1975 articulo 112. en que, de acuerdo a los artículos 8º y 112 de este decreto, haya vencido el plazo estab"
+    },
+    "S263": {
+      "identity": "52065ad567b77d65f23e",
+      "verdict": "tp",
+      "note": "decretos/113-1996 art. 29 → decretos/113-1996 articulo 21. de lo establecido por el artículo 21 del presente decreto."
+    },
+    "S264": {
+      "identity": "c5e8a2e96364f5dbe053",
+      "verdict": "tp",
+      "note": "leyes/19272-2014 art. 24 → leyes/19272-2014 articulo 2. edimiento previsto en el artículo 2° de la presente ley, antes de los dieciocho m"
+    },
+    "S265": {
+      "identity": "e29e7d8a77b442817298",
+      "verdict": "tp",
+      "note": "decretos/247-2012 art. 7 → decretos/247-2012 articulo 1. tidades a que refiere el artículo 1° del presente Decreto, con las excepciones di"
+    },
+    "S266": {
+      "identity": "e4aaa0c2bb16520b5a2d",
+      "verdict": "tp",
+      "note": "leyes/11923-1953 art. 259 → leyes/11923-1953 articulo 2. eldos establecidos en el artículo 2° de la presente ley gozarán del régimen espec"
+    },
+    "S267": {
+      "identity": "9134f59cc9e1dd089eb6",
+      "verdict": "tp",
+      "note": "leyes/17437-2001 art. 64 → leyes/17437-2001 articulo 53. ervicios, según el caso (artículo 53 de la presente ley), al momento de configura"
+    },
+    "S268": {
+      "identity": "f8c2d73e426a426fd4bd",
+      "verdict": "tp",
+      "note": "decretos/442-2018 art. 19 → decretos/442-2018 articulo 7. acciones previstas en el artículo 7, literal B), en el artículo 10, literales B)"
+    },
+    "S269": {
+      "identity": "6472f76ff5f012b81a70",
+      "verdict": "tp",
+      "note": "codigo-aguas/14859-1978 art. 40 → codigo-aguas/14859-1978 articulo 38. arse lo dispuesto por el artículo 38. (*)"
+    },
+    "S270": {
+      "identity": "b09027ead5f861d8eaa1",
+      "verdict": "tp",
+      "note": "decretos/379-2018 art. 74 → decretos/379-2018 articulo 72. ad con lo previsto en el artículo 72 del presente decreto. Si la persona es casad"
+    },
+    "S271": {
+      "identity": "bd8299515904a6fec4d1",
+      "verdict": "tp",
+      "note": "leyes/20531-2026 art. 236 → leyes/20531-2026 articulo 222. l sistema previsto en el artículo 222 de esta ley. Lo establecido en el inciso ant"
+    },
+    "S272": {
+      "identity": "6ff2406a072038b42267",
+      "verdict": "tp",
+      "note": "leyes/16883-1997 art. 6 → leyes/16883-1997 articulo 5. a mutual, previsto en el artículo 5º de la presente ley, por parte del titular de"
+    },
+    "S273": {
+      "identity": "afff6cd0fbb2665e4f82",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 1470 → codigo-civil/16603-1994 articulo 1451. tercero, no interesado (artículo 1451) y le subroga en todos sus derechos, accione"
+    },
+    "S274": {
+      "identity": "d6c072f25a80c2d6b2c0",
+      "verdict": "tp",
+      "note": "decretos/399-1995 art. 26 → decretos/399-1995 articulo 24. ones establecidas en los artículos 22, 23 y 24 de este decreto, así como de recepcionar la"
+    },
+    "S275": {
+      "identity": "9925722e7e35e4fdf430",
+      "verdict": "tp",
+      "note": "leyes/15921-1987 art. 14 → leyes/15921-1987 articulo 53. en este artículo y en el artículo 53 de la presente ley. Las actividades comercia"
+    },
+    "S276": {
+      "identity": "467504d3353dd109e569",
+      "verdict": "tp",
+      "note": "leyes/20212-2023 art. 612 → leyes/20212-2023 articulo 606. mática establecida en el artículo 606 de la presente ley. El Director Ejecutivo as"
+    },
+    "S277": {
+      "identity": "82ecac850efeb5c40600",
+      "verdict": "tp",
+      "note": "Capítulos II, III, IV y VI del presente decreto."
+    },
+    "S278": {
+      "identity": "819e770cf84276b0f512",
+      "verdict": "tp",
+      "note": "decretos/202-2022 art. 20 → decretos/202-2022 articulo 8. roceso establecido en el artículo 8 del presente, Accesos enviará a los programa"
+    },
+    "S279": {
+      "identity": "30f432cd53c11462424b",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 510 → codigo-civil/16603-1994 articulo 752. gozaría el propietario. (Artículo 752). Goza también de las canteras que se están"
+    },
+    "S280": {
+      "identity": "5ac8376f477ea86dbdab",
+      "verdict": "tp",
+      "note": "constitucion/1967-1967 art. 132 → constitucion/1967-1967 articulo 118. ida a las Cámaras en los artículos 118 y siguientes, sin perjuicio de lo dispuesto"
+    },
+    "S281": {
+      "identity": "7a490e54f73b91dd6f17",
+      "verdict": "tp",
+      "note": "decretos-ley/14726-1977 art. 12 → decretos-ley/14726-1977 articulo 9. del artículo 8° y por el artículo 9° del presente cuerpo normativo. El Supremo Tr"
+    },
+    "S282": {
+      "identity": "cdbc4ecfa84a8ba8ec62",
+      "verdict": "tp",
+      "note": "decretos/51-2025 art. 4 → decretos/51-2025 articulo 2. ón a la mencionada en el artículo 2° del presente Decreto en la correspondiente d"
+    },
+    "S283": {
+      "identity": "016f3dd334a739ac3246",
+      "verdict": "tp",
+      "note": "leyes/19162-2013 art. 12 → leyes/19162-2013 articulo 2. egún lo previsto por los artículos 1° y 2° de la presente ley, se compensará automática"
+    },
+    "S284": {
+      "identity": "649a4c41e87d934a240d",
+      "verdict": "tp",
+      "note": "decretos/81-2012 art. 9 → decretos/81-2012 articulo 2. según se determina en el Artículo 2° del presente Decreto) en los últimos doce me"
+    },
+    "S285": {
+      "identity": "bf793b8d88f23070721f",
+      "verdict": "tp",
+      "note": "decretos/148-2007 art. 63 → decretos/148-2007 articulo 56. según lo dispuesto en el artículo 56 de este Decreto, excluidas las que correspon"
+    },
+    "S286": {
+      "identity": "515811a668953408f015",
+      "verdict": "tp",
+      "note": "decretos-ley/14407-1975 art. 14 → decretos-ley/14407-1975 articulo 17. o a lo establecido en el artículo 17. (*)"
+    },
+    "S287": {
+      "identity": "e997ddd0eda1493f252f",
+      "verdict": "tp",
+      "note": "leyes/12464-1957 art. 68 → leyes/12464-1957 articulo 62. en los beneficios de los artículos 62 a 64 y opten por cancelar su deuda al contado, ob"
+    },
+    "S288": {
+      "identity": "0fb2128a868e4b5ad7a4",
+      "verdict": "tp",
+      "note": "leyes/13426-1965 art. 58 → leyes/13426-1965 articulo 55. uciones indicadas en los artículos 55 y 57 de la presente ley, así como modificaciones"
+    },
+    "S289": {
+      "identity": "19a23bc7476ad62cde5d",
+      "verdict": "tp",
+      "note": "leyes/17997-2006 art. 1 → leyes/17997-2006 articulo 4. ones establecidas en los artículos 4º y 5º de la presente ley."
+    },
+    "S290": {
+      "identity": "b152a483eb4ebd20b9dc",
+      "verdict": "tp",
+      "note": "decretos/590-2008 art. 6 → decretos/590-2008 articulo 5. saciones creadas por los artículos 3º y 5º se ajustarán en la misma oportunidad y con e"
+    },
+    "S291": {
+      "identity": "fc44e7cac51a8237be33",
+      "verdict": "tp",
+      "note": "codigo-mineria/15242-1982 art. 117 → codigo-mineria/15242-1982 articulo 116. sto en el literal b) del artículo 116, el propietario deberá solicitar que se le o"
+    },
+    "S292": {
+      "identity": "8e2fcb63d9574b3fe743",
+      "verdict": "tp",
+      "note": "decretos/354-1999 art. 36 → decretos/354-1999 articulo 24. asos establecidos en los artículos 24 y 27 de este decreto, la Junta Asesora cursará av"
+    },
+    "S293": {
+      "identity": "d5f5e8864db3ba80416d",
+      "verdict": "tp",
+      "note": "leyes/18131-2007 art. 4 → leyes/18131-2007 articulo 3. ido en el literal B) del artículo 3º de la presente ley, para los beneficiarios d"
+    },
+    "S294": {
+      "identity": "1d52621549804f954df9",
+      "verdict": "tp",
+      "note": "leyes/17598-2002 art. 2 → leyes/17598-2002 articulo 26. segundo y siguientes del artículo 26 de la presente ley. M) Convocar a audiencia"
+    },
+    "S295": {
+      "identity": "d32c7c22388add333c01",
+      "verdict": "tp",
+      "note": "leyes/18786-2011 art. 12 → leyes/18786-2011 articulo 19. mientos definidos en los artículos 19 y 20 de la presente ley."
+    },
+    "S296": {
+      "identity": "c6b486e271901834fa74",
+      "verdict": "tp",
+      "note": "leyes/16736-1996 art. 690 → leyes/16736-1996 articulo 670. Los artículos 665 a 677 inclusive de la presente ley así como el art"
+    },
+    "S297": {
+      "identity": "a9dbf9acaf85f3566548",
+      "verdict": "tp",
+      "note": "Artículos 8º, 17 y 23 de la propia ley sobre arrendamientos."
+    },
+    "S298": {
+      "identity": "09f326fe7ab3134508dc",
+      "verdict": "tp",
+      "note": "Remisión al art. 2205 en la estipulación de intereses del mismo Código."
+    },
+    "S299": {
+      "identity": "5a64ba87af83e94adb2f",
+      "verdict": "tp",
+      "note": "Numeral 4) del artículo 6°) de la presente ley."
+    },
+    "S300": {
+      "identity": "acc19fe7071683dd81ed",
+      "verdict": "tp",
+      "note": "Artículo 54 de la presente ley en el primer numeral."
+    }
+  },
+  "retired": {
+    "01a031bd341cee0712b0": {
+      "identity": "01a031bd341cee0712b0",
+      "verdict": "tp",
+      "note": "leyes/13835-1970 art. 19 → leyes/12801-1960 articulo 48. es a que se refieren los artículos 46 a 51 de la Ley N° 12.801, de 30 de noviembre de 1"
+    },
+    "0378bc48b8d8ff4f560e": {
+      "identity": "0378bc48b8d8ff4f560e",
+      "verdict": "tp",
+      "note": "leyes/19355-2015 art. 2 → leyes/15809-1986 articulo 68. forma dispuesta por los artículos 68, 69, 70 y 82 de la Ley N° 15.809, de 8 de abril de 1986 y"
+    },
+    "0515a24d3b68b2b5d724": {
+      "identity": "0515a24d3b68b2b5d724",
+      "verdict": "tp",
+      "note": "leyes/18172-2007 art. 82 → leyes/16736-1996 articulo 336. incisos segundos de los artículos 308 y 336 de la Ley Nº 16.736, de 5 de enero de 1996."
+    },
+    "0602ef7b8c4f54d49460": {
+      "identity": "0602ef7b8c4f54d49460",
+      "verdict": "tp",
+      "note": "leyes/19535-2017 art. 11 → leyes/15851-1986 articulo 5. en la redacción dada por artículo 5 de la Ley N° 15.851, de 24 de diciembre de 1"
+    },
+    "078f0c6810b69e193d40": {
+      "identity": "078f0c6810b69e193d40",
+      "verdict": "tp",
+      "note": "decretos/149-2007 art. 20 → decretos/148-2007 articulo 29. ficto establecido en el artículo 29 del Decreto N° 148/007 de 26 de abril de 200"
+    },
+    "079fbc3e4038c814ec1e": {
+      "identity": "079fbc3e4038c814ec1e",
+      "verdict": "tp",
+      "note": "leyes/18930-2012 art. 9 → leyes/18930-2012 articulo 6. érminos previstos en los artículos 6° y 7° de la presente ley, será castigado con una m"
+    },
+    "08333ea6bbf70db03015": {
+      "identity": "08333ea6bbf70db03015",
+      "verdict": "tp",
+      "note": "decretos/337-2022 art. 3 → leyes/19826-2019 articulo 3. la redacción dada por el artículo 3° de la Ley N° 19.826, de fecha 18 de setiembr"
+    },
+    "086ccad29d00133257b1": {
+      "identity": "086ccad29d00133257b1",
+      "verdict": "tp",
+      "note": "decretos/149-1977 art. 36 → decretos/149-1977 articulo 35. de lo establecido en el artículo 35º y a fin de acogerse a lo dispuesto en el art"
+    },
+    "095c42a0b3497c0c7502": {
+      "identity": "095c42a0b3497c0c7502",
+      "verdict": "tp",
+      "note": "codigo-ninez-adolescencia/17823-2004 art. 133-1 → codigo-ninez-adolescencia/17823-2004 articulo 138. rá con lo previsto en el artículo 138. La sentencia que acoja la separación defini"
+    },
+    "09e873c6b30b4eca7c9a": {
+      "identity": "09e873c6b30b4eca7c9a",
+      "verdict": "tp",
+      "note": "leyes/16736-1996 art. 199 → leyes/17296-2001 articulo 482. ones introducidas por el artículo 482 de la Ley N° 17.296, de 21 de febrero de 200"
+    },
+    "0a73db302bc7219813aa": {
+      "identity": "0a73db302bc7219813aa",
+      "verdict": "tp",
+      "note": "decretos-ley/14849-1978 art. 1 → leyes/12997-1961 articulo 23. erógase el inciso E) del artículo 23º de la ley 12.997, de 28 de noviembre de 1961"
+    },
+    "0a87c8cb845fd580710f": {
+      "identity": "0a87c8cb845fd580710f",
+      "verdict": "tp",
+      "note": "leyes/18381-2008 art. 30 → codigo-general-proceso/15982-1988 articulo 510. culo 509 y numeral 2 del artículo 510 del Código General del Proceso) se procederá"
+    },
+    "0b3e4c1566a05199ad68": {
+      "identity": "0b3e4c1566a05199ad68",
+      "verdict": "tp",
+      "note": "decretos/81-2012 art. 10 → decretos/81-2012 articulo 9. n de lo dispuesto en los Artículos 3°, 5° y 9° del presente Decreto, la gradualidad de las"
+    },
+    "0d0d463fdc29783020e9": {
+      "identity": "0d0d463fdc29783020e9",
+      "verdict": "tp",
+      "note": "decretos-ley/15688-1984 art. 172 → decretos-ley/15688-1984 articulo 141. al c) del numeral 3) del artículo 141, discernidas por las Comisiones Calificadora"
+    },
+    "0d1b4b6fe91d476fa442": {
+      "identity": "0d1b4b6fe91d476fa442",
+      "verdict": "tp",
+      "note": "decretos/125-1996 art. 37 → leyes/16713-1995 articulo 40. rcial establecidos en el artículo 40 de la Ley Nº 16.713 del 3 de setiembre de 19"
+    },
+    "0ed846a16a3f98e2ad7e": {
+      "identity": "0ed846a16a3f98e2ad7e",
+      "verdict": "tp",
+      "note": "codigo-penal/9155-1933 art. 177 → codigo-penal/9155-1933 articulo 155. delitos previstos en los artículos 153, 155, 156, 157, 158, 158 bis, 159, 160, 161, 162, 163 y 163 bis. (*)"
+    },
+    "0fe35f733ef441e7674c": {
+      "identity": "0fe35f733ef441e7674c",
+      "verdict": "tp",
+      "note": "codigo-ninez-adolescencia/17823-2004 art. 68 → codigo-ninez-adolescencia/17823-2004 articulo 19. de lo dispuesto por los artículos 12 y 19 de este Código. Previos diagnósticos y estud"
+    },
+    "107d67bf4269628c739a": {
+      "identity": "107d67bf4269628c739a",
+      "verdict": "tp",
+      "note": "leyes/19484-2017 art. 38 → leyes/17835-2004 articulo 1. s, los obligados por los artículos 1° y 2° de la Ley N° 17.835, de 23 de setiembre de 2"
+    },
+    "10cff6f992cae3c75dde": {
+      "identity": "10cff6f992cae3c75dde",
+      "verdict": "tp",
+      "note": "leyes/18046-2006 art. 75 → leyes/16320-1992 articulo 7. régimen dispuesto por el artículo 7º de la Ley Nº 16.320, de 1º de noviembre de 1"
+    },
+    "11b0e30f92d17b53996b": {
+      "identity": "11b0e30f92d17b53996b",
+      "verdict": "tp",
+      "note": "leyes/16736-1996 art. 726 → leyes/16736-1996 articulo 714. iales a que refieren los artículos 714 y siguientes de la presente ley. (*)"
+    },
+    "11fa937fb957d01fd5c7": {
+      "identity": "11fa937fb957d01fd5c7",
+      "verdict": "tp",
+      "note": "leyes/20075-2022 art. 233 → leyes/17296-2001 articulo 89. orme a lo previsto en el artículo 89 de la Ley N° 17.296, de 21 de febrero de 200"
+    },
+    "1267a0ed1164d1de72c2": {
+      "identity": "1267a0ed1164d1de72c2",
+      "verdict": "tp",
+      "note": "leyes/18731-2011 art. 3 → leyes/18211-2007 articulo 61. on lo establecido en los artículos 61 y 66 de la Ley N° 18.211, de 5 de diciembre de 20"
+    },
+    "12de741fc23cc435f47b": {
+      "identity": "12de741fc23cc435f47b",
+      "verdict": "tp",
+      "note": "leyes/14057-1972 art. 72 → leyes/13695-1968 articulo 125. erá el establecido en el artículo 125 de la ley N° 13.695, de 24 de octubre de 196"
+    },
+    "14f0cc2d10384d430818": {
+      "identity": "14f0cc2d10384d430818",
+      "verdict": "tp",
+      "note": "leyes/19574-2017 art. 38 → leyes/19574-2017 articulo 31. delitos previstos en los artículos 30 a 33 de la presente ley se hubiere consumado medi"
+    },
+    "152eff1318cdf1f1a0fd": {
+      "identity": "152eff1318cdf1f1a0fd",
+      "verdict": "tp",
+      "note": "leyes/19749-2019 art. 5 → leyes/19749-2019 articulo 3. listas mencionadas en el artículo 3° de la presente ley. En el caso de incumplimi"
+    },
+    "15ae8fbe65699e89860a": {
+      "identity": "15ae8fbe65699e89860a",
+      "verdict": "tp",
+      "note": "leyes/20130-2023 art. 59 → leyes/20130-2023 articulo 55. de viudez y equiparadas (artículo 55), se regulará por lo dispuesto en los siguie"
+    },
+    "179fcdef9ffc318dff01": {
+      "identity": "179fcdef9ffc318dff01",
+      "verdict": "tp",
+      "note": "decretos/183-2018 art. 5 → leyes/16060-1989 seccion XVI. iciones contenidas en la sección XVI del Capítulo I de la Ley N° 16.060, de 4 de setiembre de 19"
+    },
+    "18072c8097b40331bbfb": {
+      "identity": "18072c8097b40331bbfb",
+      "verdict": "tp",
+      "note": "leyes/19210-2014 art. 27 → leyes/19210-2014 articulo 25. básicas detalladas en el artículo 25 de la presente ley para las cuentas en insti"
+    },
+    "1943764e01319d4ece97": {
+      "identity": "1943764e01319d4ece97",
+      "verdict": "tp",
+      "note": "decretos/231-2023 art. 4 → leyes/20130-2023 articulo 35. ria normal o anticipada (artículos 35, 36 y 37 de la Ley N° 20.130, de 2 de mayo de 2023),"
+    },
+    "196f6031e17e0e4d5413": {
+      "identity": "196f6031e17e0e4d5413",
+      "verdict": "tp",
+      "note": "leyes/11925-1953 art. 59 → leyes/11925-1953 articulo 58. que se produzcan por los artículos 57 y 58 de esta ley."
+    },
+    "19ca09598b20789f89a5": {
+      "identity": "19ca09598b20789f89a5",
+      "verdict": "tp",
+      "note": "decretos-ley/10382-1943 art. 24 → decretos-ley/10382-1943 articulo 6. o de un camino nacional (artículo 6.o, inciso 2.o) la jurisdicción administrativ"
+    },
+    "1acd7a48a0b990056061": {
+      "identity": "1acd7a48a0b990056061",
+      "verdict": "tp",
+      "note": "leyes/17555-2002 art. 69 → leyes/17555-2002 articulo 67. la opción prevista en el artículo 67, los contribuyentes de los Impuestos a las R"
+    },
+    "1b8f2d038a997b0a1353": {
+      "identity": "1b8f2d038a997b0a1353",
+      "verdict": "tp",
+      "note": "leyes/17437-2001 art. 84 → leyes/17437-2001 articulo 74. efectos previstos en el artículo 74 de la presente ley, podrán destinarse asigna"
+    },
+    "1c682d5552519a9a198f": {
+      "identity": "1c682d5552519a9a198f",
+      "verdict": "tp",
+      "note": "leyes/19695-2018 art. 67 → leyes/19695-2018 articulo 54. ) del inciso primero del artículo 54 de la presente ley, en los casos de los send"
+    },
+    "1d6ab463039436c31442": {
+      "identity": "1d6ab463039436c31442",
+      "verdict": "tp",
+      "note": "decretos/825-2008 art. 1 → leyes/18396-2008 articulo 82. en el inciso primero del artículo 82 de la ley Nº 18.396 de 24 de octubre de 2008"
+    },
+    "1dc3cbf1750da2199981": {
+      "identity": "1dc3cbf1750da2199981",
+      "verdict": "tp",
+      "note": "codigo-general-proceso/15982-1988 art. 439 → codigo-general-proceso/15982-1988 articulo 444. con lo dispuesto por los artículos 442, 444.1 y 447.2. Se formulará con los siguientes requisitos:"
+    },
+    "1f1f758342ff06d09f6d": {
+      "identity": "1f1f758342ff06d09f6d",
+      "verdict": "tp",
+      "note": "leyes/17869-2005 art. 10 → leyes/17869-2005 articulo 8. artidas a que refiere el artículo 8º. B) Cuando por cualquier motivo, variaren la"
+    },
+    "1f3f3a7b8e15f4214605": {
+      "identity": "1f3f3a7b8e15f4214605",
+      "verdict": "tp",
+      "note": "decretos-ley/14261-1974 art. 24 → decretos-ley/14261-1974 articulo 16. os a que se refieren los artículos 16 y siguientes de esta ley y ni él ni sus suce"
+    },
+    "22e1dcf755cce027de68": {
+      "identity": "22e1dcf755cce027de68",
+      "verdict": "tp",
+      "note": "leyes/15809-1986 art. 426 → leyes/15809-1986 articulo 425. fines establecidos en el artículo 425 de la presente ley."
+    },
+    "235c806602b9b8985224": {
+      "identity": "235c806602b9b8985224",
+      "verdict": "tp",
+      "note": "leyes/13695-1968 art. 57 → leyes/13608-1967 articulo 12. as de conformidad con el artículo 12 de la Ley 13.608, de 8 de setiembre de l967,"
+    },
+    "259263bd8116ad5111eb": {
+      "identity": "259263bd8116ad5111eb",
+      "verdict": "tp",
+      "note": "decretos/298-2022 art. 8 → decretos/298-2022 articulo 4. n con lo dispuesto en el artículo 4°) de este Decreto. En caso de ser requerido p"
+    },
+    "2757c328ba56f8f9c9e6": {
+      "identity": "2757c328ba56f8f9c9e6",
+      "verdict": "tp",
+      "note": "leyes/17897-2005 art. 3 → codigo-penal/9155-1933 articulo 54. lo a lo dispuesto por el artículo 54 del Código Penal y la Acordada de la Suprema"
+    },
+    "2943b95a764078cdb65d": {
+      "identity": "2943b95a764078cdb65d",
+      "verdict": "tp",
+      "note": "leyes/19775-2019 art. 173 → decretos-ley/14157-1974 articulo 36. al B) del numeral 1) del artículo 9°, 15 a 20, 22, 23, 31 a 40, 50 a 75, 77 a 104, 115, 116, 118 a 126, 130 a 180, 211 a 221, 227 a 240, 244 a 247 del Decreto-Ley N° 14.157, de 21 de febrero"
+    },
+    "2a6113a4bd1a77f91756": {
+      "identity": "2a6113a4bd1a77f91756",
+      "verdict": "tp",
+      "note": "decretos/256-1976 art. 25 → decretos/256-1976 articulo 23. incisos A), B) y C) del artículo 23º del presente Reglamento, debiendo ajustarse"
+    },
+    "2a9ca485299ca7d51400": {
+      "identity": "2a9ca485299ca7d51400",
+      "verdict": "tp",
+      "note": "leyes/16462-1994 art. 33 → leyes/16226-1991 articulo 88. ud de lo previsto en los artículos 78 a 90 de la Ley Nº 16.226 de 29 de octubre de 1991"
+    },
+    "2b93a3cd536a63315ef9": {
+      "identity": "2b93a3cd536a63315ef9",
+      "verdict": "tp",
+      "note": "leyes/13426-1965 art. 75 → leyes/12761-1960 articulo 142. smos a que se refiere el artículo 142 de la ley N° 12.761, de 23 de agosto de 1960"
+    },
+    "2c66bb006d0bf80e052f": {
+      "identity": "2c66bb006d0bf80e052f",
+      "verdict": "tp",
+      "note": "leyes/16226-1991 art. 317 → leyes/16320-1992 articulo 388. la redacción dada por el artículo 388 de la Ley Nº 16.320, de 1º de noviembre de 1"
+    },
+    "2e542d83d43d2b1815af": {
+      "identity": "2e542d83d43d2b1815af",
+      "verdict": "tp",
+      "note": "leyes/11617-1950 art. 3 → leyes/6874-1919 articulo 3. obiliaria, creado por el artículo 3º de la ley Nº 6.874, de 11 de febrero de 1919"
+    },
+    "2f32fc3ad854fc386b25": {
+      "identity": "2f32fc3ad854fc386b25",
+      "verdict": "tp",
+      "note": "leyes/19037-2012 art. 45 → leyes/19037-2012 articulo 3. ones establecidos en los artículos 2° a 5° de la presente ley, conforme a su reglamenta"
+    },
+    "30a36d8d5a43c91d4c9c": {
+      "identity": "30a36d8d5a43c91d4c9c",
+      "verdict": "tp",
+      "note": "decretos/379-2018 art. 73 → decretos/379-2018 articulo 11. ada en el literal C) del artículo 11 del presente decreto, tales como la obtenció"
+    },
+    "3119c5a94bacd691ddd2": {
+      "identity": "3119c5a94bacd691ddd2",
+      "verdict": "tp",
+      "note": "leyes/19074-2013 art. 1 → leyes/16060-1989 articulo 288. Derógase el artículo 288 de la Ley N° 16.060, de 4 de setiembre de 19"
+    },
+    "3199a9f6a56f26e6328a": {
+      "identity": "3199a9f6a56f26e6328a",
+      "verdict": "tp",
+      "note": "leyes/15783-1985 art. 39 → leyes/15783-1985 articulo 2. El organismo requerido (artículo 2) prescindirá de las nuevas actuaciones sumar"
+    },
+    "33efc91c3eacc3ef5a1b": {
+      "identity": "33efc91c3eacc3ef5a1b",
+      "verdict": "tp",
+      "note": "decretos/266-2009 art. 4 → leyes/18384-2008 articulo 10. bligación prevista en el artículo 10 de la Ley. Las inscripciones en el Registro"
+    },
+    "350057deff5b56693890": {
+      "identity": "350057deff5b56693890",
+      "verdict": "tp",
+      "note": "leyes/19009-2012 art. 27 → leyes/19009-2012 articulo 5. a 6) del literal Ñ) del artículo 5° de la presente ley."
+    },
+    "3504a8a8aaf8785c8b3a": {
+      "identity": "3504a8a8aaf8785c8b3a",
+      "verdict": "tp",
+      "note": "leyes/12380-1957 art. 4 → leyes/12380-1957 articulo 1. r que el acordado por el artículo 1.o, no se otorgará este último; pero si aquel"
+    },
+    "359cbdb3ee619b921c3c": {
+      "identity": "359cbdb3ee619b921c3c",
+      "verdict": "tp",
+      "note": "codigo-general-proceso/15982-1988 art. 349 → codigo-civil/16603-1994 articulo 298. stiones previstas en los artículos 289 a 300 del Código Civil y 206 a 210 del Código de l"
+    },
+    "36b9e55e58d1f748fcaa": {
+      "identity": "36b9e55e58d1f748fcaa",
+      "verdict": "fp",
+      "note": "Artículos 4 y 5 continúan la enumeración del Decreto 326/997 después del artículo 2 inciso 1."
+    },
+    "37a05a9a9374b77bd160": {
+      "identity": "37a05a9a9374b77bd160",
+      "verdict": "tp",
+      "note": "decretos/231-2015 art. 21 → leyes/18996-2012 articulo 24. o a lo establecido en el Artículo 24 de la Ley N° 18.996, de 7 de noviembre de 20"
+    },
+    "3862dcecc6da87a79dd4": {
+      "identity": "3862dcecc6da87a79dd4",
+      "verdict": "tp",
+      "note": "leyes/15903-1987 art. 553 → constitucion/1967-1967 articulo 211. erintendencia de Cuerpo (artículo 211 literal b) \"in fine\" de la Constitución de l"
+    },
+    "38ca15ef564524c6de55": {
+      "identity": "38ca15ef564524c6de55",
+      "verdict": "tp",
+      "note": "leyes/14106-1973 art. 351 → leyes/13835-1970 articulo 126. égimen estatuido por los artículos 122 a 126 de la Ley Nº 13.835, de 7 de enero de 1970,"
+    },
+    "3b4e5270b72a41080fb2": {
+      "identity": "3b4e5270b72a41080fb2",
+      "verdict": "tp",
+      "note": "leyes/16713-1995 art. 77 → leyes/16713-1995 articulo 86. nte o del literal B) del artículo 86 de la presente ley, según corresponda, podrá"
+    },
+    "3bd9a146da67470f0af3": {
+      "identity": "3bd9a146da67470f0af3",
+      "verdict": "tp",
+      "note": "decretos/206-2026 art. 5 → decretos/206-2026 articulo 2. fiscal a que refiere el artículo 2° son las dispuestas en: a) los artículos 19,"
+    },
+    "3e4a47074170a08b0a74": {
+      "identity": "3e4a47074170a08b0a74",
+      "verdict": "tp",
+      "note": "leyes/18308-2008 art. 65 → leyes/13728-1968 articulo 14. erios dispuestos por los artículos 12, 14, 18 literal A) y 19 de la Ley N° 13.728, de 17 d"
+    },
+    "3f6d418330c5a9152449": {
+      "identity": "3f6d418330c5a9152449",
+      "verdict": "tp",
+      "note": "leyes/13484-1966 art. 11 → leyes/13484-1966 articulo 4. o de lo dispuesto en los artículos 4°, 5°, 6°, 7° y 8°, los establecimientos de la industria panade"
+    },
+    "40b35fe5c65599261768": {
+      "identity": "40b35fe5c65599261768",
+      "verdict": "tp",
+      "note": "decretos/244-1990 art. 24 → decretos/244-1990 articulo 21. aciones detalladas en el artículo 21 de este Decreto. Son contribuyentes las firm"
+    },
+    "42fc76247417158de0bc": {
+      "identity": "42fc76247417158de0bc",
+      "verdict": "tp",
+      "note": "leyes/17897-2005 art. 13 → decretos-ley/14294-1974 articulo 36. delitos previstos en los artículos 31, 32 y 36 del Decreto-Ley N° 14.294, de 31 de octubre"
+    },
+    "4389dca1dee4fe813353": {
+      "identity": "4389dca1dee4fe813353",
+      "verdict": "fp",
+      "note": "La acción de rebaja del alquiler se refiere al Decreto Ley 14.219 nombrado antes de sus artículos."
+    },
+    "454b00ebbde283393acf": {
+      "identity": "454b00ebbde283393acf",
+      "verdict": "tp",
+      "note": "leyes/18860-2011 art. 5 → leyes/18860-2011 articulo 10. o con lo dispuesto en el artículo 10 de la presente ley. Los ingresos que corresp"
+    },
+    "45a04d0102cfb649612d": {
+      "identity": "45a04d0102cfb649612d",
+      "verdict": "tp",
+      "note": "decretos/220-1998 art. 106 → decretos/150-2007 articulo 122. límite establecido en el artículo 122 del Decreto N° 150/007, de 26 de abril de 20"
+    },
+    "45b94211204da89567ed": {
+      "identity": "45b94211204da89567ed",
+      "verdict": "tp",
+      "note": "constitucion/1967-1967 art. 107 → constitucion/1967-1967 articulo 63. rantías previstas en los artículos 58 a 66, en lo que corresponda."
+    },
+    "469404067a9af8afa329": {
+      "identity": "469404067a9af8afa329",
+      "verdict": "tp",
+      "note": "decretos/263-2015 art. 33 → decretos/263-2015 articulo 4. os de lo previsto en los artículos 4°, 5°, 16 y 29 del presente decreto, considerando la cotiza"
+    },
+    "48a6ea101eba09175c8b": {
+      "identity": "48a6ea101eba09175c8b",
+      "verdict": "tp",
+      "note": "decretos/148-2007 art. 44-DECIES → decretos/148-2007 articulo 44-QUINQUIES. nsables a que refiere el artículo 44° quinquies podrán optar, únicamente con relación a los"
+    },
+    "491c1caeb616ced67950": {
+      "identity": "491c1caeb616ced67950",
+      "verdict": "tp",
+      "note": "leyes/19732-2018 art. 19 → leyes/19210-2014 articulo 40. iones a que refieren los artículos 35, 36, 40 y 41 de la Ley N° 19.210, de 29 de abril de 2014,"
+    },
+    "4ab68dc9d6a27e366e8b": {
+      "identity": "4ab68dc9d6a27e366e8b",
+      "verdict": "tp",
+      "note": "leyes/16713-1995 art. 70 → leyes/16713-1995 articulo 23. ones establecidas en los artículos 22, 23 y 24 de la presente ley. Para el caso de la mujer"
+    },
+    "4ad08a4bae7831ebbb12": {
+      "identity": "4ad08a4bae7831ebbb12",
+      "verdict": "tp",
+      "note": "leyes/16226-1991 art. 97 → leyes/15903-1987 articulo 77. terpretación dada por el artículo 77 de la Ley Nº 15.903, de 10 de noviembre de 1"
+    },
+    "4c1ff9ce4a1bd6287883": {
+      "identity": "4c1ff9ce4a1bd6287883",
+      "verdict": "tp",
+      "note": "leyes/13637-1967 art. 259 → leyes/13420-1965 articulo 178-1. cuya emisión autoriza el artículo 178 de la ley N.o 13.420, de 2 de diciembre de 1"
+    },
+    "4c89fae3b65c59ed391f": {
+      "identity": "4c89fae3b65c59ed391f",
+      "verdict": "tp",
+      "note": "decretos/98-1994 art. 16 → decretos-ley/14411-1975 articulo 2. stro de la Construcción (artículo 2 del Decreto-Ley Nº 14.411, de 7 de agosto de"
+    },
+    "4cc0697cff0a71b69d35": {
+      "identity": "4cc0697cff0a71b69d35",
+      "verdict": "tp",
+      "note": "codigo-aeronautico/14305-1974 art. 13 → codigo-aeronautico/14305-1974 articulo 9. nes establecidas por los artículos 9° y 10 y no permanezcan en territorio nacional más"
+    },
+    "4cd283de5d46bd7cf5a8": {
+      "identity": "4cd283de5d46bd7cf5a8",
+      "verdict": "tp",
+      "note": "leyes/18731-2011 art. 3 → leyes/16713-1995 articulo 186. e Salud al amparo de los artículos 186 y 187 de la Ley N° 16.713, de 3 de setiembre de 19"
+    },
+    "4dc147a0c2408981dfb0": {
+      "identity": "4dc147a0c2408981dfb0",
+      "verdict": "fp",
+      "note": "El artículo 14 inciso C refiere a Ley 7818 en un inventario histórico, no a Ley 9940."
+    },
+    "4df3d2462253ad9009b6": {
+      "identity": "4df3d2462253ad9009b6",
+      "verdict": "tp",
+      "note": "decretos/67-2001 art. 6 → decretos/67-2001 articulo 3. ificación a que alude el artículo 3º, efectuada la determinación tributaria y can"
+    },
+    "4ea31a534e650727a50f": {
+      "identity": "4ea31a534e650727a50f",
+      "verdict": "tp",
+      "note": "leyes/12381-1957 art. 22 → leyes/11923-1953 articulo 239. icio establecido por los artículos 228 a 243 de la ley número 11.923, de 27 de marzo de 1"
+    },
+    "519cb5aac7c21162c215": {
+      "identity": "519cb5aac7c21162c215",
+      "verdict": "tp",
+      "note": "decretos/127-2024 art. 7 → decretos/127-2024 articulo 2. tuciones previstas en el artículo 2 que brinden servicios de telemedicina, tiene"
+    },
+    "51d3fcc1c52a1635db59": {
+      "identity": "51d3fcc1c52a1635db59",
+      "verdict": "tp",
+      "note": "leyes/16713-1995 art. 63 → leyes/16713-1995 articulo 73. ición establecido en los artículos 66, 69, 71, 72, 73, 74 del Título VI de la presente ley y las asign"
+    },
+    "51e548a539656b3eca1a": {
+      "identity": "51e548a539656b3eca1a",
+      "verdict": "tp",
+      "note": "decretos-ley/14416-1975 art. 208 → leyes/13892-1970 articulo 97. rias a que se refiere el artículo 97º de la ley 13.892, de 19 de octubre de 1970,"
+    },
+    "520d25d850dc6d70aa0c": {
+      "identity": "520d25d850dc6d70aa0c",
+      "verdict": "tp",
+      "note": "decretos/221-2011 art. 41 → leyes/18731-2011 articulo 11. edacciones dadas por los Artículos 11 y 12, respectivamente, de la Ley N° 18.731 y en e"
+    },
+    "52c30cbe448a3822d7a6": {
+      "identity": "52c30cbe448a3822d7a6",
+      "verdict": "tp",
+      "note": "leyes/19996-2021 art. 346 → leyes/18387-2008 articulo 63. Los artículos 60, 63, 64, 65, 68 y 81 numerales 2) y 3) de la Ley N° 18.387, de 23"
+    },
+    "535d0018977a38610248": {
+      "identity": "535d0018977a38610248",
+      "verdict": "tp",
+      "note": "decretos/67-2005 art. 16 → decretos/67-2005 articulo 14. nuevamente el plazo del artículo 14 inciso 1°, para cancelar las costas en el ex"
+    },
+    "549e43b11506295e9155": {
+      "identity": "549e43b11506295e9155",
+      "verdict": "tp",
+      "note": "leyes/18756-2011 art. 5 → leyes/11029-1948 articulo 35. inos establecidos por el artículo 35 de la Ley N° 11.029, de 12 de enero de 1948."
+    },
+    "555d15ebc8ca9e95f8f2": {
+      "identity": "555d15ebc8ca9e95f8f2",
+      "verdict": "tp",
+      "note": "leyes/16017-1989 art. 38 → leyes/16017-1989 capitulo II. anciones previstas en el Capítulo II de la presente ley."
+    },
+    "56d8d9e7d22d5eb6a0ff": {
+      "identity": "56d8d9e7d22d5eb6a0ff",
+      "verdict": "tp",
+      "note": "decretos/104-2019 art. 10 → codigo-general-proceso/15982-1988 articulo 146. e prueba previstos en el artículo 146 del Código General del Proceso, los cuales s"
+    },
+    "56f0893a64c08b14dd3f": {
+      "identity": "56f0893a64c08b14dd3f",
+      "verdict": "tp",
+      "note": "decretos-ley/14701-1977 art. 55 → decretos-ley/14701-1977 articulo 3. s de lo dispuesto por el artículo 3º, la letra de cambio deberá contener: I) La o"
+    },
+    "5820f8c265318877e244": {
+      "identity": "5820f8c265318877e244",
+      "verdict": "tp",
+      "note": "leyes/13637-1967 art. 128 → leyes/13032-1961 articulo 20. su redacción dada por el artículo 20 de la ley No. 13.032, de 7 de diciembre de 1"
+    },
+    "595184abde049d37fa8b": {
+      "identity": "595184abde049d37fa8b",
+      "verdict": "fp",
+      "note": "El art. 3 transitorio pertenece al propio Decreto 375/976. La Ley 13.640 solo califica los arts. 441 y 442 posteriores."
+    },
+    "596a9d95bc43c4301804": {
+      "identity": "596a9d95bc43c4301804",
+      "verdict": "tp",
+      "note": "decretos/205-2007 art. 14 → decretos/205-2007 articulo 9. l Servicio Civil, en los artículos 9º, 11º, 12º y 13º del presente decreto, se entenderá aplicable"
+    },
+    "5a8f133582991bc24ced": {
+      "identity": "5a8f133582991bc24ced",
+      "verdict": "tp",
+      "note": "leyes/18362-2008 art. 438 → leyes/17930-2005 articulo 476. sto en el literal A) del artículo 476 de la Ley Nº 17.930, de 19 de diciembre de 2"
+    },
+    "5d3ecb9b9e83b0a3cf47": {
+      "identity": "5d3ecb9b9e83b0a3cf47",
+      "verdict": "tp",
+      "note": "leyes/17060-1998 art. 14 → leyes/17060-1998 articulo 12. o con lo dispuesto en el artículo 12.2 de la presente ley. C) Abrirá, en cada año c"
+    },
+    "5e7f5ce2ae33a60a73fe": {
+      "identity": "5e7f5ce2ae33a60a73fe",
+      "verdict": "tp",
+      "note": "leyes/19574-2017 art. 42 → codigo-proceso-penal-2017/19293-2014 articulo 259. inientes, regulado en el artículo 259.3 de la Ley N° 19.293, de 19 de diciembre de 2"
+    },
+    "5fdd4398cbbf1861cfd3": {
+      "identity": "5fdd4398cbbf1861cfd3",
+      "verdict": "fp",
+      "note": "El artículo 7 se atribuye expresamente a la ley del 18 de abril de 1926."
+    },
+    "5fe4504540f744557270": {
+      "identity": "5fe4504540f744557270",
+      "verdict": "tp",
+      "note": "leyes/16320-1992 art. 165 → leyes/16226-1991 articulo 138. respectivamente por los artículos 137, 138, 139, 142, 144 y 145 de la Ley Nº 16.226, de 29 de octubre de 199"
+    },
+    "601d06bb13392775a2bc": {
+      "identity": "601d06bb13392775a2bc",
+      "verdict": "tp",
+      "note": "leyes/7880-1925 art. 9 → leyes/7880-1925 articulo 8. a en el apartado 2.o del artículo 8.o será penada con multa equivalente a cinco"
+    },
+    "60bb3155ff51dbbc94cc": {
+      "identity": "60bb3155ff51dbbc94cc",
+      "verdict": "fp",
+      "note": "Nota editorial \"DEROGADO por art. 3o. Ley 8.000\": el art. 3 es de la Ley 8.000, no del Código Civil. codigo-civil/16603-1994 art. 809 → codigo-civil/16603-1994 articulo 3. blica: 1º.- DEROGADO por art. 3o. Ley 8.000 de 14.7.26 (+) 2º.- Los menores"
+    },
+    "637b25c8aa9176422a16": {
+      "identity": "637b25c8aa9176422a16",
+      "verdict": "tp",
+      "note": "leyes/19159-2013 art. 13 → leyes/19159-2013 articulo 6. a conforme lo dispone el artículo 6° de la presente ley."
+    },
+    "646201b71ee0580734cc": {
+      "identity": "646201b71ee0580734cc",
+      "verdict": "tp",
+      "note": "leyes/17703-2003 art. 11 → leyes/17703-2003 capitulo IV. omisos financieros en el Capítulo IV de esta ley, los fiduciarios profesionales f"
+    },
+    "65271bec9cfe226ec031": {
+      "identity": "65271bec9cfe226ec031",
+      "verdict": "tp",
+      "note": "leyes/16226-1991 art. 116 → leyes/16226-1991 articulo 112. damiento previstos en el artículo 112 de la presente ley, se distribuirá por parte"
+    },
+    "65e9827ade3d236a6a50": {
+      "identity": "65e9827ade3d236a6a50",
+      "verdict": "tp",
+      "note": "decretos/55-2011 art. 9 → leyes/18719-2010 articulo 13. o (R.V.E.) creado por el artículo 13 de la Ley N° 18.719 de 27 de diciembre de 20"
+    },
+    "661d336f2f2068bb4970": {
+      "identity": "661d336f2f2068bb4970",
+      "verdict": "tp",
+      "note": "leyes/7812-1925 art. 42 → leyes/7812-1925 capitulo XI. imarios a que refiere el Capítulo XI. D) Conservar el orden impidiendo que se alt"
+    },
+    "66930fbee4b61009a931": {
+      "identity": "66930fbee4b61009a931",
+      "verdict": "tp",
+      "note": "leyes/19695-2018 art. 50 → leyes/19695-2018 articulo 48. dos en el numeral 1) del artículo 46 y 48 de la presente ley. B) 63% (sesenta y tres p"
+    },
+    "6867b5cdb9d5c4c4e2f2": {
+      "identity": "6867b5cdb9d5c4c4e2f2",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 323 → codigo-civil/16603-1994 articulo 373. scrito por este Código. (Artículos 373, 374, 415 y 418). (*)"
+    },
+    "69349b48f122f4352f3d": {
+      "identity": "69349b48f122f4352f3d",
+      "verdict": "tp",
+      "note": "leyes/16099-1989 art. 17 → leyes/16099-1989 articulo 7. itado los requisitos del artículo 7º de la presente ley; 2) Cuando no se haya jus"
+    },
+    "69b7e461e32fa611e0d3": {
+      "identity": "69b7e461e32fa611e0d3",
+      "verdict": "tp",
+      "note": "leyes/13640-1967 art. 325 → leyes/13640-1967 articulo 232. ltas establecidas en los artículos 232, 240 y 245, elevarán su monto de $ 50.00 (cincuenta pes"
+    },
+    "6b811221f0b660af0cc9": {
+      "identity": "6b811221f0b660af0cc9",
+      "verdict": "tp",
+      "note": "decretos/290-1992 art. 1 → leyes/16170-1990 articulo 323. as becas previstas en el Art. 323 de la ley 16.170 del 28 de diciembre de 1990"
+    },
+    "6be8e2be1d721a7939e4": {
+      "identity": "6be8e2be1d721a7939e4",
+      "verdict": "tp",
+      "note": "decretos-ley/14157-1974 art. 251 → decretos-ley/14157-1974 articulo 39. de lo establecido en el artículo 39 de la presente ley."
+    },
+    "6c01c92ffd1f70505186": {
+      "identity": "6c01c92ffd1f70505186",
+      "verdict": "tp",
+      "note": "leyes/18602-2009 art. 9 → leyes/16170-1990 articulo 530. a redacción dada por los artículos 14 y 530 de la Ley Nº 16.170, de 28 de diciembre de 1"
+    },
+    "6c1c12c6727bd69f0c14": {
+      "identity": "6c1c12c6727bd69f0c14",
+      "verdict": "tp",
+      "note": "leyes/16134-1990 art. 8 → leyes/15903-1987 articulo 486. os casos previstos en el artículo 486 de la referida Ley, a efectos de asegurar la"
+    },
+    "6d5f3a1d1a936280bd6d": {
+      "identity": "6d5f3a1d1a936280bd6d",
+      "verdict": "tp",
+      "note": "leyes/19670-2018 art. 208 → leyes/19210-2014 articulo 32. la redacción dada por el artículo 32 de la Ley N° 19.210, de 29 de abril de 2014."
+    },
+    "6dc6210ba0724e802756": {
+      "identity": "6dc6210ba0724e802756",
+      "verdict": "tp",
+      "note": "leyes/15770-1985 art. 1 → leyes/15750-1985 articulo 69. ía interpretativa de los artículos 68 y 69 de la ley 15.750, de 24 de junio de 1985, qu"
+    },
+    "6dd1df380c92ca4956ea": {
+      "identity": "6dd1df380c92ca4956ea",
+      "verdict": "tp",
+      "note": "decretos/169-2010 art. 10 → leyes/16736-1996 articulo 262. de lo dispuesto por los artículos 262 y 285 de la ley N° 16.736, de 5 de enero de 1996."
+    },
+    "6e9bdc9dfae7978079ec": {
+      "identity": "6e9bdc9dfae7978079ec",
+      "verdict": "tp",
+      "note": "decretos/215-1990 art. 6 → decretos/337-1992 articulo 2. leador, a que refiere el artículo 2 del Decreto 337/992 de 17 de julio de 1992."
+    },
+    "6f7cbc7edd2b633c7d75": {
+      "identity": "6f7cbc7edd2b633c7d75",
+      "verdict": "tp",
+      "note": "leyes/20446-2025 art. 619 → constitucion/1967-1967 articulo 214. mparo del literal C) del artículo 214 de la Constitución de la República. A tales"
+    },
+    "70bf20f1fd917a58c4a9": {
+      "identity": "70bf20f1fd917a58c4a9",
+      "verdict": "tp",
+      "note": "leyes/18083-2006 art. 74 → leyes/18083-2006 articulo 72. ones establecidas en los artículos 72 y 73 de la presente ley, con la percepción de jub"
+    },
+    "70c39789a088c7a4458f": {
+      "identity": "70c39789a088c7a4458f",
+      "verdict": "tp",
+      "note": "codigo-ninez-adolescencia/17823-2004 art. 116-BIS → codigo-penal/9155-1933 articulo 272-BIS. especialmente agravado (artículos 272 BIS y 272 TER del Código Penal), el juez, a solicitud expr"
+    },
+    "71d31517031d5b44c0b0": {
+      "identity": "71d31517031d5b44c0b0",
+      "verdict": "tp",
+      "note": "decretos/159-2016 art. 5 → decretos/159-2016 articulo 3. a los establecidos en el artículo 3° del presente decreto, el de promover y apoya"
+    },
+    "722b4dbce03986bbe9ba": {
+      "identity": "722b4dbce03986bbe9ba",
+      "verdict": "tp",
+      "note": "decretos/408-2023 art. 1 → decretos/463-1988 articulo 1. itúyese la redacción del artículo 1° del Decreto N° 463/988, de 13 de julio de 19"
+    },
+    "73ecfa6f976218e2209d": {
+      "identity": "73ecfa6f976218e2209d",
+      "verdict": "tp",
+      "note": "leyes/13728-1968 art. 209 → leyes/13728-1968 capitulo X. enda a que se refiere el Capítulo X y a las Comisiones Administradoras de los Fo"
+    },
+    "74ff7d3c2a7f30ee4e9a": {
+      "identity": "74ff7d3c2a7f30ee4e9a",
+      "verdict": "tp",
+      "note": "leyes/12950-1961 art. 1 → leyes/12670-1959 articulo 7. ctación dispuesta por el artículo 7.o, inciso C), de la ley N.o 12.670, de 17 de"
+    },
+    "7559e53a13829612b75a": {
+      "identity": "7559e53a13829612b75a",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 895 → codigo-civil/16603-1994 articulo 1153. res de dichas especies. (Artículo 1153). (*)"
+    },
+    "755d07becc22abf223a7": {
+      "identity": "755d07becc22abf223a7",
+      "verdict": "tp",
+      "note": "leyes/18401-2008 art. 18 → leyes/17060-1998 articulo 11. en lo establecido en el artículo 11 de la Ley N° 17.060, de 23 de diciembre de 1"
+    },
+    "75774b063c090de6c40f": {
+      "identity": "75774b063c090de6c40f",
+      "verdict": "tp",
+      "note": "decretos/406-1990 art. 9 → leyes/16127-1990 articulo 28. me con las normas de los artículos 15 a 31 de la ley 16.127 de 7 de agosto de 1990\". (*"
+    },
+    "75f3c6cfe69df7f94534": {
+      "identity": "75f3c6cfe69df7f94534",
+      "verdict": "tp",
+      "note": "constitucion/1967-1967 art. 99 → constitucion/1967-1967 articulo 91. ades a que se refiere el artículo 91, con las excepciones en el mismo establecida"
+    },
+    "7607b634fd35c86de593": {
+      "identity": "7607b634fd35c86de593",
+      "verdict": "tp",
+      "note": "leyes/11617-1950 art. 60 → leyes/9940-1940 articulo 128. n de lo dispuesto en los artículos 94, 95 y 119 a 130, de la ley Nº 9.940, del 2 de julio de 1940."
+    },
+    "7734e339dd03ff63a62d": {
+      "identity": "7734e339dd03ff63a62d",
+      "verdict": "tp",
+      "note": "leyes/13963-1971 art. 30 → leyes/13963-1971 articulo 70. que están fijadas en los artículos 67, 68, 69, 70 y 71 de la presente ley."
+    },
+    "776662421056ae4fdca4": {
+      "identity": "776662421056ae4fdca4",
+      "verdict": "tp",
+      "note": "decretos/97-2022 art. 4 → decretos/97-2022 articulo 3. ablecido en la tabla del Artículo 3°"
+    },
+    "7bc77ab069c4087698f5": {
+      "identity": "7bc77ab069c4087698f5",
+      "verdict": "tp",
+      "note": "leyes/19924-2020 art. 296 → decretos-ley/15298-1982 articulo 7. etencias previstas en el artículo 7° del Decreto-Ley N° 15.298, de 7 de julio de"
+    },
+    "7c8a721395b4fdde2fd6": {
+      "identity": "7c8a721395b4fdde2fd6",
+      "verdict": "tp",
+      "note": "tocaf2012/150-2012 art. 129 → tocaf2012/150-2012 articulo 121. aciones a que refiere el artículo 121 de este Texto Ordenado y las que, a ese efec"
+    },
+    "7c8d7d01e13a7d06726c": {
+      "identity": "7c8d7d01e13a7d06726c",
+      "verdict": "tp",
+      "note": "decretos/77-2017 art. 42 → decretos/77-2017 capitulo III. isión a que refieren los Capítulos III a VIII de este Decreto, así como de la información"
+    },
+    "7eef2a8b039aab883bc3": {
+      "identity": "7eef2a8b039aab883bc3",
+      "verdict": "tp",
+      "note": "leyes/15903-1987 art. 556 → leyes/16736-1996 articulo 54. me a lo dispuesto en los artículos 53 y 54 de la Ley Nº 16.736, de 5 de enero de 1996,"
+    },
+    "7f4df9a0f23d3cffc1bf": {
+      "identity": "7f4df9a0f23d3cffc1bf",
+      "verdict": "tp",
+      "note": "decretos/263-2015 art. 27 → leyes/19210-2014 articulo 33. la redacción dada por el artículo 33 de la Ley N° 19.210 de 29 de abril de 2014,"
+    },
+    "800e5810d334b4ff4dce": {
+      "identity": "800e5810d334b4ff4dce",
+      "verdict": "tp",
+      "note": "leyes/17296-2001 art. 447 → leyes/17296-2001 articulo 445. réditos previstos en los artículos 445 y 446 de la presente ley para el ejercicio 2001."
+    },
+    "806d7acee4aa715f74d8": {
+      "identity": "806d7acee4aa715f74d8",
+      "verdict": "tp",
+      "note": "leyes/18308-2008 art. 38 → leyes/18308-2008 articulo 32. das en el literal a) del artículo 32 de la presente ley. En caso contrario deberá"
+    },
+    "82f269cbeddcbe16775b": {
+      "identity": "82f269cbeddcbe16775b",
+      "verdict": "tp",
+      "note": "leyes/14100-1972 art. 129 → leyes/12804-1960 articulo 182. le, en lo pertinente, el artículo 182 de la Ley Nº 12.804, de 30 de noviembre de 1"
+    },
+    "8314b929f9de030e473a": {
+      "identity": "8314b929f9de030e473a",
+      "verdict": "tp",
+      "note": "decretos-ley/14189-1974 art. 389 → leyes/13892-1970 articulo 191. Deróganse los artículos 191, 193 y 194 de la ley N.o 13.892, de 19 de octubre de 19"
+    },
+    "833171cd7070a82cac38": {
+      "identity": "833171cd7070a82cac38",
+      "verdict": "tp",
+      "note": "decretos/333-2004 art. 10 → codigo-aguas/14859-1978 articulo 80. o de presa e inundación (Arts. 80 y 103 del Código de Aguas), deberán acompañarse co"
+    },
+    "83ffc8e80e133407890e": {
+      "identity": "83ffc8e80e133407890e",
+      "verdict": "tp",
+      "note": "leyes/13426-1965 art. 57 → leyes/10809-1946 articulo 15. blecimiento. Derógase el artículo 15 de la ley N° 10.809, de 16 de octubre de 194"
+    },
+    "8563dc6d77b5fa5d7544": {
+      "identity": "8563dc6d77b5fa5d7544",
+      "verdict": "tp",
+      "note": "decretos/182-2013 art. 12 → decretos/182-2013 articulo 4. ividades indicadas en el artículo 4, numerales 4, 5 y 6 y, cuando corresponda de"
+    },
+    "8622d345a5dad7645ac3": {
+      "identity": "8622d345a5dad7645ac3",
+      "verdict": "tp",
+      "note": "leyes/13581-1966 art. 57 → leyes/13581-1966 articulo 44. Lo dispuesto por el artículo 44 no impide construir al amparo de las disposi"
+    },
+    "86eb05e3c6d510de0cbb": {
+      "identity": "86eb05e3c6d510de0cbb",
+      "verdict": "tp",
+      "note": "leyes/15903-1987 art. 397 → leyes/15903-1987 articulo 402. aquellas a que alude el artículo 402 de la ley 15.903, de 10 de noviembre de 1987"
+    },
+    "871e1a007385ed3c5841": {
+      "identity": "871e1a007385ed3c5841",
+      "verdict": "tp",
+      "note": "leyes/18731-2011 art. 3 → leyes/18211-2007 articulo 61. ción establecidos en los artículos 61 y 66 de la Ley N° 18.211, de 5 de diciembre de 20"
+    },
+    "89f34494c69b3eca93cb": {
+      "identity": "89f34494c69b3eca93cb",
+      "verdict": "tp",
+      "note": "decretos/28-2003 art. 13 → decretos/28-2003 articulo 4. Unidades previstas en el artículo 4º. del presente Decreto (dependiendo de la com"
+    },
+    "8aae171b1ffdf52a1e5a": {
+      "identity": "8aae171b1ffdf52a1e5a",
+      "verdict": "tp",
+      "note": "leyes/17060-1998 art. 4 → codigo-penal/9155-1933 capitulo IV. ítulo IV, excluyendo los Capítulos IV y V, del Código Penal) y contra la economía y la"
+    },
+    "8ac595fc948b087e98c1": {
+      "identity": "8ac595fc948b087e98c1",
+      "verdict": "tp",
+      "note": "leyes/14106-1973 art. 441 → leyes/14106-1973 articulo 10. n a lo establecido en el artículo 10 para el Inciso 12 \"Ministerio de Salud Públi"
+    },
+    "8cb07d6c7d50eeaba0ad": {
+      "identity": "8cb07d6c7d50eeaba0ad",
+      "verdict": "tp",
+      "note": "leyes/19924-2020 art. 492 → leyes/18996-2012 articulo 16. en el inciso primero del artículo 16 de la Ley N° 18.996, de 7 de noviembre de 20"
+    },
+    "8f2c3d803dbedcf2f28e": {
+      "identity": "8f2c3d803dbedcf2f28e",
+      "verdict": "tp",
+      "note": "decretos/122-2021 art. 1 → leyes/19942-2021 articulo 1. neración dispuesta en el artículo 1° de la Ley que se reglamenta."
+    },
+    "8f4804ab4390fc7af5bd": {
+      "identity": "8f4804ab4390fc7af5bd",
+      "verdict": "tp",
+      "note": "decretos/570-1989 art. 5 → leyes/15783-1985 articulo 9. nto a lo dispuesto en el artículo 9 de la ley 15.783 de 28 de noviembre de 1985,"
+    },
+    "8f99c5415d39984dc020": {
+      "identity": "8f99c5415d39984dc020",
+      "verdict": "tp",
+      "note": "decretos/164-1991 art. 3 → leyes/16060-1989 articulo 284. evisión a que refiere el artículo 284 de la ley 16.060 de 4 de setiembre de 1989,"
+    },
+    "8fc675c81f17621f12c2": {
+      "identity": "8fc675c81f17621f12c2",
+      "verdict": "tp",
+      "note": "leyes/12801-1960 art. 69 → leyes/12801-1960 articulo 67. nimos establecidos en el artículo 67, un funcionario pasara a percibir un sueldo"
+    },
+    "907f9b3ac2eb0005d1cc": {
+      "identity": "907f9b3ac2eb0005d1cc",
+      "verdict": "fp",
+      "note": "Lista de excepciones con punto y coma: \"artículos 10, inciso final; 19; 27, ... 28, 29, incisos 3.o y 9.o; 31, 90, y 94 de la ley N.o 13.659\". El 29 pertenece a la Ley 13.659, no a la 13.870. leyes/13870-1970 art. 5 → leyes/13870-1970 articulo 29. o de lo dispuesto en los artículos 28, 29, incisos 3.o y 9.o; 31, 90, y 94 de la ley N"
+    },
+    "9138971677e98c13d079": {
+      "identity": "9138971677e98c13d079",
+      "verdict": "tp",
+      "note": "leyes/11035-1948 art. 7 → leyes/11035-1948 articulo 21. 1, 12 y 13; y las de los artículos 16 a 21 cuando se trate de jubilaciones pedidas desd"
+    },
+    "921bbfc7d8271dc6d02a": {
+      "identity": "921bbfc7d8271dc6d02a",
+      "verdict": "tp",
+      "note": "decretos-ley/15298-1982 art. 29 → decretos-ley/15298-1982 articulo 17. nciones previstas por el artículo 17 y siguientes del Decreto Ley Nº 15.298, de 7"
+    },
+    "93a835ddb3f16e1824fe": {
+      "identity": "93a835ddb3f16e1824fe",
+      "verdict": "tp",
+      "note": "decretos-ley/15590-1984 art. 1 → leyes/13833-1969 articulo 36. las establecidas en los artículos 36 y 38 de la citada ley 13.833, serán dispuestas en"
+    },
+    "9469215ca9541d7a74fe": {
+      "identity": "9469215ca9541d7a74fe",
+      "verdict": "tp",
+      "note": "leyes/19574-2017 art. 42 → leyes/19574-2017 articulo 31. delitos previstos en los artículos 30 a 33 o de las actividades delictivas establecidas"
+    },
+    "95570b7f56a0dc1e588a": {
+      "identity": "95570b7f56a0dc1e588a",
+      "verdict": "tp",
+      "note": "leyes/15977-1988 art. 4 → constitucion/1967-1967 articulo 187. dad a lo dispuesto en el artículo 187 de la Constitución de la República. Será ren"
+    },
+    "956fcc15f3dc50c75909": {
+      "identity": "956fcc15f3dc50c75909",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 1215 → codigo-civil/16603-1994 articulo 1212. lo que se dispone en los artículos 1204, 1212 y 1214.(*)"
+    },
+    "958d4928042c1651046f": {
+      "identity": "958d4928042c1651046f",
+      "verdict": "tp",
+      "note": "leyes/13737-1969 art. 174 → leyes/13737-1969 articulo 168. etistas contenidas en el artículo 168 de la presente ley y los que se le adjudicar"
+    },
+    "95b4634dc7a3021ebb8d": {
+      "identity": "95b4634dc7a3021ebb8d",
+      "verdict": "tp",
+      "note": "codigo-general-proceso/15982-1988 art. 344 → codigo-general-proceso/15982-1988 articulo 204. ministros por su orden (artículo 204.3). Finalizado el estudio y celebrado el acuer"
+    },
+    "9660c1685dea23322d9f": {
+      "identity": "9660c1685dea23322d9f",
+      "verdict": "tp",
+      "note": "leyes/20531-2026 art. 182 → leyes/19252-2014 articulo 1. Sustitúyese el artículo 1° de la Ley N° 19.252, de 28 de agosto de 2014"
+    },
+    "972db2765cb390f4c8f9": {
+      "identity": "972db2765cb390f4c8f9",
+      "verdict": "tp",
+      "note": "leyes/12464-1957 art. 35 → leyes/12464-1957 articulo 25. límites previstos en el artículo 25 de la presente ley. Entiéndese por capital e"
+    },
+    "9a0c450d653d01d8ab25": {
+      "identity": "9a0c450d653d01d8ab25",
+      "verdict": "tp",
+      "note": "leyes/13581-1966 art. 77 → leyes/13581-1966 articulo 82. misión que se crea en el artículo 82, la que destinará los arrendamientos que se"
+    },
+    "9a989ac75d36b3681ace": {
+      "identity": "9a989ac75d36b3681ace",
+      "verdict": "tp",
+      "note": "leyes/13892-1970 art. 347 → leyes/13835-1970 articulo 286. artida del Grupo \"B\" del artículo 286 de la Ley Nº 13.835, de 7 de enero de 1970,"
+    },
+    "9cc2dee042e71fb206a0": {
+      "identity": "9cc2dee042e71fb206a0",
+      "verdict": "tp",
+      "note": "leyes/16127-1990 art. 38 → leyes/15903-1987 articulo 36. e diciembre de 1986; los artículos 10 y 29 a 36 y 637 de la Ley 15.903, de 10 de noviembre de 1987"
+    },
+    "9d7b52b138b76b21fc0d": {
+      "identity": "9d7b52b138b76b21fc0d",
+      "verdict": "tp",
+      "note": "decretos/247-2012 art. 21 → decretos/247-2012 articulo 3. os segundo y tercero del artículo 3° del presente Decreto, las entidades en liqui"
+    },
+    "9fa0a8047d7df3913ef3": {
+      "identity": "9fa0a8047d7df3913ef3",
+      "verdict": "tp",
+      "note": "leyes/9940-1940 art. 63 → codigo-civil/16603-1994 articulo 899. on lo establecido en los artículos 842, 899, 900 y 901 del Código Civil. Igualmente sucederá con lo"
+    },
+    "a0012ebc4de2e5aa17f0": {
+      "identity": "a0012ebc4de2e5aa17f0",
+      "verdict": "tp",
+      "note": "leyes/16906-1998 art. 25 → codigo-general-proceso/15982-1988 articulo 501. on lo establecido en los artículos 480 a 502 del Código General del Proceso. Cuando se ha"
+    },
+    "a0da4dc42fc316a3ab3c": {
+      "identity": "a0da4dc42fc316a3ab3c",
+      "verdict": "tp",
+      "note": "leyes/19210-2014 art. 6 → leyes/19210-2014 articulo 3. objeto el indicado en el artículo 3° de esta ley, pudiendo además brindar los ser"
+    },
+    "a100e351093908f30fb1": {
+      "identity": "a100e351093908f30fb1",
+      "verdict": "tp",
+      "note": "leyes/13032-1961 art. 90 → leyes/13032-1961 articulo 88. os no comprendidos en el artículo 88, con familiares a su cargo hasta el segundo"
+    },
+    "a1a052920cd0be55b38b": {
+      "identity": "a1a052920cd0be55b38b",
+      "verdict": "tp",
+      "note": "leyes/19670-2018 art. 101 → leyes/13637-1967 articulo 246. solicite. Deróganse los artículos 245 y 246 de la Ley N° 13.637, de 21 de diciembre de 1"
+    },
+    "a1b31bb6d488f3be1948": {
+      "identity": "a1b31bb6d488f3be1948",
+      "verdict": "tp",
+      "note": "leyes/20531-2026 art. 285 → leyes/20075-2022 articulo 357. o fueron incluidos en el artículo 357 de la Ley N° 20.075, de 20 de octubre de 202"
+    },
+    "a1edbbe9c8ee00106e75": {
+      "identity": "a1edbbe9c8ee00106e75",
+      "verdict": "tp",
+      "note": "decretos/52-2005 art. 12 → decretos/52-2005 articulo 17. según lo dispuesto en el artículo 17."
+    },
+    "a22182c14b998f8c2ec0": {
+      "identity": "a22182c14b998f8c2ec0",
+      "verdict": "tp",
+      "note": "leyes/16060-1989 art. 275 → leyes/16060-1989 articulo 252. rámites previstos en los artículos 252 y 253 así como para allanarse a las observaciones"
+    },
+    "a32141a154bde1d4c97e": {
+      "identity": "a32141a154bde1d4c97e",
+      "verdict": "tp",
+      "note": "leyes/10940-1947 art. 50 → leyes/10940-1947 articulo 32. ejecución prevista en el artículo 32 de esta ley. La notificación administrativa"
+    },
+    "a331ba9a9c21f99802e2": {
+      "identity": "a331ba9a9c21f99802e2",
+      "verdict": "tp",
+      "note": "leyes/19149-2013 art. 288 → leyes/18308-2008 articulo 65. re el inciso primero del artículo 65 de la Ley N° 18.308, de 18 de junio de 2008,"
+    },
+    "a39700a345358bd0e3c5": {
+      "identity": "a39700a345358bd0e3c5",
+      "verdict": "tp",
+      "note": "leyes/15809-1986 art. 326 → decretos-ley/14985-1979 articulo 84. or el inciso primero del artículo 84 del decreto - ley Nº 14.985, de 28 de diciem"
+    },
+    "a421674ee93bf30db8d2": {
+      "identity": "a421674ee93bf30db8d2",
+      "verdict": "fp",
+      "note": "\"artículo 12 de la Ordenanza 445 de 11 de junio de 1957 del Ministerio de Salud Pública\": instrumento externo, no el Decreto 67/005. decretos/67-2005 art. 27 → decretos/67-2005 articulo 12. tales comprendidos en el artículo 12 de la Ordenanza 445 de 11 de junio de 1957 d"
+    },
+    "a615a8a79aa05162e68b": {
+      "identity": "a615a8a79aa05162e68b",
+      "verdict": "tp",
+      "note": "decretos-ley/15322-1982 art. 11 → decretos-ley/15322-1982 articulo 1. resas comprendidas en el artículo 1º de esta ley, la forma de determinarlas y dem"
+    },
+    "a6760dd8cc455864cea9": {
+      "identity": "a6760dd8cc455864cea9",
+      "verdict": "tp",
+      "note": "decretos/110-1997 art. 18 → decretos/110-1997 articulo 7. 24 de mayo de 1996 y los Arts. 7, 8, 9, 10 y 11 del presente decreto reglamentario (Art. 6 d"
+    },
+    "a67630ababb974bc5836": {
+      "identity": "a67630ababb974bc5836",
+      "verdict": "tp",
+      "note": "leyes/16170-1990 art. 115 → leyes/16170-1990 articulo 113. les lo establecido en el artículo 113 de la presente ley. Asimismo los Oficiales a"
+    },
+    "a68eb773e53963f9faa4": {
+      "identity": "a68eb773e53963f9faa4",
+      "verdict": "tp",
+      "note": "leyes/19210-2014 art. 58 → leyes/19210-2014 articulo 39. las disposiciones de los artículos 39 y 12 de la presente ley, respectivamente."
+    },
+    "a6d2d5f22f0390e8e2b5": {
+      "identity": "a6d2d5f22f0390e8e2b5",
+      "verdict": "tp",
+      "note": "leyes/20446-2025 art. 42 → leyes/19535-2017 articulo 130. ones introducidas por el artículo 130 de la Ley N° 19.535, de 25 de setiembre de 2"
+    },
+    "a77a1720255545ccd2eb": {
+      "identity": "a77a1720255545ccd2eb",
+      "verdict": "tp",
+      "note": "decretos/379-2018 art. 46 → decretos/379-2018 articulo 39. ligados señalados en los artículos 39, 40 y 41 del presente decreto, deberán examinar tanto"
+    },
+    "a7e198a972f674fc4140": {
+      "identity": "a7e198a972f674fc4140",
+      "verdict": "tp",
+      "note": "decretos/382-1998 art. 17 → decretos/382-1998 articulo 7. gún lo establecido en el artículo 7º del presente. (*)"
+    },
+    "a812f3f36b787c779b2d": {
+      "identity": "a812f3f36b787c779b2d",
+      "verdict": "tp",
+      "note": "leyes/16387-1993 art. 24 → decretos-ley/14650-1977 articulo 9. iones establecidas en el artículo 9º del Decreto-Ley 14.650, de 12 de mayo de 197"
+    },
+    "a82f047cc129cbe0fdbe": {
+      "identity": "a82f047cc129cbe0fdbe",
+      "verdict": "tp",
+      "note": "leyes/13640-1967 art. 376 → leyes/13586-1967 articulo 25. educción prevista por el artículo 25 de la ley N.o 13.586, de 13 de febrero de 19"
+    },
+    "a83e2615cae907403b22": {
+      "identity": "a83e2615cae907403b22",
+      "verdict": "tp",
+      "note": "constitucion/1967-1967 art. 92 → constitucion/1967-1967 articulo 201. tará a lo previsto en el artículo 201."
+    },
+    "aa24bacd353ba850898e": {
+      "identity": "aa24bacd353ba850898e",
+      "verdict": "tp",
+      "note": "leyes/13032-1961 art. 173 → leyes/13032-1961 articulo 170. incisos a), f) y h) del articulo 170 serán de competencia del cuerpo Permanente d"
+    },
+    "aa31fcd95a00a3e0eac7": {
+      "identity": "aa31fcd95a00a3e0eac7",
+      "verdict": "tp",
+      "note": "leyes/18125-2007 art. 1 → leyes/17596-2002 articulo 1. uay con la redacción del artículo 1º de la Ley Nº 17.596, de 13 de diciembre de 2"
+    },
+    "aa57dee1b252b5048906": {
+      "identity": "aa57dee1b252b5048906",
+      "verdict": "tp",
+      "note": "decretos/120-2014 art. 80 → leyes/19172-2013 articulo 29. iones establecidas en el artículo 29 de la Ley No. 19.172. La misma estará integr"
+    },
+    "aac03b6a6299e8e73ae7": {
+      "identity": "aac03b6a6299e8e73ae7",
+      "verdict": "tp",
+      "note": "codigo-comercio/817-1865 art. 1463 → codigo-comercio/817-1865 articulo 1102. s por orden del capitán (artículo 1102) ni los que por caso fortuito vinieren a la"
+    },
+    "aadd50ab0b7cf3029443": {
+      "identity": "aadd50ab0b7cf3029443",
+      "verdict": "tp",
+      "note": "decretos/537-2005 art. 1 → decretos/203-2014 articulo 4. análogos definidos en el artículo 4° del Decreto N° 203/014 de 22 de julio de 201"
+    },
+    "ab8f5c6b87c9ca742cf2": {
+      "identity": "ab8f5c6b87c9ca742cf2",
+      "verdict": "tp",
+      "note": "leyes/18172-2007 art. 28 → leyes/15809-1986 articulo 27. or lo establecido en los artículos 27 y siguientes de la Ley Nº 15.809, de 8 de ab"
+    },
+    "abd06377bcf36bb5c824": {
+      "identity": "abd06377bcf36bb5c824",
+      "verdict": "tp",
+      "note": "leyes/16858-1997 art. 3 → leyes/16858-1997 articulo 26. do con lo previsto en el artículo 26 de la presente ley."
+    },
+    "ac25a71fd02d79a5b3b5": {
+      "identity": "ac25a71fd02d79a5b3b5",
+      "verdict": "tp",
+      "note": "decretos/98-2026 art. 6 → leyes/13835-1970 articulo 144. ente y en aplicación del artículo 144 de la Ley N° 13.835, del 7 de enero de 1970,"
+    },
+    "ac42a1dc1a89d6a604aa": {
+      "identity": "ac42a1dc1a89d6a604aa",
+      "verdict": "tp",
+      "note": "leyes/16226-1991 art. 154 → leyes/15851-1986 articulo 63. ación establecidas en el artículo 63 de la Ley N° 15.851, de 24 de diciembre de 1"
+    },
+    "ac71d25b46d959a43981": {
+      "identity": "ac71d25b46d959a43981",
+      "verdict": "tp",
+      "note": "leyes/18362-2008 art. 376 → leyes/18172-2007 articulo 46. do a lo dispuesto en los artículos 21 y 28 a 50 de la Ley Nº 18.172, de 31 de agosto de 2007"
+    },
+    "acee9aeee571fa0257d9": {
+      "identity": "acee9aeee571fa0257d9",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 1187 → codigo-civil/16603-1994 articulo 2391. sposiciones del Código. (Artículo 2391-1). (*)"
+    },
+    "acfa01ad82c48f99c0f7": {
+      "identity": "acfa01ad82c48f99c0f7",
+      "verdict": "tp",
+      "note": "decretos/230-2023 art. 3 → decretos/230-2023 articulo 27. rdo a lo dispuesto en el artículo 27 de este Decreto, cualquiera sea la afiliació"
+    },
+    "aef293c900348a7c64f8": {
+      "identity": "aef293c900348a7c64f8",
+      "verdict": "tp",
+      "note": "leyes/17296-2001 art. 45 → leyes/15903-1987 articulo 46. 1975, sustituido por el artículo 46 de la Ley Nº 15.903, de 10 de noviembre de 1"
+    },
+    "af0e8b6e5880e3492ace": {
+      "identity": "af0e8b6e5880e3492ace",
+      "verdict": "tp",
+      "note": "decretos-ley/14252-1974 art. 10 → decretos-ley/14252-1974 articulo 250. ial, establecidos en los artículos 249 y 250 de la presente ley."
+    },
+    "af84fa1a08b739f5e280": {
+      "identity": "af84fa1a08b739f5e280",
+      "verdict": "tp",
+      "note": "leyes/13101-1962 art. 3 → leyes/13032-1961 articulo 68. prímese el inciso C) del artículo 68 de la ley N° 13.032, de 7 de diciembre de 19"
+    },
+    "afa354b992d119d5d892": {
+      "identity": "afa354b992d119d5d892",
+      "verdict": "tp",
+      "note": "leyes/16170-1990 art. 13 → decretos-ley/15728-1985 articulo 6. Derógase el artículo 6 del Decreto Ley Nº 15.728, de 8 de febrero d"
+    },
+    "afda1e9ab1e9f95acc59": {
+      "identity": "afda1e9ab1e9f95acc59",
+      "verdict": "tp",
+      "note": "leyes/17437-2001 art. 81 → leyes/17437-2001 articulo 64. to por el literal A) del artículo 64 de la presente ley, la tasa de reemplazo apl"
+    },
+    "afe3d39a3bee5a006aac": {
+      "identity": "afe3d39a3bee5a006aac",
+      "verdict": "tp",
+      "note": "decretos/79-2014 art. 5 → decretos/79-2014 articulo 2. iones establecidas en el artículo 2° del presente Decreto; b. Importe total del c"
+    },
+    "b040a6344141c7251691": {
+      "identity": "b040a6344141c7251691",
+      "verdict": "tp",
+      "note": "decretos/318-2010 art. 1 → leyes/18211-2007 articulo 70. sonas a que refieren los Artículos 62, 70 y 71 de la Ley N° 18.211 de 5 de diciembre de 200"
+    },
+    "b1dc396b89fa99446a3b": {
+      "identity": "b1dc396b89fa99446a3b",
+      "verdict": "tp",
+      "note": "leyes/17296-2001 art. 13 → leyes/15809-1986 articulo 7. á a lo establecido en el artículo 7º de la Ley Nº 15.809, de 8 de abril de 1986,"
+    },
+    "b20b868787b4bb5769fe": {
+      "identity": "b20b868787b4bb5769fe",
+      "verdict": "tp",
+      "note": "leyes/12930-1961 art. 17 → leyes/12930-1961 articulo 11. cursos establecido en el articulo 11 verterá en la Caja de Asignaciones Familiare"
+    },
+    "b271282d15f727140e8f": {
+      "identity": "b271282d15f727140e8f",
+      "verdict": "tp",
+      "note": "decretos/1-2016 art. 113 → decretos/1-2016 articulo 72. administrativo policial (Artículos 67 a 105 del presente Decreto) o la sustanciación del"
+    },
+    "b2e3f0f727216b93124d": {
+      "identity": "b2e3f0f727216b93124d",
+      "verdict": "tp",
+      "note": "decretos-ley/14252-1974 art. 314 → leyes/14100-1972 articulo 194. cense al Texto Ordenado (artículo 194 de la Ley N° 14.100, de 29 de diciembre de 1"
+    },
+    "b32d0551d1087b4b93bd": {
+      "identity": "b32d0551d1087b4b93bd",
+      "verdict": "tp",
+      "note": "leyes/19889-2020 art. 430 → leyes/19889-2020 articulo 421. sitos establecidos en el artículo 421 de la presente ley, para encontrarse compren"
+    },
+    "b3e6ad17d35461463066": {
+      "identity": "b3e6ad17d35461463066",
+      "verdict": "tp",
+      "note": "leyes/18407-2008 art. 224 → leyes/13728-1968 articulo 157. tivo a las cooperativas; artículos 130 a 176 de la Ley N° 13.728, de 17 de diciembre de 1"
+    },
+    "b421c0c0ae51c82a2bc2": {
+      "identity": "b421c0c0ae51c82a2bc2",
+      "verdict": "tp",
+      "note": "leyes/19355-2015 art. 550 → leyes/19149-2013 articulo 306. la redacción dada por el artículo 306 de la Ley N° 19.149, de 24 de octubre de 201"
+    },
+    "b5d30d2e7d7a4386b433": {
+      "identity": "b5d30d2e7d7a4386b433",
+      "verdict": "tp",
+      "note": "leyes/18362-2008 art. 444 → leyes/18172-2007 articulo 293. pública previstos en el artículo 293 de la Ley N° 18.172, de 31 de agosto de 2007"
+    },
+    "b655966ec7552dadc276": {
+      "identity": "b655966ec7552dadc276",
+      "verdict": "tp",
+      "note": "decretos/253-1976 art. 15 → decretos/253-1976 articulo 12. a lo establecido en los artículos 12º y 13º del presente reglamento."
+    },
+    "b65782ae07dc1f07b09f": {
+      "identity": "b65782ae07dc1f07b09f",
+      "verdict": "tp",
+      "note": "leyes/13032-1961 art. 59 → leyes/13032-1961 articulo 9. ente con el creado en el artículo 9° de esta ley y según el importe abonado por e"
+    },
+    "b7c39c15f411de5004fb": {
+      "identity": "b7c39c15f411de5004fb",
+      "verdict": "fp",
+      "note": "La abreviación y stes. precede la atribución expresa al Decreto 500/991."
+    },
+    "b839703410ab39257bb4": {
+      "identity": "b839703410ab39257bb4",
+      "verdict": "tp",
+      "note": "leyes/15903-1987 art. 564 → leyes/15903-1987 articulo 110. do con el numeral 1) del artículo 110, con base en las informaciones a que refiere"
+    },
+    "b89049accda13130d533": {
+      "identity": "b89049accda13130d533",
+      "verdict": "tp",
+      "note": "leyes/13728-1968 art. 199 → leyes/13728-1968 articulo 39. según lo dispuesto en el artículo 39 y que se produzca a partir de la vigencia de"
+    },
+    "b9646836f7c17689cde3": {
+      "identity": "b9646836f7c17689cde3",
+      "verdict": "tp",
+      "note": "leyes/18100-2007 art. 13 → leyes/18100-2007 articulo 15. dad penal prevista en el artículo 15 de esta ley. La Comisión Administradora Hono"
+    },
+    "b99da65fd43af60f0ba4": {
+      "identity": "b99da65fd43af60f0ba4",
+      "verdict": "tp",
+      "note": "leyes/19162-2013 art. 4 → leyes/19162-2013 articulo 1. ciones previstas por los artículos 1° y 2° de la presente ley, el interesado deberá con"
+    },
+    "b9ecc2e8388220c3bd55": {
+      "identity": "b9ecc2e8388220c3bd55",
+      "verdict": "tp",
+      "note": "decretos/372-2014 art. 11 → leyes/16736-1996 articulo 285. rme a lo dispuesto en el artículo 285 de la Ley No. 16.736 en la redacción dada po"
+    },
+    "bd847afd0301f8c89ccd": {
+      "identity": "bd847afd0301f8c89ccd",
+      "verdict": "tp",
+      "note": "decretos/110-1997 art. 9 → leyes/16747-1996 articulo 4. neamiento previsto en el Art. 4 de la ley Nº 16.747, de 24 de mayo de 1996 y"
+    },
+    "bda20431f6e158797e56": {
+      "identity": "bda20431f6e158797e56",
+      "verdict": "tp",
+      "note": "leyes/18387-2008 art. 256 → codigo-comercio/817-1865 articulo 1579. ntivo y de las Quiebras, artículos 1523 a 1781, inclusive, el Título XIX, de las Moratorias"
+    },
+    "bec7d0aadebafc2f6290": {
+      "identity": "bec7d0aadebafc2f6290",
+      "verdict": "tp",
+      "note": "leyes/18651-2010 art. 23 → decretos-ley/15597-1984 articulo 6. to por el literal B) del artículo 6° del Decreto-Ley N° 15.597, de 19 de julio de"
+    },
+    "c238c46f305b50cbb9fc": {
+      "identity": "c238c46f305b50cbb9fc",
+      "verdict": "tp",
+      "note": "decretos-ley/14189-1974 art. 311 → leyes/13640-1967 articulo 448. 2 de diciembre de 1965 y artículo 448 de la ley N.o 13.640, de 26 de diciembre de"
+    },
+    "c2f9fac80900b2438ccb": {
+      "identity": "c2f9fac80900b2438ccb",
+      "verdict": "tp",
+      "note": "codigo-proceso-penal-2017/19293-2014 art. 382 → codigo-penal/9155-1933 articulo 272. tos de violencia sexual (artículos 272, 273 y 274 del Código Penal) o explotación sexual (Ley"
+    },
+    "c34f30329adf01f733f7": {
+      "identity": "c34f30329adf01f733f7",
+      "verdict": "tp",
+      "note": "leyes/18895-2012 art. 27 → leyes/18895-2012 articulo 20. ose en lo pertinente los artículos 17 a 20 y 24 de la presente ley."
+    },
+    "c3c44f144b5a975b9302": {
+      "identity": "c3c44f144b5a975b9302",
+      "verdict": "tp",
+      "note": "decretos-ley/10316-1943 art. 33 → decretos-ley/10316-1943 articulo 46. ones establecidas en los artículos 43 y 46 de este decreto-ley en lo que se refiere al"
+    },
+    "c406b3a99091a7cd8a5f": {
+      "identity": "c406b3a99091a7cd8a5f",
+      "verdict": "tp",
+      "note": "leyes/19996-2021 art. 83 → leyes/19996-2021 articulo 82. ciones enumeradas en los artículos 81 y 82 de la presente ley, será previa y estará a c"
+    },
+    "c43f2606e2cbeaa3c6a6": {
+      "identity": "c43f2606e2cbeaa3c6a6",
+      "verdict": "tp",
+      "note": "decretos/77-2017 art. 27 → decretos/77-2017 articulo 37. a lo establecido por el artículo 37 del presente Decreto. La entidad deberá veri"
+    },
+    "c448557e8da9bb92a6cf": {
+      "identity": "c448557e8da9bb92a6cf",
+      "verdict": "tp",
+      "note": "leyes/18846-2011 art. 9 → leyes/18846-2011 articulo 6. terio del literal C) del artículo 6° de la presente ley. - Determinar el porcenta"
+    },
+    "c5a3923e14ce1b895558": {
+      "identity": "c5a3923e14ce1b895558",
+      "verdict": "tp",
+      "note": "decretos/523-2009 art. 11 → leyes/18308-2008 articulo 66. ulares, consagrado en el artículo 66 de la Ley No. 18.308 serán establecidas por"
+    },
+    "c63f6bb4c1ab50640235": {
+      "identity": "c63f6bb4c1ab50640235",
+      "verdict": "tp",
+      "note": "leyes/19775-2019 art. 128 → constitucion/1967-1967 articulo 66. a a la eventual sanción (artículo 66 de la Constitución de la República). En todo"
+    },
+    "c670d0e66f5e1a585f6b": {
+      "identity": "c670d0e66f5e1a585f6b",
+      "verdict": "tp",
+      "note": "decretos/359-1995 art. 13 → leyes/16713-1995 articulo 29. las disposiciones de los artículos 27, 28, 29 y 30 de la citada ley. Las disposiciones del artí"
+    },
+    "c7281fab3f2d7e0d221c": {
+      "identity": "c7281fab3f2d7e0d221c",
+      "verdict": "tp",
+      "note": "leyes/18241-2007 art. 5 → leyes/18241-2007 articulo 3. me a lo previsto por los artículos 1º y 3º."
+    },
+    "c9585888d0470105e865": {
+      "identity": "c9585888d0470105e865",
+      "verdict": "tp",
+      "note": "leyes/12380-1957 art. 8 → leyes/12380-1957 articulo 5. Lo dispuesto en los artículos 5.o y 6.o de la presente ley, no modifica las"
+    },
+    "ca85592427c0fb95bd46": {
+      "identity": "ca85592427c0fb95bd46",
+      "verdict": "tp",
+      "note": "leyes/16065-1989 art. 18 → leyes/16065-1989 articulo 16. os literales A) y B) del artículo 16; B) Los aportes voluntarios que efectúen los"
+    },
+    "ca9c982645093cfb03b1": {
+      "identity": "ca9c982645093cfb03b1",
+      "verdict": "fp",
+      "note": "\"Deróganse los Decretos N° 540/971 ... con excepción de los artículos 18 y 19\": los artículos son del Decreto 540/971, no del 115/018. decretos/115-2018 art. 148 → decretos/115-2018 articulo 18. 971 con excepción de los artículos 18 y 19 en la redacción dada por el Decreto N° 77/97"
+    },
+    "cb5f090982f602728805": {
+      "identity": "cb5f090982f602728805",
+      "verdict": "tp",
+      "note": "decretos/84-2019 art. 21 → leyes/18596-2009 articulo 1. l 28 de febrero de 1985 (Art. 1 y 2 de la Ley 18.596). b) Investigar toda violac"
+    },
+    "cd244053351a03ca4f75": {
+      "identity": "cd244053351a03ca4f75",
+      "verdict": "tp",
+      "note": "decretos/141-2026 art. 32 → leyes/20446-2025 articulo 678. la redacción dada por el artículo 678 de la Ley N° 20.446, de 16 de diciembre de 2"
+    },
+    "cdf9216412376a47c4c6": {
+      "identity": "cdf9216412376a47c4c6",
+      "verdict": "fp",
+      "note": "La referencia es a la Carta Orgánica, no al artículo 52 de la ley que cita."
+    },
+    "ceb952d517e3e66750a9": {
+      "identity": "ceb952d517e3e66750a9",
+      "verdict": "tp",
+      "note": "leyes/18211-2007 art. 28 → leyes/18211-2007 capitulo VII. que se determinan en el Capítulo VII de la presente ley. C) Disponer el pago de c"
+    },
+    "cf89ca0e8ea27a3bdf8b": {
+      "identity": "cf89ca0e8ea27a3bdf8b",
+      "verdict": "tp",
+      "note": "leyes/16906-1998 art. 26 → leyes/16060-1989 articulo 122. de los referidos actos (artículo 122 de la Ley Nº 16.060, de 4 de setiembre de 19"
+    },
+    "d00194197eae0f2f12fc": {
+      "identity": "d00194197eae0f2f12fc",
+      "verdict": "tp",
+      "note": "leyes/12463-1957 art. 50 → leyes/12463-1957 articulo 47. os a que se refieren los artículos 47, 48 y 49, el Poder Ejecutivo dará prioridad a las sig"
+    },
+    "d10242f8448773b404fe": {
+      "identity": "d10242f8448773b404fe",
+      "verdict": "tp",
+      "note": "leyes/16072-1989 art. 24 → leyes/16072-1989 articulo 14. ciones que en virtud del artículo 14 puedan corresponderle contra el proveedor, y"
+    },
+    "d3ad0cd115194b95ab33": {
+      "identity": "d3ad0cd115194b95ab33",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 1243 → codigo-civil/16603-1994 articulo 1212. nes de tres y diez años (artículos 1204, 1212 y 1216) a favor: 1) De los incapaces absolutos o re"
+    },
+    "d3b726c6ca16764b2b2d": {
+      "identity": "d3b726c6ca16764b2b2d",
+      "verdict": "tp",
+      "note": "leyes/11490-1950 art. 46 → leyes/11490-1950 articulo 44. Las disposiciones de los artículos 40, 41, 42, 43 y 44 de esta ley serán aplicables para los ejerci"
+    },
+    "d3d89213f3abbd3c11bb": {
+      "identity": "d3d89213f3abbd3c11bb",
+      "verdict": "tp",
+      "note": "leyes/13892-1970 art. 378 → leyes/13892-1970 articulo 373. el régimen creado por el artículo 373 las rentas que hayan sido objeto de inspecci"
+    },
+    "d4f9b5ba333064be0907": {
+      "identity": "d4f9b5ba333064be0907",
+      "verdict": "tp",
+      "note": "decretos/304-2023 art. 15 → leyes/19535-2017 articulo 87. la redacción dada por el artículo 87 de Ley N° 19.535, de 25 de setiembre de 2017"
+    },
+    "d5c2612906cd63e63c65": {
+      "identity": "d5c2612906cd63e63c65",
+      "verdict": "tp",
+      "note": "leyes/15809-1986 art. 46 → leyes/12801-1960 articulo 24. sente ley, deróganse los artículos 1º al 25 de la Ley Nº 12.801, de 30 de noviembre de 1"
+    },
+    "d613caa2f6e9b94be599": {
+      "identity": "d613caa2f6e9b94be599",
+      "verdict": "tp",
+      "note": "leyes/12463-1957 art. 30 → leyes/12463-1957 articulo 21. alidad sub-cuenta B) del artículo 21."
+    },
+    "d757aca5bf4e3e5aced8": {
+      "identity": "d757aca5bf4e3e5aced8",
+      "verdict": "tp",
+      "note": "leyes/17453-2002 art. 43 → leyes/17296-2001 articulo 219. partida dispuesta por el artículo 219 de la Ley Nº 17.296, de 21 de febrero de 200"
+    },
+    "d757d46f2c9c516dcb44": {
+      "identity": "d757d46f2c9c516dcb44",
+      "verdict": "tp",
+      "note": "leyes/18395-2008 art. 12 → leyes/18083-2006 articulo 8. la redacción dada por el artículo 8º de la Ley Nº 18.083, de 27 de diciembre de 2"
+    },
+    "d7d26310e68ee4cb4066": {
+      "identity": "d7d26310e68ee4cb4066",
+      "verdict": "tp",
+      "note": "leyes/18387-2008 art. 256 → codigo-comercio/817-1865 articulo 1632. ntivo y de las Quiebras, artículos 1523 a 1781, inclusive, el Título XIX, de las Moratorias"
+    },
+    "d7ee0dbee696549c3918": {
+      "identity": "d7ee0dbee696549c3918",
+      "verdict": "tp",
+      "note": "leyes/15903-1987 art. 583 → leyes/15903-1987 articulo 553. s que por aplicación del artículo 553 de esta ley tengan calidades de Contadores D"
+    },
+    "d8169eb21a646eb4e2d2": {
+      "identity": "d8169eb21a646eb4e2d2",
+      "verdict": "tp",
+      "note": "decretos-ley/14189-1974 art. 51 → leyes/13892-1970 articulo 246. de 7 de enero de 1970 y artículo 246 de la ley N.o 13.892, de 19 de octubre de 19"
+    },
+    "d8b4a4452ae11685bcda": {
+      "identity": "d8b4a4452ae11685bcda",
+      "verdict": "tp",
+      "note": "decretos/366-2016 art. 12 → decretos/366-2016 articulo 3. iones comprendidas en el artículo 3° de este decreto, ni permitirá que se cursen"
+    },
+    "d972e0015410d745824d": {
+      "identity": "d972e0015410d745824d",
+      "verdict": "tp",
+      "note": "leyes/13737-1969 art. 54 → leyes/13640-1967 articulo 208. endido en las normas del artículo 208 de la ley N° 13.640, de 26 de diciembre de 1"
+    },
+    "da4d40b43ac14d5b9aab": {
+      "identity": "da4d40b43ac14d5b9aab",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 299 → codigo-civil/16603-1994 articulo 255. situación prevista en el artículo 255, podrá pedir su restitución una vez disuelto"
+    },
+    "da85eb9f00500062dbe5": {
+      "identity": "da85eb9f00500062dbe5",
+      "verdict": "tp",
+      "note": "leyes/18728-2011 art. 4 → leyes/18728-2011 articulo 2. la redacción dada por el artículo 2° de la presente ley, podrá administrar los ce"
+    },
+    "db7ba167d7bf920b7475": {
+      "identity": "db7ba167d7bf920b7475",
+      "verdict": "tp",
+      "note": "decretos/300-2019 art. 18 → decretos/300-2019 articulo 15. iones establecidas en el Artículo 15 de este Decreto. Posteriormente el Servicio"
+    },
+    "dbcc790d7c0feac375aa": {
+      "identity": "dbcc790d7c0feac375aa",
+      "verdict": "tp",
+      "note": "constitucion/1967-1967 art. 239 → constitucion/1967-1967 articulo 66. me a lo dispuesto en los artículos 58 a 66, en lo que corresponda. 8º) Cumplir los demá"
+    },
+    "dc5fbdf3a1dc6b54f6b3": {
+      "identity": "dc5fbdf3a1dc6b54f6b3",
+      "verdict": "tp",
+      "note": "leyes/13640-1967 art. 120 → leyes/13586-1967 articulo 52. e 13 de febrero de 1967, artículo 52, el personal del inciso 6 \"Ministerio de Rel"
+    },
+    "dd56513021ee125145a6": {
+      "identity": "dd56513021ee125145a6",
+      "verdict": "tp",
+      "note": "leyes/11923-1953 art. 117 → leyes/11490-1950 articulo 84. Deróganse los artículos 84 y 85 de la ley numero 11.490, de 18 de setiembre"
+    },
+    "ddae02640f0afccc966d": {
+      "identity": "ddae02640f0afccc966d",
+      "verdict": "tp",
+      "note": "leyes/18651-2010 art. 51 → leyes/18651-2010 articulo 49. igación contenida en los artículos 49 y 50 de la presente ley, se establece que: A) Se"
+    },
+    "deaf5b7d8495a31bae89": {
+      "identity": "deaf5b7d8495a31bae89",
+      "verdict": "tp",
+      "note": "decretos-ley/15322-1982 art. 13 → decretos-ley/15322-1982 articulo 2. ones comprendidas en los artículos 1 y 2 de esta ley."
+    },
+    "dffcb6373b8995d31faf": {
+      "identity": "dffcb6373b8995d31faf",
+      "verdict": "tp",
+      "note": "leyes/19483-2017 art. 67 → leyes/19483-2017 articulo 50. con lo establecido en el artículo 50 de la presente ley. H) Violar el deber de re"
+    },
+    "e04db1904a3696f79b62": {
+      "identity": "e04db1904a3696f79b62",
+      "verdict": "tp",
+      "note": "leyes/16170-1990 art. 438 → decretos-ley/14911-1979 articulo 2. nciones dispuestas en el artículo 2º del decreto ley 14.911, de 23 de julio de 19"
+    },
+    "e09d3fd28b57d69fd547": {
+      "identity": "e09d3fd28b57d69fd547",
+      "verdict": "tp",
+      "note": "leyes/20212-2023 art. 21 → leyes/18172-2007 articulo 30. de abril de 1986, y los artículos 28 a 32 y sus modificativos, de la Ley N° 18.172, de"
+    },
+    "e0be9e16c5be0e65db4d": {
+      "identity": "e0be9e16c5be0e65db4d",
+      "verdict": "tp",
+      "note": "decretos/278-2017 art. 33 → decretos/278-2017 capitulo III. n el artículo 2° y a los capítulos III, IV, V, VI, así como a lo establecido en el artículo 29"
+    },
+    "e19bed1d2184174f3ea1": {
+      "identity": "e19bed1d2184174f3ea1",
+      "verdict": "tp",
+      "note": "leyes/13355-1965 art. 42 → leyes/13355-1965 articulo 36. tades establecidas en el artículo 36."
+    },
+    "e2193b8564a637139cba": {
+      "identity": "e2193b8564a637139cba",
+      "verdict": "tp",
+      "note": "leyes/13640-1967 art. 355 → leyes/11923-1953 articulo 242. de 27 de marzo de 1953 (artículos 237 a 242 inclusive), 12.707, de 9 de abril de 1960 (a"
+    },
+    "e29e7d9b252164bb8933": {
+      "identity": "e29e7d9b252164bb8933",
+      "verdict": "tp",
+      "note": "leyes/19924-2020 art. 18 → constitucion/1967-1967 articulo 221. smos comprendidos en los artículos 220 y 221 de la Constitución de la República podrán re"
+    },
+    "e2de87296c80a3cd9ca9": {
+      "identity": "e2de87296c80a3cd9ca9",
+      "verdict": "tp",
+      "note": "decretos/140-2025 art. 10 → decretos/140-2025 articulo 3. or el inciso segundo del artículo 3°. En tal caso, deberán incluirse también los"
+    },
+    "e41cae7651c571312e4d": {
+      "identity": "e41cae7651c571312e4d",
+      "verdict": "tp",
+      "note": "leyes/16327-1992 art. 5 → decretos-ley/15322-1982 articulo 30. ase el párrafo final del artículo 30 del decreto-ley 15.322, de 17 de setiembre d"
+    },
+    "e521ca181c13a77a6c03": {
+      "identity": "e521ca181c13a77a6c03",
+      "verdict": "tp",
+      "note": "leyes/17866-2005 art. 19 → leyes/17296-2001 articulo 418. sos segundo a cuarto del artículo 418 de la Ley Nº 17.296, de 21 de febrero de 200"
+    },
+    "e70abb7f7bba9e5b5850": {
+      "identity": "e70abb7f7bba9e5b5850",
+      "verdict": "tp",
+      "note": "codigo-contencioso-administrativo/20333-2024 art. 30 → constitucion/1967-1967 articulo 61. on lo establecido en los artículos 58 a 66 de la Constitución, en lo que corresponda."
+    },
+    "e9dabff7d0a1d7bb740e": {
+      "identity": "e9dabff7d0a1d7bb740e",
+      "verdict": "tp",
+      "note": "leyes/19438-2016 art. 144 → leyes/16736-1996 articulo 468. la redacción dada por el artículo 468 de la Ley N° 16.736, de 5 de enero de 1996,"
+    },
+    "ea8134a1423d8dbebe1c": {
+      "identity": "ea8134a1423d8dbebe1c",
+      "verdict": "tp",
+      "note": "leyes/19996-2021 art. 148 → leyes/19670-2018 articulo 317. setiembre de 2017, y el artículo 317 de la Ley N° 19.670, de 15 de octubre de 201"
+    },
+    "eb44e3f3261652ce857c": {
+      "identity": "eb44e3f3261652ce857c",
+      "verdict": "tp",
+      "note": "decretos/354-1999 art. 27 → decretos/354-1999 articulo 24. gación establecida en el artículo 24 de este decreto para la presentación de la d"
+    },
+    "eb613c7fa5f7afd57e1c": {
+      "identity": "eb613c7fa5f7afd57e1c",
+      "verdict": "tp",
+      "note": "decretos/113-1996 art. 12 → leyes/16713-1995 articulo 155. Fictas de Contribución (artículo 155 de la ley 16.713 del 3 de setiembre de 1995)"
+    },
+    "eb9e5179eb79b731ec6d": {
+      "identity": "eb9e5179eb79b731ec6d",
+      "verdict": "tp",
+      "note": "decretos/160-2019 art. 84 → leyes/19307-2014 articulo 134. de infracción muy grave (Art. 134). 50 500 El incumplimiento de la obligación"
+    },
+    "ebbd5c4d284b3ca4140c": {
+      "identity": "ebbd5c4d284b3ca4140c",
+      "verdict": "tp",
+      "note": "leyes/18996-2012 art. 119 → leyes/18362-2008 articulo 173. se el inciso segundo del artículo 173 de la Ley N° 18.362, de 6 de octubre de 2008"
+    },
+    "eca62f5f1e6b7e3e36fd": {
+      "identity": "eca62f5f1e6b7e3e36fd",
+      "verdict": "tp",
+      "note": "decretos/52-1975 art. 110 → decretos/52-1975 articulo 2. l c) del apartado 3) del artículo 2º de este decreto: a) Dividendos de sociedades"
+    },
+    "ecba832a74a3db222c06": {
+      "identity": "ecba832a74a3db222c06",
+      "verdict": "tp",
+      "note": "decretos-ley/15167-1981 art. 75 → decretos-ley/15167-1981 articulo 72. partamento creado por el artículo 72 deberá ser provisto con un técnico destacado"
+    },
+    "edb271d4f32152bc8a93": {
+      "identity": "edb271d4f32152bc8a93",
+      "verdict": "tp",
+      "note": "leyes/18996-2012 art. 245 → leyes/18834-2011 articulo 241. os cargos creados por el artículo 241 de la Ley N° 18.834, de 4 noviembre de 2011."
+    },
+    "ee2217d297e8ddc74edb": {
+      "identity": "ee2217d297e8ddc74edb",
+      "verdict": "tp",
+      "note": "leyes/18440-2008 art. 3 → leyes/18407-2008 articulo 43. en el inciso primero del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81,"
+    },
+    "eed7ab25cc842b4072f8": {
+      "identity": "eed7ab25cc842b4072f8",
+      "verdict": "tp",
+      "note": "decretos/247-2012 art. 20 → leyes/16060-1989 articulo 228. iedades previstas en los artículos 199 a 243 de la ley 16.060 de 4 de septiembre de 1989."
+    },
+    "f002d3eb4960e04dced2": {
+      "identity": "f002d3eb4960e04dced2",
+      "verdict": "tp",
+      "note": "decretos-ley/15167-1981 art. 112 → decretos-ley/14416-1975 articulo 46. cos establecidos por los artículo 43 a 50 de la ley 14.416, de 28 de agosto de 1975, p"
+    },
+    "f0b9b65fd5f32b3d5ec1": {
+      "identity": "f0b9b65fd5f32b3d5ec1",
+      "verdict": "tp",
+      "note": "leyes/18627-2009 art. 104 → codigo-comercio/817-1865 articulo 112. de junio de 1994, ni los artículos 89 a 112 inclusive del Código de Comercio."
+    },
+    "f217e95459ff7aefc47e": {
+      "identity": "f217e95459ff7aefc47e",
+      "verdict": "tp",
+      "note": "leyes/17613-2002 art. 6 → decretos-ley/15322-1982 articulo 20. a legislación vigente al artículo 20 del decreto-ley Nº 15.322, de 17 de setiembr"
+    },
+    "f39d6d1774924dfc1f3e": {
+      "identity": "f39d6d1774924dfc1f3e",
+      "verdict": "tp",
+      "note": "leyes/18719-2010 art. 44 → leyes/16104-1990 capitulo VII. sistencias. Deróganse el Capítulo VII (artículos 33 y 34) de la Ley N° 16.104, de"
+    },
+    "f3f50616c5751ebee6d7": {
+      "identity": "f3f50616c5751ebee6d7",
+      "verdict": "tp",
+      "note": "leyes/17673-2003 art. 4 → constitucion/1967-1967 articulo 119. ades establecidas en los artículos 119 y 121 de la Constitución de la República. (*)"
+    },
+    "f426ef75a265890da65d": {
+      "identity": "f426ef75a265890da65d",
+      "verdict": "tp",
+      "note": "leyes/12100-1954 art. 44 → leyes/12100-1954 articulo 38. rmas establecidas en los artículos 36 a 42. (*)"
+    },
+    "f564edc6a4db7ad9281d": {
+      "identity": "f564edc6a4db7ad9281d",
+      "verdict": "tp",
+      "note": "codigo-civil/16603-1994 art. 706 → codigo-civil/16603-1994 articulo 481. derecho internacional. (Artículos 481 y 482). Son especies de ocupación la caza y la pes"
+    },
+    "f662394f6e5ab65d3ac2": {
+      "identity": "f662394f6e5ab65d3ac2",
+      "verdict": "tp",
+      "note": "leyes/16074-1989 art. 65 → leyes/16074-1989 articulo 57. ecutivas previstas en el artículo 57 y en las demás controversias que se susciten"
+    },
+    "f744615c622643b09747": {
+      "identity": "f744615c622643b09747",
+      "verdict": "fp",
+      "note": "\"artículos 54 (Requisitos), 87 (Prohibiciones) y los aspectos complementarios que se establecen en la Ley N° 19.775\": el 54 es de la Ley 19.775. decretos/276-2020 art. 6 → decretos/276-2020 articulo 54. nte a lo previsto en los artículos 54 (Requisitos), 87 (Prohibiciones) y los aspec"
+    },
+    "f815a521646a0219c90c": {
+      "identity": "f815a521646a0219c90c",
+      "verdict": "tp",
+      "note": "decretos/150-2007 art. 1 → decretos/150-2007 articulo 7. do a lo dispuesto en los artículos 6º y 7º de este Decreto. 6. Las asociaciones y funda"
+    },
+    "f83c6d0049e98f587e46": {
+      "identity": "f83c6d0049e98f587e46",
+      "verdict": "tp",
+      "note": "codigo-general-proceso/15982-1988 art. 321 → codigo-general-proceso/15982-1988 articulo 340. minará la aplicación del artículo 340.(*)"
+    },
+    "f9109ae73dc35eafa349": {
+      "identity": "f9109ae73dc35eafa349",
+      "verdict": "tp",
+      "note": "leyes/18437-2008 art. 120 → leyes/15739-1985 articulo 10. SERVANCIAS Deróganse los artículos 1º a 4º, 6º a 28 y 44 a 50 de la Ley Nº 15.739, de 28 de marzo de 1985;"
+    },
+    "f92168c84bb380ca032a": {
+      "identity": "f92168c84bb380ca032a",
+      "verdict": "tp",
+      "note": "decretos/160-2006 art. 17 → decretos/160-2006 articulo 15. itos establecidos en los artículos 15 al 22 inclusive del presente Decreto. 3. Los centr"
+    },
+    "fa5132840d8d670e5a6d": {
+      "identity": "fa5132840d8d670e5a6d",
+      "verdict": "tp",
+      "note": "decretos/232-2008 art. 21 → leyes/17556-2002 articulo 30. régimen previsto en los artículos 29 a 42 de la Ley Nº 17.556 de 18 de setiembre de 20"
+    },
+    "ff379f3548a50a746c1d": {
+      "identity": "ff379f3548a50a746c1d",
+      "verdict": "tp",
+      "note": "decretos-ley/15443-1983 art. 16 → decretos-ley/15443-1983 articulo 2. a los que se refiere el artículo 2° de esta ley, así como las características de"
+    },
+    "ffef930627701b6e13b0": {
+      "identity": "ffef930627701b6e13b0",
+      "verdict": "tp",
+      "note": "leyes/16871-1997 art. 99 → leyes/16320-1992 articulo 383. con lo dispuesto por el artículo 383 de la Ley Nº 16.320, de 1º de noviembre de 1"
+    }
+  }
+}

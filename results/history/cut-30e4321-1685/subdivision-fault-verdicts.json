@@ -1,0 +1,192 @@
+{
+  "phase": 4,
+  "judged_at": "2026-12-15",
+  "notes": "Full census (36/36) of results/subdivision_faults.csv over the 1,685-norm corpus after fixing S006-S008, S013-S017, S028, S041 (10 extraction_fp/repeal rows removed; all 36 remaining verdicts carried over by key). 2026-12-16: verdicts re-keyed by key after P1 (year per citation); 1 row left the list, kept under 'resolved'.",
+  "verdicts": {
+    "S001": {
+      "key": "codigo-civil/16603-1994:835->codigo-civil/16603-1994:216:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "Civil Code art. 216 was rewritten by Ley 19.075 (2013) into a single consolidated inciso; art. 835 cites the pre-amendment inciso 3."
+    },
+    "S002": {
+      "key": "codigo-penal/9155-1933:322->codigo-penal/9155-1933:59:inciso:4",
+      "category": "pre_amendment_historical",
+      "note": "Penal Code art. 59 was rewritten by Ley 14.068 (1972) into 3 incisos (after its rubric); art. 322 retains the pre-1972 citation to incisos 3 and 4."
+    },
+    "S003": {
+      "key": "codigo-penal/9155-1933:359->codigo-penal/9155-1933:59:inciso:4",
+      "category": "pre_amendment_historical",
+      "note": "Penal Code art. 59 was rewritten by Ley 14.068 (1972) into 3 incisos (after its rubric); art. 359 retains the pre-1972 citation to incisos 3 and 4."
+    },
+    "S004": {
+      "key": "decretos-ley/14189-1974:219->leyes/14106-1973:163:inciso:21",
+      "category": "genuine_missing",
+      "note": "El artículo tiene 3 incisos y la nota no registra cambios; \"inciso 21\" puede ser errata de \"inciso 2º\", que trata del reintegro. Texto IMPO: \"Los recursos con que se atendían las erogaciones correspondientes\""
+    },
+    "S005": {
+      "key": "decretos-ley/14650-1977:10->decretos-ley/14650-1977:9:literal:C",
+      "category": "pre_amendment_historical",
+      "note": "Hoy las listas llegan a B; el artículo fue reescrito en 2001 y la cita es de 1977. El literal C original exigía acreditar la inscripción en el Registro Público de Comercio (https://www.impo.com.uy/bases/decretos-leyes-originales/14650-1977). Nota IMPO: \"Redacción dada por: Ley Nº 17.296\""
+    },
+    "S006": {
+      "key": "decretos/180-2015:3->decretos/155-2013:2:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "El artículo 2 original del Decreto 155/013 contiene el inciso segundo sobre excepciones a la inscripción. La cita de 2015 precede a la derogación del decreto por el art. 29 del Decreto 202/024. https://www.impo.com.uy/bases/decretos-originales/155-2013/2"
+    },
+    "S007": {
+      "key": "decretos/509-1994:3->leyes/16462-1994:63:literal:B",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 16.170\""
+    },
+    "S008": {
+      "key": "decretos/509-1994:3->leyes/16462-1994:63:literal:C",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 16.170\""
+    },
+    "S009": {
+      "key": "leyes/10808-1946:55->leyes/10808-1946:57:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Queda un solo inciso porque el final fue derogado en 1963; la cita es de 1946. Nota IMPO: \"Inciso final derogado/s por: Ley Nº 13.145\""
+    },
+    "S010": {
+      "key": "leyes/13737-1969:293->leyes/13640-1967:385:inciso:13",
+      "category": "pre_amendment_historical",
+      "note": "Hoy la lista llega al numeral 11; el artículo fue reescrito en 1973 y la cita es de 1969. Nota IMPO: \"Redacción dada por: Ley Nº 14.106\""
+    },
+    "S011": {
+      "key": "leyes/13782-1969:7->leyes/12804-1960:41:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra \"(*)\": el impuesto fue derogado en 1974 y la cita es de 1969. Nota IMPO: \"derogado/s por: Decreto Ley Nº 14.252\""
+    },
+    "S012": {
+      "key": "leyes/13782-1969:62->leyes/12997-1961:23:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra \"(*)\" y la nota registra cambios y derogaciones parciales; la cita es de 1969. Nota IMPO: \"Redacción dada anteriormente por: Ley Nº 13.319\". La Ley 17.738, art. 143, derogó la Ley 12.997 en 2004."
+    },
+    "S013": {
+      "key": "leyes/13835-1970:130->leyes/13032-1961:200:inciso:3",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 12.803\""
+    },
+    "S014": {
+      "key": "leyes/13892-1970:370->leyes/13319-1964:2:inciso:12",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra \"(*)\": los incisos fueron derogados en 1972 y la cita es de 1970. Nota IMPO: \"Incisos 1º) a 16) derogado/s por: Ley Nº 14.100\""
+    },
+    "S015": {
+      "key": "leyes/13892-1970:465->leyes/13723-1968:14:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "La cita de 1970 al inciso 2º es anterior a la derogación de la Ley 13.723 por el art. 75 de la Ley 15.939 de 1987, registrada en referenciasNorma. El inciso original regula la destrucción parcial del bosque. https://impo.com.uy/bases/leyes-originales/13723-1968/14"
+    },
+    "S016": {
+      "key": "leyes/13892-1970:465->leyes/13723-1968:14:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "La cita de 1970 al inciso 3º es anterior a la derogación de la Ley 13.723 por el art. 75 de la Ley 15.939 de 1987, registrada en referenciasNorma. El inciso original regula la responsabilidad del propietario por la destrucción del bosque. https://impo.com.uy/bases/leyes-originales/13723-1968/14"
+    },
+    "S017": {
+      "key": "leyes/14100-1972:22->leyes/12804-1960:23:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra \"(*)\": el impuesto fue derogado en 1974 y la cita es de 1972. Nota IMPO: \"derogado/s por: Decreto Ley Nº 14.252\""
+    },
+    "S018": {
+      "key": "leyes/15903-1987:566->leyes/15903-1987:128:numeral:1",
+      "category": "source_artifact",
+      "note": "IMPO consolidated Ley 19.535 art. 27's TOCAF text ('artículo 128 de este Título') directly into Ley 15.903 art. 566, so 'de este Título' binds to Ley 15.903 art. 128 instead of TOCAF art. 128."
+    },
+    "S019": {
+      "key": "leyes/15903-1987:566->leyes/15903-1987:128:numeral:2",
+      "category": "source_artifact",
+      "note": "IMPO consolidated Ley 19.535 art. 27's TOCAF text ('artículo 128 de este Título') directly into Ley 15.903 art. 566, so 'de este Título' binds to Ley 15.903 art. 128 instead of TOCAF art. 128."
+    },
+    "S020": {
+      "key": "leyes/16713-1995:46->leyes/16713-1995:14:inciso:4",
+      "category": "source_artifact",
+      "note": "El art. 90 de la Ley 20.130 sustituyó el art. 46 de la Ley 16.713. Al consolidar el texto se conserva «de la presente ley». El inciso cuarto del art. 14 de la Ley 20.130 sí refiere a la Caja Notarial. https://www.impo.com.uy/bases/leyes-originales/20130-2023/90 y https://www.impo.com.uy/bases/leyes/20130-2023/14"
+    },
+    "S021": {
+      "key": "leyes/16736-1996:675->leyes/16736-1996:665:literal:B",
+      "category": "source_artifact",
+      "note": "IMPO reemplaza por \"(*)\" el texto que contenía los literales. Texto IMPO: \"por el siguiente: (*)\""
+    },
+    "S022": {
+      "key": "leyes/16736-1996:675->leyes/16736-1996:665:literal:C",
+      "category": "source_artifact",
+      "note": "IMPO reemplaza por \"(*)\" el texto que contenía los literales. Texto IMPO: \"por el siguiente: (*)\""
+    },
+    "S023": {
+      "key": "leyes/17011-1998:100->leyes/9956-1940:11:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "El art. 100 de la Ley 17.011 remite al plazo de renovación del segundo inciso original. Es una regla transitoria sobre el régimen anterior, derogado por el art. 106 de la misma ley. https://www.impo.com.uy/bases/leyes-originales/9956-1940/11"
+    },
+    "S024": {
+      "key": "leyes/17164-1999:116->leyes/16736-1996:305:literal:A",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 16.170\""
+    },
+    "S025": {
+      "key": "leyes/17164-1999:116->leyes/16736-1996:305:literal:B",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 16.170\""
+    },
+    "S026": {
+      "key": "leyes/17164-1999:116->leyes/16736-1996:305:literal:C",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 16.170\""
+    },
+    "S027": {
+      "key": "leyes/17556-2002:43->decretos-ley/14189-1974:246:literal:A",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 11.923\""
+    },
+    "S028": {
+      "key": "leyes/17556-2002:43->decretos-ley/14189-1974:246:literal:B",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 11.923\""
+    },
+    "S029": {
+      "key": "leyes/17556-2002:117->decretos-ley/14206-1974:36:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra \"(*)\": el artículo se reescribió varias veces después de esta cita de 2002. Nota IMPO: \"Ley Nº 17.930 de 19/12/2005 artículo 144\". La Ley 19.841, art. 43, derogó el Decreto Ley 14.206 en 2019."
+    },
+    "S030": {
+      "key": "leyes/17930-2005:195->leyes/17930-2005:172:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Ley 17.930 art. 172 was rewritten by Ley 19.355 art. 333 and Ley 20.446 art. 297 into a single inciso; art. 195 (2005) cites the pre-amendment inciso 2."
+    },
+    "S031": {
+      "key": "leyes/18446-2008:9->leyes/18446-2008:68:inciso:3",
+      "category": "genuine_missing",
+      "note": "El artículo trata del informe anual, tiene un solo inciso y la nota no registra cambios. Texto IMPO: \"(Informe anual)\""
+    },
+    "S032": {
+      "key": "leyes/18834-2011:132->leyes/13921-1970:5:literal:A",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 13.797\""
+    },
+    "S033": {
+      "key": "leyes/18834-2011:132->leyes/13921-1970:5:literal:B",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 13.797\""
+    },
+    "S034": {
+      "key": "leyes/19172-2013:8->leyes/19172-2013:5:literal:E",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Decreto Ley Nº 14.294\""
+    },
+    "S035": {
+      "key": "leyes/19172-2013:8->leyes/19172-2013:5:literal:F",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Decreto Ley Nº 14.294\""
+    }
+  },
+  "resolved": [
+    {
+      "key": "leyes/9515-1935:35->constitucion/1967-1967:57:inciso:4",
+      "category": "extraction_fp",
+      "note": "Ley de 1935: cita la Constitución entonces vigente y se resolvió contra la de 1967, cuyo art. 57 trata de sindicatos y huelga. Texto IMPO: \"inciso 4º del artículo 57 de la Constitución\"",
+      "previous_id": "S036",
+      "resolved_on": "2026-12-16",
+      "resolution": "La cita pasó fuera de alcance como constitucion-historical: el numeral 4 del art. 35 conserva la redacción de 1935 (P1, año por cita)."
+    }
+  ]
+}

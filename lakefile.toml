@@ -1,0 +1,12 @@
+name = "UyLaw"
+version = "0.1.0"
+defaultTargets = ["UyLaw"]
+
+# Core Lean 4 only: no Mathlib, no external dependencies.
+
+[[lean_lib]]
+name = "UyLaw"
+
+[[lean_exe]]
+name = "uylaw-rules"
+root = "UyLaw.Rules.Cli"

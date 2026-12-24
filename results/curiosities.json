@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-10",
+  "publication_rule": "Every item of category 'legislative_defect' must cite fault_ids marked 'genuine_missing' in results/fault-verdicts.json and be verified against the primary IMPO publication.",
+  "items": [
+    {
+      "id": "ley-20130-art-10-secciones-cap-iv",
+      "category": "legislative_defect",
+      "featured": true,
+      "badge_es": "SIN DESTINO EN IMPO · F141 / F142",
+      "title_es": "La Reforma Jubilatoria cita dos secciones que no existen en ese capítulo",
+      "summary_es": "El Art. 10 de la Ley N° 20.130 (2023) remite a las Secciones IV y V del Capítulo IV del Título VII, pero el Capítulo IV solo tiene Secciones I–III: las Secciones IV y V viven en el Capítulo III.",
+      "norm_id": "leyes/20130-2023",
+      "article_nr": "10",
+      "fault_ids": [
+        "F141",
+        "F142"
+      ],
+      "verified_primary_impo_url": "https://www.impo.com.uy/bases/leyes/20130-2023/10",
+      "verified_at": "2026-12-10"
+    },
+    {
+      "id": "ley-18996-art-33-jerarquia-invertida",
+      "category": "legislative_defect",
+      "featured": false,
+      "badge_es": "JERARQUÍA INVERTIDA · F134",
+      "title_es": "Una ley presupuestal invierte Sección y Capítulo al citar otra ley",
+      "summary_es": "El Art. 33 de la Ley N° 18.996 (2012) remite a la 'Sección II del Capítulo III' de la Ley N° 18.172, cuando en esa ley el Capítulo III está contenido dentro de la Sección II.",
+      "norm_id": "leyes/18996-2012",
+      "article_nr": "33",
+      "fault_ids": [
+        "F134"
+      ],
+      "verified_primary_impo_url": "https://www.impo.com.uy/bases/leyes/18996-2012/33",
+      "verified_at": "2026-12-10"
+    },
+    {
+      "id": "luc-art-183-titulo-viii-inexistente",
+      "category": "legislative_defect",
+      "featured": false,
+      "badge_es": "SIN DESTINO EN IMPO · F140",
+      "title_es": "La LUC cita un Título VIII inexistente en la Ley de Educación",
+      "summary_es": "El Art. 183 de la Ley N° 19.889 (LUC, 2020) remite al 'Capítulo XIX del Título VIII' de la Ley N° 18.437, pero esa ley solo tiene Títulos I a V y el Capítulo XIX está en el Título III.",
+      "norm_id": "leyes/19889-2020",
+      "article_nr": "183",
+      "fault_ids": [
+        "F140"
+      ],
+      "verified_primary_impo_url": "https://www.impo.com.uy/bases/leyes/19889-2020/183",
+      "verified_at": "2026-12-10"
+    },
+    {
+      "id": "ley-19670-art-280-mas-largo",
+      "category": "corpus_metric",
+      "featured": false,
+      "badge_es": "DATO DEL CORPUS · LEY 19.670 ART. 280",
+      "title_es": "Las tablas salariales del artículo 280",
+      "summary_es": "El artículo 280 de la Ley 19.670 incluye tablas salariales. El ranking mide el texto plano sin las etiquetas HTML que dan formato a las tablas en IMPO.",
+      "norm_id": "leyes/19670-2018",
+      "article_nr": "280",
+      "fault_ids": [],
+      "verified_primary_impo_url": "https://www.impo.com.uy/bases/leyes/19670-2018/280",
+      "verified_at": "2026-12-10"
+    },
+    {
+      "id": "codigo-comercio-1865-libro-iv",
+      "category": "historical_structure",
+      "featured": false,
+      "badge_es": "HISTORIA NORMATIVA · LEY 817 (1865)",
+      "title_es": "El Libro IV del Código de Comercio",
+      "summary_es": "El artículo 256 de la Ley 18.387 derogó el Libro IV del Código de Comercio (artículos 1523 a 1781). El ranking de anotaciones cuenta las unidades con al menos una nota de IMPO de cualquier tipo.",
+      "norm_id": "codigo-comercio/817-1865",
+      "article_nr": "89",
+      "fault_ids": [],
+      "verified_primary_impo_url": "https://www.impo.com.uy/bases/codigo-comercio/817-1865/89",
+      "verified_at": "2026-12-10"
+    },
+    {
+      "id": "dos-codigos-rurales-1941-1978",
+      "category": "historical_structure",
+      "featured": false,
+      "badge_es": "CAPAS HISTÓRICAS · 1941–1978",
+      "metric_label_es": "37 años juntos",
+      "title_es": "Dos Códigos Rurales coexistieron vigentes durante 37 años",
+      "summary_es": "El art. 290 del Código Rural de 1941 dejó vigente el Título III 'De las aguas' del Código Rural de 1875 (arts. 337 a 628) hasta que el Código de Aguas de 1978 (art. 199) lo derogó. Por eso el Código de Aguas art. 42 y la Ley 13.737 art. 314 citan válidamente los arts. 364, 365 y 412 de 1875.",
+      "norm_id": "codigo-rural/10024-1941",
+      "article_nr": "290",
+      "fault_ids": [],
+      "verified_primary_impo_url": "https://www.impo.com.uy/bases/codigo-rural/10024-1941/290",
+      "verified_at": "2026-12-10"
+    },
+    {
+      "id": "top-leyes-reformadoras-track-a",
+      "category": "corpus_ranking",
+      "featured": false,
+      "badge_es": "RANKING TRACK A · ENLACES MODIFICA/AGREGA",
+      "title_es": "Normas con más enlaces de modificación y agregado",
+      "summary_es": "El ranking cuenta los enlaces de modificación y agregado de IMPO dentro de la colección. Una misma norma puede tener varios enlaces a otra.",
+      "norm_id": "leyes/19924-2020",
+      "article_nr": null,
+      "fault_ids": [],
+      "verified_primary_impo_url": "https://www.impo.com.uy/bases/leyes/19924-2020",
+      "verified_at": "2026-12-10"
+    }
+  ]
+}

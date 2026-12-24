@@ -1,0 +1,8 @@
+{
+  "phase": 4,
+  "seed": 20261218,
+  "per_stratum": 150,
+  "full_corpus": false,
+  "cache_dir": "golden/fixtures",
+  "norm_ids": []
+}

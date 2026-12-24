@@ -1,0 +1,50 @@
+eval_id	verdict	note
+E020	error	"artículos 119 a 127 de dicho Texto Ordenado" remite al TOCAF, no a la Ley 15.903
+E105	error	"Sección 4 OBRAS NUEVAS del Anexo A" es sección de un anexo de bases técnicas; no hay sección IV del decreto
+E115	error	"artículo 2.o de la citada ley N.o 13.479" atribuido a la propia Ley 13.608
+E118	error	mismo caso que E020: "artículos 119 a 127 de dicho Texto Ordenado" (TOCAF)
+E156	parcial	"Sección II de este Capítulo": sin capítulo en la identidad; hay dos secciones II en el código
+E159	parcial	"Sección I de este Capítulo": sin capítulo en la identidad; hay dos secciones I en la ley
+E165	error	"multas establecidas en el Código del Niño ... artículos 232, 240 y 245": son artículos del Código del Niño, no de la Ley 13.640
+E167	error	rúbrica transcrita "Decreto-ley del 15 de mayo de 1934 ... Artículo 2.o" tomada como cita interna
+E184	error	"artículos 38 y 10 de las leyes 9.461 ... y 12.802, respectivamente": el 10 es de la Ley 12.802
+E192	error	el encabezado "Artículo 14°-" del propio artículo tomado como autocita
+E296	error	"artículo 451" sin norma, en la Ley 15.903 art. 552: atribuido a la Constitución (que no tiene art. 451)
+E320	error	"artículos 1764 a 1785, inclusive, antigua numeración" del Código de Comercio: se vincula a la numeración vigente
+E410	sin_resolver	"artículo 71 de la misma" = Ley 18.211, que está en el corpus; queda como <anaphoric>
+E441	sin_resolver	"artículo 173 de dicha ley" = Ley 12.376, que está en el corpus
+E456	sin_resolver	"artículos 1° y 2° de la misma" (ley que se reglamenta = Ley 18.930, en el corpus)
+E457	sin_resolver	"artículo 47º de dicha ley" = Decreto Ley 14.252, en el corpus
+E462	sin_resolver	"artículo 2° de la Ley que se reglamenta" = Ley 15.921, en el corpus
+E464	sin_resolver	"artículo 33 del Texto Ordenado de Contabilidad y Administración Financiera" = TOCAF, en el corpus; queda como Texto Ordenado genérico
+E490	sin_resolver	"artículos 272 y 273 ... del referido cuerpo normativo" = CPP 2017 (Ley 19.293), en el corpus
+E500	sin_resolver	"artículo 114 de la misma ley" = Ley 16.713, en el corpus
+E509	sin_resolver	"artículos 27 y 28 ... de la referida Ley" = Ley 16.713, en el corpus
+E427	sin_resolver	"numeral 4) del artículo 48 de dicha Ley": ley antecedente en el corpus, queda como <anaphoric>
+E434	sin_resolver	"Art. 3º de la ley citada" = Ley 16.747, en el corpus
+E438	sin_resolver	"artículo 27 de la ley que se reglamenta" = Ley 18.159, en el corpus
+E449	sin_resolver	"artículo 87 inciso 2° de la ley que se reglamenta" = Ley 18.627, en el corpus
+E469	sin_resolver	"Art. 16 ... de la ley citada ut supra" = Ley 16.747, en el corpus
+E473	sin_resolver	"artículo 2° de la Ley que se reglamenta" = Ley 20.410, en el corpus
+E474	sin_resolver	"artículo 29 de la misma ley" (Ley 13.032 o 10.853, ambas en el corpus)
+E495	sin_resolver	"artículo 1º de la mencionada ley" = Ley 10.589, en el corpus
+E496	sin_resolver	"artículos 19 y 22 de la Ley que se reglamenta" = Ley 16.713, en el corpus
+E523	sin_resolver	"artículo 5° del mismo decreto" es autocita del Decreto 15/2019; queda como <anaphoric>
+E524	sin_resolver	"artículo 137 de la citada ley" = Decreto Ley 14.157, en el corpus
+E534	sin_resolver	"artículos 16º a 25º del mismo" = Decreto 524/005, en el corpus
+E538	sin_resolver	"artículo 22 precitado" de la ley que se reglamenta = Ley 20.075, en el corpus
+E541	error	"régimen del artículo 543" es del propio Decreto Ley 14.189; se atribuye al Texto Ordenado (ley 14.100) citado después
+E545	sin_resolver	"artículos 301 a 304 del mencionado Código" = Código Penal, en el corpus
+E552	error	"artículos 319 y 321" son de la propia Ley 13.318 (plan de construcciones escolares); se atribuyen a la Ley 13.030 por la regla list_header
+E559	sin_resolver	"artículo 253 citado" = Constitución, en el corpus
+E560	sin_resolver	"artículo 107 de la ley de Ordenamiento Financiero" = Ley 9.461, en el corpus
+E569	sin_resolver	"artículos 138, 139 ... de la citada ley" = Ley 7.690, en el corpus
+E570	sin_resolver	"artículo 10 de la Ley que se reglamenta" = Ley 15.921, en el corpus
+E571	sin_resolver	"artículo 97 de la citada ley" = Decreto Ley 14.219, en el corpus
+E572	sin_resolver	"artículo 41 de dicha Ley" = Ley 16.246, en el corpus
+E575	sin_resolver	"artículo 3° de la misma" = Ley 18.731, en el corpus
+E578	sin_resolver	"artículo 31 de dicho Decreto Ley" = Decreto Ley 14.294, en el corpus
+E580	sin_resolver	"artículos 11, 12 ... de la misma" es autocita de la Ley 10.940
+E582	sin_resolver	"artículo 7º de la citada norma legal" = Ley 15.027, en el corpus
+E592	error	"Ley N° 19 210" (espacio como separador de miles) se lee como "Ley N° 19"; la Ley 19.210 está en el corpus
+E593	sin_resolver	"artículo 39 del citado Decreto" = Decreto 148/007, en el corpus

@@ -1,0 +1,105 @@
+{
+ "muestra": 300,
+ "sin_texto": {
+  "vacios": 14,
+  "nota": "artículos de la muestra sin texto o con texto \"(*)\" (ver README); población: 3.056 vacíos + 14.432 \"(*)\" de 84.738 vivos"
+ },
+ "articulos_con_citas": 82,
+ "total": {
+  "grupo": "todas (excluida la relativa \"artículo anterior\")",
+  "citas": 174,
+  "articulos": 81,
+  "correctas": 150,
+  "recall": 86.2,
+  "ic_wilson": [
+   80.3,
+   90.6
+  ],
+  "ic_bootstrap_articulo": [
+   77.8,
+   93.5
+  ],
+  "detectadas": 156,
+  "recall_deteccion": 89.7
+ },
+ "en_corpus": {
+  "grupo": "destino en el corpus",
+  "citas": 162,
+  "articulos": 74,
+  "correctas": 145,
+  "recall": 89.5,
+  "ic_wilson": [
+   83.8,
+   93.3
+  ],
+  "ic_bootstrap_articulo": [
+   82.8,
+   95.5
+  ],
+  "detectadas": 149,
+  "recall_deteccion": 92.0
+ },
+ "fuera": {
+  "grupo": "destino fuera del corpus",
+  "citas": 12,
+  "articulos": 7,
+  "correctas": 5,
+  "recall": 41.7,
+  "ic_wilson": [
+   19.3,
+   68.0
+  ],
+  "ic_bootstrap_articulo": [
+   18.5,
+   85.7
+  ],
+  "detectadas": 7,
+  "recall_deteccion": 58.3
+ },
+ "causas": [
+  [
+   "2º+ elemento de lista multinorma \"N de la Ley X y M de la Ley Y\"",
+   5
+  ],
+  [
+   "lista interrumpida por \"(inc. G)\"",
+   5
+  ],
+  [
+   "lista tras \"artículos,\" con coma",
+   3
+  ],
+  [
+   "anáfora \"dicha ley / norma mencionada / precitada ley\" sin resolver",
+   3
+  ],
+  [
+   "lista intercalada con \"apartado/inciso\" (Constitución)",
+   2
+  ],
+  [
+   "divisiones de tipo Título no modeladas",
+   2
+  ],
+  [
+   "errata de la fuente \"Artículo l°\" (ele por uno)",
+   1
+  ],
+  [
+   "destino externo genérico (<external_instrument>) sin identificar instrumento",
+   1
+  ],
+  [
+   "anáfora \"ley últimamente mencionada\"",
+   1
+  ],
+  [
+   "referencia relativa \"artículo anterior\" (fuera del diseño)",
+   1
+  ],
+  [
+   "Texto Ordenado 1996 identificado sin el Título 4",
+   1
+  ]
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "snapshot_date": "2026-12-10",
+  "norms_audited": 260,
+  "articles_audited": 26983,
+  "events_total": 17245,
+  "subdivision_events": 3583,
+  "events_by_kind": {
+    "agregado": 449,
+    "derogacion": 1627,
+    "derogacion_anterior": 52,
+    "errata": 268,
+    "redaccion": 2124,
+    "redaccion_anterior": 3948,
+    "reglamentacion": 1845,
+    "reincorporacion": 16,
+    "texto_original": 5175,
+    "vigencia": 1741
+  },
+  "events_by_vigencia_rule": {
+    "promulgacion_fallback": 9044,
+    "regla_default": 6976,
+    "texto_stub_derogacion": 106,
+    "texto_stub_sin_fecha": 15,
+    "ver_vigencia_sin_parsear": 1104
+  },
+  "impo_snapshot_matches": 26983,
+  "impo_snapshot_mismatches": 0,
+  "mismatch_samples": [],
+  "raw_order_anomalies": 0,
+  "edit_after_repeal_anomalies": 0,
+  "prior_after_current_anomalies": 0,
+  "lean_timelines_emitted": 891
+}

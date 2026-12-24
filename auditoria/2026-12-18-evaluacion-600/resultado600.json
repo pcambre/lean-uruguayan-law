@@ -1,0 +1,73 @@
+{
+ "strata": {
+  "internal": {
+   "n": 200,
+   "ok": 190,
+   "error": 8,
+   "parcial": 2,
+   "sin_resolver": 0,
+   "poblacion": 14550,
+   "precision_estricta": 0.95,
+   "ic95_estricta": [
+    0.9104,
+    0.9726
+   ],
+   "precision_laxa": 0.96,
+   "ic95_laxa": [
+    0.9231,
+    0.9796
+   ]
+  },
+  "external": {
+   "n": 200,
+   "ok": 198,
+   "error": 2,
+   "parcial": 0,
+   "sin_resolver": 0,
+   "poblacion": 26587,
+   "precision_estricta": 0.99,
+   "ic95_estricta": [
+    0.9643,
+    0.9973
+   ],
+   "precision_laxa": 0.99,
+   "ic95_laxa": [
+    0.9643,
+    0.9973
+   ]
+  },
+  "oos": {
+   "n": 200,
+   "ok": 163,
+   "error": 3,
+   "parcial": 0,
+   "sin_resolver": 34,
+   "poblacion": 5715,
+   "precision_estricta": 0.815,
+   "ic95_estricta": [
+    0.7554,
+    0.8627
+   ],
+   "precision_laxa": 0.815,
+   "ic95_laxa": [
+    0.7554,
+    0.8627
+   ],
+   "tasa_sin_resolver": 0.17,
+   "ic95_sin_resolver": [
+    0.1243,
+    0.2282
+   ],
+   "estimacion_citas_vinculables_perdidas": 972
+  }
+ },
+ "comprobadas_ponderada": {
+  "poblacion": 41137,
+  "precision": 0.9759,
+  "ic95_normal": [
+   0.9619,
+   0.9898
+  ],
+  "nota": "Citas internas y externas que Track B comprueba en Lean, ponderadas por población. Parcial cuenta como error."
+ }
+}

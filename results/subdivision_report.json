@@ -1,0 +1,42 @@
+{
+  "phase": 4,
+  "norms_scanned": 4807,
+  "total_subdivision_refs": 4631,
+  "active_subdivision_refs": 4344,
+  "repeal_clause_subdivision_refs": 287,
+  "total_subdivision_faults": 213,
+  "repeal_clause_subdivision_faults": 69,
+  "by_kind": {
+    "inciso": 1819,
+    "literal": 1756,
+    "literalInInciso": 82,
+    "literalInNumeral": 26,
+    "numeral": 948
+  },
+  "by_match": {
+    "exactInciso": 1378,
+    "exactLiteral": 1671,
+    "exactLiteralInInciso": 76,
+    "exactLiteralInNumeral": 21,
+    "exactNumeral": 891,
+    "incisoAsLiteral": 244,
+    "incisoAsNumeral": 67,
+    "missing": 282,
+    "numeralAsLiteral": 1
+  },
+  "faults_by_kind": {
+    "inciso": 90,
+    "literal": 66,
+    "literalInInciso": 6,
+    "literalInNumeral": 4,
+    "numeral": 47
+  },
+  "constitution_kernel_checked_refs": 270,
+  "constitution_kernel_faults": 0,
+  "constitution_kernel_numeral_aliases": 10,
+  "corpus_kernel_checked_refs": 4631,
+  "corpus_kernel_checked_articles": 1864,
+  "corpus_kernel_faults": 213,
+  "corpus_kernel_repeal_faults": 69,
+  "corpus_kernel_numeral_aliases": 63
+}

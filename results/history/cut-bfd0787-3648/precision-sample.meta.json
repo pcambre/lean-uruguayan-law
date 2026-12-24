@@ -1,0 +1,8 @@
+{
+  "phase": 4,
+  "seed": 20261217,
+  "per_stratum": 30,
+  "full_corpus": false,
+  "cache_dir": ".cache/impo",
+  "norm_ids": []
+}

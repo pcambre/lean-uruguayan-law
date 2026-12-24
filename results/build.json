@@ -1,0 +1,9 @@
+{
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mode": "incremental",
+  "lean_num_threads": 2,
+  "data_shards": 7,
+  "check_shards": 76,
+  "elapsed_seconds": 196,
+  "built_at": "2026-12-11"
+}

@@ -1,0 +1,250 @@
+{
+  "description": "Hand-verified Phase 1 golden corpus for the Uruguayan Constitution and Disposiciones Transitorias y Especiales (checked directly against IMPO JSON).",
+  "phase": 1,
+  "norms": {
+    "constitucion/1967-1967": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": false,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "unrecognized_headings",
+        "duplicate_keys"
+      ],
+      "expected_counts_by_kind": {
+        "seccion": 19,
+        "capitulo": 75,
+        "articulo": 332
+      },
+      "expected_utf8_substrings": {
+        "articulo:1": "República Oriental del Uruguay",
+        "articulo:75": "ciudadanía legal"
+      },
+      "expected_article_sha256": {
+        "73": "50676b3a5060f26ebaf592a1d416fbb0cba07d910ae6356463366613021c3fee",
+        "74": "96529a5b43f32a3b96c5efbb683c977268a805caf13f54b62141db648e77ee54",
+        "75": "cceb4e30aa3d2fd1d62ac4b34c6bf7cd17aabce65bc8d424af39b65116bc067d",
+        "76": "b8eb074cc415510e957d1e88b645ceb84adfc783d0b1016d6719f245e4367314",
+        "80": "9932042930c853df9712333d4c9cde9a53d9fa524ff3f316912486d0f666353c",
+        "88": "fa1d6859f44c4a1265018db206f3d0461457d69c147a54c45cd5f3faf22fb055",
+        "90": "ae7e11873ff6cae52826cf68ac2434d785375cf1eb88b984cca8da99c5f885e9",
+        "94": "e717ee882d1b97cc42ad1793120de09d90bd184c9d8ba923ddfabe5308109b5d",
+        "98": "ac0249dd4d209fa0fd9a1d13b5359c20cc95d83b9fcfa6aa4eca80a75fdd7c46",
+        "104": "d431c1e3569deec7309b82c8f169ba11cda70be4ebb50757bc74a6464cdccff8",
+        "137": "fe2cd9f40e2b9bdf73a27c3fe8f16bd10fb704e20aaceb5a67ea32792df18329",
+        "138": "cacc4e7e059009ee229642096a52de9d51d6c18c9b89c1926fe78757038b44be",
+        "139": "7022dbf0f628c62dd36cac8a8ece5579f51cfd49144b4b94ddf94609ea21975a",
+        "140": "cad009bba4d9c18d546da6809cbb95dc7023474286f644747bcae40802e88cd1",
+        "141": "807a65a979a7b86193186f6782362ee94131731830ce8b2d0a0672932519e4f9",
+        "142": "fc77b668d4f1604ca82534e15562f7d483dc88a123aab49501760f73c9def58c",
+        "143": "dc146af6e9363272e6b0047f1fb5b665b3561c664199115ce00f1a28a0aaca14",
+        "144": "a43e9887dda03b6717445f41faf5cae49d706558e50df4e6a25f65a9e893c0c2",
+        "145": "072419847530ffcb23d3b94beaa6b4362b0e35d843ce753258c3921489926cc5",
+        "151": "dd87fe0fed1db1209e5e25e71d3c68657bb7fbfda0ae69966d134325527d03ae",
+        "152": "947838f5464fef1a69bf33de4e0eea64d12c78cc8764180858fc15a1562aa958",
+        "331": "582241844d2c7ec32cc6b32736e1574ba13a34c40add5aa98f02b29104322abd"
+      },
+      "checked_nodes": [
+        {
+          "kind": "articulo",
+          "nr": "1",
+          "live": true,
+          "parents": [["capitulo", "I"], ["seccion", "I"]],
+          "track_a_internal": [["articulo", "80"]],
+          "track_b_internal": []
+        },
+        {
+          "kind": "articulo",
+          "nr": "4",
+          "live": true,
+          "parents": [["capitulo", "II"], ["seccion", "I"]],
+          "track_a_internal": [["articulo", "80"]],
+          "track_b_internal": []
+        },
+        {
+          "kind": "articulo",
+          "nr": "31",
+          "live": true,
+          "parents": [["capitulo", "I"], ["seccion", "II"]],
+          "track_a_internal": [["articulo", "80"], ["articulo", "168"]],
+          "track_b_internal": [["articulo", "168"]]
+        },
+        {
+          "kind": "articulo",
+          "nr": "80",
+          "live": true,
+          "parents": [["capitulo", "IV"], ["seccion", "III"]],
+          "track_a_internal": [
+            ["articulo", "75"],
+            ["articulo", "77"],
+            ["articulo", "78"],
+            ["articulo", "89"],
+            ["articulo", "94"],
+            ["articulo", "151"],
+            ["articulo", "270"],
+            ["articulo", "322"],
+            ["seccion", "I"],
+            ["seccion", "II"]
+          ],
+          "track_b_internal": [
+            ["articulo", "77"],
+            ["articulo", "75"],
+            ["articulo", "78"],
+            ["seccion", "I"],
+            ["seccion", "II"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "82",
+          "live": true,
+          "parents": [["capitulo", "UNICO"], ["seccion", "IV"]],
+          "track_a_internal": [],
+          "track_b_internal": []
+        },
+        {
+          "kind": "articulo",
+          "nr": "85",
+          "live": true,
+          "parents": [["capitulo", "I"], ["seccion", "V"]],
+          "track_a_internal": [
+            ["articulo", "87"],
+            ["articulo", "133"],
+            ["articulo", "185"],
+            ["articulo", "256"],
+            ["articulo", "257"],
+            ["articulo", "258"],
+            ["articulo", "259"],
+            ["articulo", "260"],
+            ["articulo", "261"],
+            ["seccion", "VIII"]
+          ],
+          "track_b_internal": [
+            ["articulo", "87"],
+            ["articulo", "256"],
+            ["articulo", "257"],
+            ["articulo", "258"],
+            ["articulo", "259"],
+            ["articulo", "260"],
+            ["articulo", "261"],
+            ["seccion", "VIII"]
+          ]
+        },
+        {
+          "kind": "articulo",
+          "nr": "105",
+          "live": true,
+          "parents": [["capitulo", "II"], ["seccion", "VI"]],
+          "track_a_internal": [],
+          "track_b_internal": []
+        },
+        {
+          "kind": "articulo",
+          "nr": "332",
+          "live": true,
+          "parents": [["capitulo", "IV"], ["seccion", "XIX"]],
+          "track_a_internal": [],
+          "track_b_internal": []
+        }
+      ]
+    },
+    "disposiciones-transitorias-especiales-constitucion/1967-1967": {
+      "expected_encoding": "latin-1",
+      "expected_is_blob": true,
+      "expected_zero_diagnostics": [
+        "unknown_top_keys",
+        "unknown_article_keys",
+        "blob_gaps",
+        "duplicate_keys"
+      ],
+      "expected_counts_by_kind": {
+        "encabezado": 1,
+        "disposicion": 29
+      },
+      "expected_disposicion_labels": [
+        "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M",
+        "N", "O", "P", "Q", "R", "S", "T", "U", "V", "V'", "W", "X", "Y",
+        "Z", "Z'", "Z''"
+      ],
+      "expected_track_a_external_in_scope": [
+        ["constitucion/1967-1967", "seccion", "VIII"],
+        ["constitucion/1967-1967", "seccion", "IX"],
+        ["constitucion/1967-1967", "seccion", "X"],
+        ["constitucion/1967-1967", "seccion", "XI"],
+        ["constitucion/1967-1967", "seccion", "XIV"],
+        ["constitucion/1967-1967", "seccion", "XVII"]
+      ],
+      "checked_nodes": [
+        {
+          "kind": "disposicion",
+          "nr": "A",
+          "live": true,
+          "parents": [["encabezado", "UNICO"]],
+          "track_b_external": [],
+          "track_b_out_of_scope": []
+        },
+        {
+          "kind": "disposicion",
+          "nr": "B",
+          "live": true,
+          "parents": [["encabezado", "UNICO"]],
+          "track_b_external": [
+            ["constitucion/1967-1967", "seccion", "VIII"],
+            ["constitucion/1967-1967", "seccion", "IX"],
+            ["constitucion/1967-1967", "seccion", "X"],
+            ["constitucion/1967-1967", "seccion", "XI"],
+            ["constitucion/1967-1967", "seccion", "XVI"]
+          ],
+          "track_b_out_of_scope": []
+        },
+        {
+          "kind": "disposicion",
+          "nr": "J",
+          "live": true,
+          "parents": [["encabezado", "UNICO"]],
+          "track_b_external": [["constitucion/1967-1967", "articulo", "312"]],
+          "track_b_out_of_scope": [
+            ["Código de Procedimiento Civil", "articulo", "486"],
+            ["Código de Procedimiento Civil", "articulo", "487"]
+          ]
+        },
+        {
+          "kind": "disposicion",
+          "nr": "K",
+          "live": true,
+          "parents": [["encabezado", "UNICO"]],
+          "track_b_external": [["constitucion/1967-1967", "articulo", "247"]],
+          "track_b_out_of_scope": []
+        },
+        {
+          "kind": "disposicion",
+          "nr": "V'",
+          "live": true,
+          "parents": [["encabezado", "UNICO"]],
+          "track_b_external": [
+            ["constitucion/1967-1967", "articulo", "216"],
+            ["constitucion/1967-1967", "articulo", "256"],
+            ["constitucion/1967-1967", "articulo", "67"]
+          ],
+          "track_b_out_of_scope": []
+        },
+        {
+          "kind": "disposicion",
+          "nr": "Z'",
+          "live": true,
+          "parents": [["encabezado", "UNICO"]],
+          "track_b_external": [["constitucion/1967-1967", "articulo", "262"]],
+          "track_b_out_of_scope": []
+        },
+        {
+          "kind": "disposicion",
+          "nr": "Z''",
+          "live": true,
+          "parents": [["encabezado", "UNICO"]],
+          "track_b_external": [],
+          "track_b_out_of_scope": []
+        }
+      ]
+    }
+  }
+}

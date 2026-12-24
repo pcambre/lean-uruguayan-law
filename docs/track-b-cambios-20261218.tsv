@@ -1,0 +1,249 @@
+src_norm	src_nr	change	kind	target_norm	target_nr	cat	containers	n
+codigo-civil/16603-1994	1127	baja	articulo	codigo-civil/16603-1994	1	internal		1
+codigo-civil/16603-1994	1127	alta	articulo	Ley 10.783	1	oos		1
+codigo-civil/16603-1994	1966	baja	articulo	codigo-civil/16603-1994	4	internal		1
+codigo-civil/16603-1994	1966	alta	articulo	Ley 10.783	4	oos		1
+codigo-civil/16603-1994	2086	baja	articulo	codigo-civil/16603-1994	1	internal		1
+codigo-civil/16603-1994	2086	alta	articulo	Ley 10.783	1	oos		1
+codigo-civil/16603-1994	809	baja	articulo	codigo-civil/16603-1994	3	internal		1
+codigo-civil/16603-1994	809	alta	articulo	Ley 8.000	3	oos		1
+decretos-ley/10143-1942	12	baja	articulo	decretos-ley/10143-1942	18	internal		1
+decretos-ley/10143-1942	12	alta	articulo	ley de 16 de Marzo de 1934	18	oos		1
+decretos-ley/10143-1942	3	baja	articulo	decretos-ley/10143-1942	3	internal		1
+decretos-ley/10143-1942	3	baja	articulo	decretos-ley/10143-1942	4	internal		1
+decretos-ley/10143-1942	3	baja	articulo	decretos-ley/10143-1942	5	internal		1
+decretos-ley/10143-1942	3	alta	articulo	ley del 7 de Setiembre de 1938	3	oos		1
+decretos-ley/10143-1942	3	alta	articulo	ley del 7 de Setiembre de 1938	4	oos		1
+decretos-ley/10143-1942	3	alta	articulo	ley del 7 de Setiembre de 1938	5	oos		1
+decretos-ley/14190-1974	3	baja	articulo	decretos-ley/14190-1974	12	internal		1
+decretos-ley/14190-1974	3	alta	articulo	decretos-ley/14189-1974	12	external		1
+decretos-ley/14190-1974	5	baja	articulo	decretos-ley/14190-1974	427	internal		1
+decretos-ley/14190-1974	5	alta	articulo	decretos-ley/14189-1974	427	external		1
+decretos-ley/14747-1977	90	baja	articulo	decretos-ley/14747-1977	194	internal		1
+decretos-ley/14747-1977	90	alta	articulo	decretos-ley/14157-1974	194	external		1
+decretos-ley/15471-1983	6	baja	articulo	decretos-ley/15471-1983	2	internal		1
+decretos-ley/15471-1983	6	baja	articulo	decretos-ley/15471-1983	28	internal		1
+decretos-ley/15471-1983	6	alta	articulo	decretos-ley/14219-1974	114	external		1
+decretos-ley/15471-1983	6	alta	articulo	decretos-ley/14219-1974	2	external		1
+decretos-ley/15471-1983	6	alta	articulo	decretos-ley/14219-1974	28	external		1
+decretos/1-1993	1	baja	articulo	decretos/1-1993	46	internal		1
+decretos/1-1993	1	alta	articulo	leyes/15903-1987	46	external		1
+decretos/115-2018	148	baja	articulo	decretos/115-2018	18	internal		1
+decretos/115-2018	148	baja	articulo	decretos/115-2018	19	internal		1
+decretos/115-2018	148	alta	articulo	decretos/540-1971	18	external		1
+decretos/115-2018	148	alta	articulo	decretos/540-1971	19	external		1
+decretos/125-2002	1	baja	articulo	decretos/125-2002	3	internal		1
+decretos/125-2002	1	alta	articulo	<reglamentación>	3	oos		1
+decretos/133-2020	21	baja	articulo	decretos/133-2020	14-BIS	internal		1
+decretos/133-2020	21	alta	articulo	decretos/344-2008	14-BIS	external		1
+decretos/146-2009	3	baja	articulo	decretos/146-2009	7	internal		1
+decretos/146-2009	3	alta	articulo	leyes/18387-2008	7	external		1
+decretos/158-2017	1	baja	articulo	decretos/158-2017	45	internal		1
+decretos/158-2017	1	alta	articulo	leyes/17164-1999	45	external		1
+decretos/161-2014	1	baja	articulo	decretos/161-2014	13	internal		1
+decretos/161-2014	1	alta	articulo	decretos/166-2008	13	external		1
+decretos/182-2009	10	baja	articulo	decretos/182-2009	123	internal		1
+decretos/182-2009	10	alta	articulo	leyes/18387-2008	123	external		1
+decretos/182-2009	13	baja	articulo	decretos/182-2009	123	internal		1
+decretos/182-2009	13	alta	articulo	leyes/18387-2008	123	external		1
+decretos/191-2007	1	baja	articulo	decretos/191-2007	2	internal		1
+decretos/191-2007	1	alta	articulo	tocaf-historical	2	oos		1
+decretos/192-1987	5	baja	articulo	decretos/192-1987	144	internal		1
+decretos/192-1987	5	alta	articulo	leyes/13728-1968	144	external		1
+decretos/192-1987	6	baja	articulo	decretos/192-1987	144	internal		1
+decretos/192-1987	6	alta	articulo	leyes/13728-1968	144	external		1
+decretos/206-2010	6	baja	articulo	decretos/206-2010	31	internal		1
+decretos/206-2010	6	alta	articulo	leyes/18191-2007	31	external		1
+decretos/206-2010	7	baja	articulo	decretos/206-2010	31	internal		1
+decretos/206-2010	7	alta	articulo	leyes/18191-2007	31	external		1
+decretos/223-2001	11	baja	articulo	decretos/223-2001	74	internal		1
+decretos/223-2001	11	alta	articulo	leyes/17292-2001	74	external		1
+decretos/238-1995	1	baja	articulo	decretos/238-1995	1-T	internal		1
+decretos/238-1995	1	alta	articulo	T.O. 1991	1	oos		1
+decretos/275-2017	1	baja	articulo	decretos/275-2017	291	internal		1
+decretos/275-2017	1	alta	articulo	leyes/19355-2015	291	external		1
+decretos/276-2020	6	baja	articulo	decretos/276-2020	54	internal		1
+decretos/276-2020	6	alta	articulo	leyes/19775-2019	54	external		1
+decretos/276-2020	6	alta	articulo	leyes/19775-2019	87	external		1
+decretos/317-2025	19	baja	articulo	decretos/317-2025	7	internal		1
+decretos/317-2025	19	alta	articulo	<ordenanza>	7	oos		1
+decretos/335-1990	11	baja	articulo	decretos/335-1990	252	internal		1
+decretos/335-1990	11	alta	articulo	leyes/16060-1989	252	external		1
+decretos/356-1976	7	baja	articulo	decretos/356-1976	50	internal		1
+decretos/356-1976	7	baja	articulo	decretos/356-1976	55-L	internal		1
+decretos/356-1976	7	alta	articulo	leyes/13963-1971	50	external		1
+decretos/356-1976	7	alta	articulo	leyes/13963-1971	55	external		1
+decretos/379-1993	1	baja	articulo	decretos/379-1993	5	internal		1
+decretos/379-1993	1	alta	articulo	decretos/269-1978	1-5	external		1
+decretos/381-2009	20	baja	articulo	decretos/381-2009	25	internal		1
+decretos/381-2009	20	alta	articulo	leyes/18412-2008	25	external		1
+decretos/403-2023	1	baja	articulo	decretos/403-2023	3	internal		1
+decretos/403-2023	1	alta	articulo	leyes/18396-2008	3	external		1
+decretos/485-1976	2	baja	articulo	decretos/485-1976	477	internal		1
+decretos/485-1976	2	baja	articulo	decretos/485-1976	478	internal		1
+decretos/485-1976	2	baja	articulo	decretos/485-1976	479	internal		1
+decretos/485-1976	2	baja	articulo	decretos/485-1976	480	internal		1
+decretos/485-1976	2	alta	articulo	decreto 353/973	477	oos		1
+decretos/485-1976	2	alta	articulo	decreto 353/973	478	oos		1
+decretos/485-1976	2	alta	articulo	decreto 353/973	479	oos		1
+decretos/485-1976	2	alta	articulo	decreto 353/973	480	oos		1
+decretos/619-1992	3	baja	articulo	decretos/619-1992	2	internal		1
+decretos/619-1992	3	baja	articulo	decretos/619-1992	3	internal		1
+decretos/619-1992	3	baja	articulo	decretos/619-1992	4	internal		1
+decretos/619-1992	3	alta	articulo	decretos/371-1970	2	external		1
+decretos/619-1992	3	alta	articulo	decretos/371-1970	3	external		1
+decretos/619-1992	3	alta	articulo	decretos/371-1970	4	external		1
+decretos/639-1980	1	baja	articulo	decretos/639-1980	6	internal		1
+decretos/639-1980	1	alta	articulo	<reglamentación>	6	oos		1
+decretos/67-2005	14	baja	articulo	decretos/67-2005	71	internal		1
+decretos/67-2005	14	alta	articulo	leyes/17738-2004	71	external		1
+decretos/67-2005	27	baja	articulo	decretos/67-2005	12	internal		1
+decretos/67-2005	27	alta	articulo	<ordenanza>	12	oos		1
+decretos/825-2008	4	baja	articulo	decretos/825-2008	67	internal		1
+decretos/825-2008	4	alta	articulo	leyes/18396-2008	67	external		1
+decretos/951-1975	20	baja	articulo	decretos/951-1975	14	internal		1
+decretos/951-1975	20	baja	articulo	decretos/951-1975	27	internal		1
+decretos/951-1975	20	alta	articulo	decretos-ley/14411-1975	14	external		1
+decretos/951-1975	20	alta	articulo	decretos-ley/14411-1975	27	external		1
+decretos/98-1994	33	baja	articulo	decretos/98-1994	10	internal		1
+decretos/98-1994	33	baja	articulo	decretos/98-1994	52	internal		1
+decretos/98-1994	33	alta	articulo	Acto Institucional Nº 13	10	oos		1
+decretos/98-1994	33	alta	articulo	Acto Institucional Nº 9	52	oos		1
+leyes/10511-1944	7	baja	articulo	leyes/10511-1944	52	internal		1
+leyes/10511-1944	7	alta	articulo	Carta Orgánica	52	oos		1
+leyes/10789-1946	23	baja	articulo	leyes/10789-1946	53	internal		1
+leyes/10789-1946	23	baja	articulo	leyes/10789-1946	59	internal		1
+leyes/10789-1946	23	alta	articulo	leyes/7812-1925	53	external		1
+leyes/10789-1946	23	alta	articulo	leyes/7812-1925	59	external		1
+leyes/10808-1946	163	baja	articulo	leyes/10808-1946	341	internal		1
+leyes/10808-1946	163	alta	articulo	leyes/10050-1941	341	external		1
+leyes/10976-1947	14	baja	articulo	leyes/10976-1947	52	internal		1
+leyes/10976-1947	14	alta	articulo	Carta Orgánica del Banco Hipotecario del Uruguay	52	oos		1
+leyes/11182-1948	1	baja	articulo	leyes/11182-1948	10	internal		2
+leyes/11182-1948	1	baja	articulo	leyes/11182-1948	13	internal		1
+leyes/11182-1948	1	baja	articulo	leyes/11182-1948	2	internal		1
+leyes/11182-1948	1	baja	articulo	leyes/11182-1948	20	internal		1
+leyes/11182-1948	1	baja	articulo	leyes/11182-1948	6	internal		1
+leyes/11182-1948	1	baja	articulo	leyes/11182-1948	8	internal		1
+leyes/11182-1948	1	baja	articulo	leyes/11182-1948	9	internal		1
+leyes/11182-1948	1	alta	articulo	Ley 10.014	2	oos		1
+leyes/11182-1948	1	alta	articulo	Ley 10.014	8	oos		1
+leyes/11182-1948	1	alta	articulo	Ley 11.430	10	oos		1
+leyes/11182-1948	1	alta	articulo	Ley 3.057	6	oos		1
+leyes/11182-1948	1	alta	articulo	Ley 3.057	9	oos		1
+leyes/11182-1948	1	alta	articulo	Ley 6.894	13	oos		1
+leyes/11182-1948	1	alta	articulo	Ley 7.986	20	oos		1
+leyes/11182-1948	1	alta	articulo	leyes/9940-1940	10	external		1
+leyes/11584-1950	2	baja	articulo	leyes/11584-1950	18	internal		1
+leyes/11584-1950	2	alta	articulo	leyes/8153-1927	18	external		1
+leyes/11925-1953	63	baja	articulo	leyes/11925-1953	160	internal		1
+leyes/11925-1953	63	alta	articulo	codigo-penal/9155-1933	160	external		1
+leyes/12049-1953	2	baja	articulo	leyes/12049-1953	36	internal		1
+leyes/12049-1953	2	alta	articulo	leyes/6962-1919	36	external		1
+leyes/12071-1953	3	baja	articulo	leyes/12071-1953	282	internal		1
+leyes/12071-1953	3	alta	articulo	leyes/10050-1941	282	external		1
+leyes/12079-1953	37	baja	articulo	leyes/12079-1953	224	internal		1
+leyes/12079-1953	37	alta	articulo	leyes/11923-1953	224	external		1
+leyes/12079-1953	38	baja	articulo	leyes/12079-1953	255	internal		1
+leyes/12079-1953	38	alta	articulo	leyes/11923-1953	255	external		1
+leyes/12079-1953	40	baja	articulo	leyes/12079-1953	228	internal		1
+leyes/12079-1953	40	alta	articulo	leyes/11923-1953	228	external		1
+leyes/12079-1953	44	baja	articulo	leyes/12079-1953	244	internal		2
+leyes/12079-1953	44	alta	articulo	leyes/11923-1953	244	external		2
+leyes/12276-1956	12	baja	articulo	leyes/12276-1956	237	internal		1
+leyes/12276-1956	12	alta	articulo	leyes/11923-1953	237	external		1
+leyes/12381-1957	5	baja	articulo	leyes/12381-1957	178	internal		1
+leyes/12381-1957	5	alta	articulo	leyes/11923-1953	178	external		1
+leyes/12950-1961	20	baja	articulo	leyes/12950-1961	54	internal		1
+leyes/12950-1961	20	alta	articulo	leyes/12463-1957	54	external		1
+leyes/12990-1961	3	baja	articulo	leyes/12990-1961	82	internal		1
+leyes/12990-1961	3	baja	articulo	leyes/12990-1961	83	internal		1
+leyes/12990-1961	3	alta	articulo	leyes/10808-1946	82	external		1
+leyes/12990-1961	3	alta	articulo	leyes/10808-1946	83	external		1
+leyes/13106-1962	2	baja	articulo	leyes/13106-1962	5	internal		1
+leyes/13106-1962	2	alta	articulo	leyes/12839-1960	5	external		1
+leyes/13318-1964	207	baja	articulo	leyes/13318-1964	424	internal		1
+leyes/13318-1964	207	alta	articulo	codigo-comercio/817-1865	424	external		1
+leyes/13454-1965	2	baja	articulo	leyes/13454-1965	27	internal		1
+leyes/13454-1965	2	alta	articulo	leyes/13292-1964	27	external		1
+leyes/13737-1969	224	baja	articulo	leyes/13737-1969	355	internal		1
+leyes/13737-1969	224	alta	articulo	leyes/13640-1967	355	external		1
+leyes/13738-1969	4	baja	articulo	leyes/13738-1969	30	internal		1
+leyes/13738-1969	4	alta	articulo	leyes/13659-1968	30	external		1
+leyes/13870-1970	5	baja	articulo	leyes/13870-1970	10	internal		1
+leyes/13870-1970	5	baja	articulo	leyes/13870-1970	28	internal		1
+leyes/13870-1970	5	baja	articulo	leyes/13870-1970	29	internal		1
+leyes/13870-1970	5	alta	articulo	leyes/13659-1968	10	external		1
+leyes/13870-1970	5	alta	articulo	leyes/13659-1968	19	external		1
+leyes/13870-1970	5	alta	articulo	leyes/13659-1968	27	external		1
+leyes/13870-1970	5	alta	articulo	leyes/13659-1968	28	external		1
+leyes/13870-1970	5	alta	articulo	leyes/13659-1968	29	external		1
+leyes/13870-1970	5	alta	articulo	leyes/13659-1968	31	external		1
+leyes/13870-1970	5	alta	articulo	leyes/13659-1968	90	external		1
+leyes/13870-1970	5	alta	articulo	leyes/13659-1968	94	external		1
+leyes/14050-1971	2	baja	articulo	leyes/14050-1971	45	internal		1
+leyes/14050-1971	2	baja	articulo	leyes/14050-1971	64	internal		1
+leyes/14050-1971	2	alta	articulo	leyes/13963-1971	45	external		1
+leyes/14050-1971	2	alta	articulo	leyes/13963-1971	64	external		1
+leyes/14050-1971	5	baja	articulo	leyes/14050-1971	45	internal		1
+leyes/14050-1971	5	alta	articulo	leyes/13963-1971	45	external		1
+leyes/14057-1972	84	baja	articulo	leyes/14057-1972	172	internal		1
+leyes/14057-1972	84	baja	articulo	leyes/14057-1972	52	internal		1
+leyes/14057-1972	84	alta	articulo	Código de Legislación Aeronáutica	172	oos		1
+leyes/14057-1972	84	alta	articulo	Código de Legislación Aeronáutica	52	oos		1
+leyes/15799-1985	7	baja	articulo	leyes/15799-1985	16	internal		1
+leyes/15799-1985	7	baja	articulo	leyes/15799-1985	17	internal		1
+leyes/15799-1985	7	baja	articulo	leyes/15799-1985	18	internal		1
+leyes/15799-1985	7	baja	articulo	leyes/15799-1985	19	internal		1
+leyes/15799-1985	7	baja	articulo	leyes/15799-1985	63	internal		1
+leyes/15799-1985	7	alta	articulo	decretos-ley/14219-1974	16	external		1
+leyes/15799-1985	7	alta	articulo	decretos-ley/14219-1974	17	external		1
+leyes/15799-1985	7	alta	articulo	decretos-ley/14219-1974	18	external		1
+leyes/15799-1985	7	alta	articulo	decretos-ley/14219-1974	19	external		1
+leyes/15799-1985	7	alta	articulo	decretos-ley/14219-1974	63	external		1
+leyes/16320-1992	464	baja	articulo	leyes/16320-1992	10	internal		1
+leyes/16320-1992	464	alta	articulo	Acto Institucional Nº 13	10	oos		1
+leyes/17016-1998	7	baja	articulo	leyes/17016-1998	68	internal		1
+leyes/17016-1998	7	alta	articulo	decretos-ley/14294-1974	68	external		1
+leyes/17519-2002	2	baja	articulo	leyes/17519-2002	18	internal		1
+leyes/17519-2002	2	alta	articulo	leyes/17345-2001	18	external		1
+leyes/17951-2006	13	baja	articulo	leyes/17951-2006	310	internal		1
+leyes/17951-2006	13	alta	articulo	codigo-penal/9155-1933	310	external		1
+leyes/17951-2006	13	alta	articulo	codigo-penal/9155-1933	316	external		1
+leyes/17951-2006	13	alta	articulo	codigo-penal/9155-1933	317	external		1
+leyes/17951-2006	13	alta	articulo	codigo-penal/9155-1933	318	external		1
+leyes/18187-2007	4	baja	articulo	leyes/18187-2007	70	internal		1
+leyes/18187-2007	4	alta	articulo	leyes/11029-1948	70	external		1
+leyes/18731-2011	23	baja	articulo	leyes/18731-2011	41	internal		1
+leyes/18731-2011	23	alta	articulo	decretos-ley/14407-1975	41	external		1
+leyes/18771-2011	9	baja	articulo	leyes/18771-2011	114	internal		1
+leyes/18771-2011	9	alta	articulo	tocaf-historical	114	oos		1
+leyes/19775-2019	146	baja	articulo	leyes/19775-2019	310	internal		1
+leyes/19775-2019	146	alta	articulo	codigo-penal/9155-1933	310	external		1
+leyes/19848-2019	10	baja	articulo	leyes/19848-2019	44	internal		1
+leyes/19848-2019	10	alta	articulo	leyes/18362-2008	44	external		1
+leyes/5392-1916	5	baja	articulo	leyes/5392-1916	1545	internal		1
+leyes/5392-1916	5	alta	articulo	codigo-comercio/817-1865	1545	external		1
+leyes/7978-1926	8	baja	articulo	leyes/7978-1926	79	internal		1
+leyes/7978-1926	8	alta	articulo	leyes/7690-1924	79	external		1
+leyes/8153-1927	29	baja	articulo	leyes/8153-1927	1782	internal		1
+leyes/8153-1927	29	baja	articulo	leyes/8153-1927	2037	internal		1
+leyes/8153-1927	29	alta	articulo	codigo-civil/16603-1994	1782	external		1
+leyes/8153-1927	29	alta	articulo	codigo-civil/16603-1994	2037	external		1
+leyes/8912-1932	3	baja	articulo	leyes/8912-1932	91	internal		1
+leyes/8912-1932	3	alta	articulo	leyes/7812-1925	91	external		1
+leyes/9196-1934	21	baja	articulo	leyes/9196-1934	18-BIS	internal		1
+leyes/9196-1934	21	alta	articulo	ley de 6 de Octubre de 1919	18-BIS	oos		1
+leyes/9196-1934	21	alta	articulo	ley de 6 de Octubre de 1919	26	oos		1
+leyes/9358-1934	1	baja	articulo	leyes/9358-1934	31	internal		1
+leyes/9358-1934	1	alta	articulo	ley del 17 de Octubre de 1928	31	oos		1
+leyes/9538-1935	2	baja	articulo	leyes/9538-1935	63	internal		1
+leyes/9538-1935	2	baja	articulo	leyes/9538-1935	64	internal		1
+leyes/9538-1935	2	alta	articulo	Ley Accidentes del Trabajo	63	oos		1
+leyes/9538-1935	2	alta	articulo	Ley Accidentes del Trabajo	64	oos		1
+leyes/9743-1937	1	baja	articulo	leyes/9743-1937	8	internal		1
+leyes/9743-1937	1	alta	articulo	leyes/9196-1934	8	external		1
+leyes/9784-1938	7	baja	articulo	leyes/9784-1938	33	internal		1
+leyes/9784-1938	7	baja	articulo	leyes/9784-1938	75	internal		1
+leyes/9784-1938	7	alta	articulo	leyes/7690-1924	33	external		1
+leyes/9784-1938	7	alta	articulo	leyes/7690-1924	75	external		1

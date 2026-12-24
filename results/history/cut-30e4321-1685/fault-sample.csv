@@ -1,0 +1,130 @@
+fault_id,seed,identity,scope,src_norm,src_nr,target_norm,target_kind,target_nr,occurrence,detail
+F001,20261216,8d0e44306490334cbafc,external_node_ambiguous,codigo-aduanero/19276-2014,251,codigo-general-proceso/15982-1988,capitulo,II,1,á por lo dispuesto en el Capítulo II del Título V del Código General del Proceso en cuanto fue
+F002,20261216,24c40dd747fb2c753939,external_node,codigo-aguas/14859-1978,42,codigo-rural/10024-1941,articulo,364,1,quirido al amparo de los artículos 364 y 365 del Código Rural. El uso y aprovechamiento d
+F003,20261216,5cd4fdb7d9ca980f2e13,external_node,codigo-aguas/14859-1978,42,codigo-rural/10024-1941,articulo,365,1,quirido al amparo de los artículos 364 y 365 del Código Rural. El uso y aprovechamiento d
+F004,20261216,a04beb38fb135cba141e,internal_ambiguous,codigo-civil/16603-1994,947,codigo-civil/16603-1994,capitulo,III,1,"Lo dispuesto en el Capítulo III, Título II del Libro Cuarto, sobre las obligaciones condicionales y a pl"
+F005,20261216,8605bea9357dcdad5a29,internal_ambiguous,codigo-civil/16603-1994,1168,codigo-civil/16603-1994,capitulo,I,1,"es e indivisibles, en el Capítulo I, Título II del Libro Cuarto. (Artículo 1384, inciso 2o.). El heredero be"
+F006,20261216,26405b94d53818d6ba80,internal_ambiguous,codigo-civil/16603-1994,1313,codigo-civil/16603-1994,capitulo,IV,1,de las enumeradas en el Capítulo IV del siguiente Título. (Artículo 2176). (*)
+F007,20261216,0a1d7f5e7a8fefb3640e,internal,codigo-proceso-penal-2017/19293-2014,81-BIS,codigo-proceso-penal-2017/19293-2014,articulo,344-BIS,1,"n privación de libertad (artículo 344 BIS), extorsión (artículo 345) y secuestro (artí"
+F008,20261216,ada9e0bf2cc170e74116,internal,codigo-rural/10024-1941,206,codigo-rural/10024-1941,seccion,III,1,"enas a que se refiere el Capítulo III, Sección III, de este Código."
+F009,20261216,8fa0db240389e5fe3979,internal,codigo-rural/10024-1941,290,codigo-rural/10024-1941,seccion,XVI,1,"nte tienen: A) Título I. Sección XVI. ""Tabladas, Corrales de Abasto y Mataderos""."
+F010,20261216,c7ba4884c5b653f3200b,external_node_ambiguous,codigo-rural/10024-1941,51,codigo-civil/16603-1994,seccion,II,1,"ativas del Código Civil, Sección II, Título IV, Libro II, ""De las Servidumbres de paso"" (artículos 58"
+F011,20261216,fc410b88204d4e20e39f,external_node,decretos-ley/14189-1974,279,decretos/418-1973,articulo,247,1,", artículos 235 a 242, y artículo 247, decreto N.o 418/973, de 8 de junio de 1973"
+F012,20261216,29d8e13c7641661c2e5a,external_node,decretos-ley/14219-1974,102,leyes/13659-1968,seccion,I,1,"das en el Capítulo VII y Sección I del Capítulo VIII, los contratos de arrendamientos celebrados"
+F013,20261216,e49797abc84e83d8b01e,internal,decretos-ley/14250-1974,6,decretos-ley/14250-1974,capitulo,VI,1,"inciso b, cláusula 3 del Capítulo VI de los Contratos de Préstamos, en las condic"
+F014,20261216,a650cf9e6c660c4a63c7,external_node,decretos-ley/14252-1974,216,decretos-ley/14165-1974,articulo,9,1,"to a que se refieren los artículos 9° y siguientes de la Ley Nº 14.165, de 7 de ma"
+F015,20261216,0045e6b1241c0107114f,internal,decretos-ley/14266-1974,12,decretos-ley/14266-1974,articulo,119,1,"quileres que conforme al artículo 119 de la primera ley citada, serán abonados con"
+F016,20261216,ed2056553dde72e286a0,internal,decretos-ley/14550-1976,10,decretos-ley/14550-1976,articulo,482,1,"cicio 1976, con cargo al artículo 482 de referencia."
+F017,20261216,9022c21a0b3142d1775d,internal,decretos-ley/14747-1977,90,decretos-ley/14747-1977,articulo,194,1,ido en el literal D) del artículo 194. Esta bonificación sólo beneficiará a quiéne
+F018,20261216,92c3bd7934bc780e33c6,internal,decretos-ley/15471-1983,6,decretos-ley/15471-1983,articulo,28,1,"aciones previstas en los artículos 2º, 28 con excepción de las situaciones referidas e"
+F019,20261216,1709457bee44d8a3a7ce,internal,decretos/1-1993,1,decretos/1-1993,articulo,46,1,cados tales Preventivos (artículo 46). (*)
+F020,20261216,0c74158ec7f291e44bd9,external_node,decretos/124-2010,1,decretos/110-1982,articulo,30,1,Modifícase el artículo 30 del Decreto Reglamentario N° 110/82 de 26 de
+F021,20261216,f91daca459326d92b961,internal,decretos/141-2026,34,decretos/141-2026,articulo,699,1,erdo a lo previsto en el artículo 699 referido. El Consejo Fiscal Autónomo tendrá
+F022,20261216,b8d36bf88d8351622452,internal,decretos/141-2026,34,decretos/141-2026,articulo,699,1,previsto en el referido artículo 699 en que podrá ser aumentado el máximo anual d
+F023,20261216,2b89a0261a8df47e4c46,internal,decretos/146-2009,3,decretos/146-2009,articulo,7,1,equisito impuesto por el artículo 7° numeral 4.
+F024,20261216,1a620bc5dbfa09b2a7ca,external_node,decretos/148-2007,70,decretos-ley/14411-1975,articulo,63,1,1 del inciso segundo del artículo 63°. Cuando los beneficios salariales a que refi
+F025,20261216,0ae1521408fe24a8b8a6,external_node_ambiguous,decretos/15-2024,1,codigo-aeronautico/14305-1974,capitulo,II,1,ase el Reglamento de los Capítulos II (Servicios de Transporte Aéreo Público) y II
+F026,20261216,8de9c496e4da52020054,external_node,decretos/150-2007,129,leyes/16906-1998,articulo,61,1,"horro a que refieren los artículos 61º y siguientes del Título que se reglamenta, a"
+F027,20261216,5204c5cde24c47077c58,internal,decretos/158-2017,1,decretos/158-2017,articulo,45,1,e Anulación de Patentes (Art. 45); Segundos Títulos.
+F028,20261216,21f6bd0942dfd774fe71,internal,decretos/182-2009,10,decretos/182-2009,articulo,123,1,ndico o del interventor (artículo 123 numeral 6) o del informe requerido de confor
+F029,20261216,5616299cc663ecadaba6,internal,decretos/182-2009,13,decretos/182-2009,articulo,123,1,ndico o del interventor (artículo 123 numeral 6) o del informe requerido de confor
+F030,20261216,044cc746f1069a82e52f,internal,decretos/202-2024,15,decretos/202-2024,articulo,16,1,administrados por ARCE. Artículo 16 (Potestad sancionatoria).- ARCE elaborará pa
+F031,20261216,28a42a4905d49fc363d7,internal,decretos/223-2001,11,decretos/223-2001,articulo,74,1,urídicos previstos en el art. 74 y modificaciones de autoridades conforme art
+F032,20261216,4ddd24e88a321dd31fec,internal,decretos/228-2023,15,decretos/228-2023,articulo,77,1,iones del literal E) del artículo 77 referido o del inciso segundo del literal B)
+F033,20261216,da8cff239551823665b1,internal,decretos/275-2017,1,decretos/275-2017,articulo,291,1,Guía de tránsito Avícola Art. 291); e) Las partes de faena y planillas de rema
+F034,20261216,f744615c622643b09747,internal,decretos/276-2020,6,decretos/276-2020,articulo,54,1,"nte a lo previsto en los artículos 54 (Requisitos), 87 (Prohibiciones) y los aspec"
+F035,20261216,ca254be88315a3470b50,external_node_ambiguous,decretos/294-2013,1,leyes/18437-2008,capitulo,I,1,"para la educación toda. (Capítulo I y II, Ley 18.437)."
+F036,20261216,016f47df137db35dff4b,external_node_ambiguous,decretos/294-2013,1,leyes/18437-2008,capitulo,II,1,"para la educación toda. (Capítulo I y II, Ley 18.437)."
+F037,20261216,b2cf5475d88a63f7eab1,external_node_ambiguous,decretos/30-2003,42,codigo-penal/9155-1933,capitulo,IV,1,"ítulo IV, excluyendo los Capítulos IV y V del Código Penal y arts. 8º, 9º y 30 de la l"
+F038,20261216,7ff63d5034a3bdca5f7f,external_node_ambiguous,decretos/30-2003,42,codigo-penal/9155-1933,capitulo,V,1,"ítulo IV, excluyendo los Capítulos IV y V del Código Penal y arts. 8º, 9º y 30 de la l"
+F039,20261216,ae8f708a318263fbcf09,external_node_ambiguous,decretos/317-2010,12,leyes/18315-2008,seccion,I,1,"averiguación de delitos, Sección I, Denuncia, Artículos 92 a 111)."
+F040,20261216,52d269f558abb37cfae6,internal,decretos/32-2021,6,decretos/32-2021,capitulo,II,1,"to, serán aplicables los Capítulos II (Transporte) o IV (Documentación de tenencia"
+F041,20261216,3e77153c9cf47e411d94,external_node,decretos/323-2001,1,leyes/17292-2001,seccion,VII,1,"ones que se amparen a la Sección VII, Titulo III de la Ley Nº 17.292 del 25 de enero de 2001,"
+F042,20261216,b7cca48e7b6ecab32d33,external_node,decretos/323-2001,25,leyes/17292-2001,seccion,VII,1,"orizontal previsto en la sección VII, titulo III, de la ley que se reglamenta. A tal efecto s"
+F043,20261216,cfffc3bebea29c02ae39,internal,decretos/335-1990,10,decretos/335-1990,articulo,159,1,to por el numeral 8º del artículo 159.
+F044,20261216,dd9c1ed24aa672cc70cc,internal,decretos/335-1990,11,decretos/335-1990,articulo,252,1,istrativo previsto en el artículo 252. El órgano estatal de control fijará un térm
+F045,20261216,373861a4d7e7492536ef,external_node,decretos/335-1990,3,leyes/16060-1989,seccion,VI,1,los indicados en la sub sección VI de la sección V del capitulo II de la Ley que se reglamenta.- Las obligacion
+F046,20261216,0dd88288185487238a9a,internal,decretos/354-1999,24,decretos/354-1999,capitulo,V,1,e indican en el presente Capítulo V así como en el Capítulo VI de este decreto.
+F047,20261216,5761692cb4312739e289,internal,decretos/354-1999,24,decretos/354-1999,capitulo,VI,1,apítulo V así como en el Capítulo VI de este decreto. La Junta Asesora abrirá los
+F048,20261216,c9031328053a16535643,external_node_ambiguous,decretos/354-1999,1,codigo-penal/9155-1933,capitulo,IV,1,"ítulo IV, excluyendo los Capítulos IV y V del Código Penal), y contra la Economía y la"
+F049,20261216,96d1d4defa9771797545,external_node_ambiguous,decretos/354-1999,1,codigo-penal/9155-1933,capitulo,V,1,"ítulo IV, excluyendo los Capítulos IV y V del Código Penal), y contra la Economía y la"
+F050,20261216,9eef1f3b52cb7121978e,internal,decretos/364-2007,9,decretos/364-2007,capitulo,VIII,1,Capítulo VIII- De la Cancelación de los Proyectos declarad
+F051,20261216,237df7ef3954396fd04f,internal,decretos/408-2008,4,decretos/408-2008,articulo,337,1,"das en el literal b) del artículo 337 de la norma legal citada, siempre que al mom"
+F052,20261216,57ff55e6f13ac785aa18,internal,decretos/413-2023,73,decretos/413-2023,articulo,122,1,"revisto en el mencionado artículo 122 y en el artículo 68 del Decreto N° 399/995,"
+F053,20261216,162f05f13353a41e984d,internal,decretos/413-2023,96,decretos/413-2023,articulo,107,1,ados conforme dispone el artículo 107 del presente Decreto o su integración al hab
+F054,20261216,05f896185b58da5669ad,internal,decretos/442-2011,10,decretos/442-2011,articulo,2,1,"cálculos definidos en el artículo 2° y elaborará, en conjunto con la Corporación"
+F055,20261216,75e37e7cb814d60a67ec,external_node_ambiguous,decretos/452-1988,4,leyes/15939-1987,capitulo,I,1,bosques en el Título IV. Capítulo I de la ley 15.939 y su respectiva reglamentac
+F056,20261216,60e1150e6776c6ef47e0,internal,decretos/558-1978,2,decretos/558-1978,articulo,23,1,"ación"", previstos en los artículos 23º, 25º, 26º y 27º del Título XXIX se denunciarán tales infracc"
+F057,20261216,83598dba4e0e5283ad6a,internal,decretos/558-1978,2,decretos/558-1978,articulo,25,1,"ación"", previstos en los artículos 23º, 25º, 26º y 27º del Título XXIX se denunciarán tales infracc"
+F058,20261216,fe755c9473f623b58e35,internal,decretos/558-1978,2,decretos/558-1978,articulo,26,1,"ación"", previstos en los artículos 23º, 25º, 26º y 27º del Título XXIX se denunciarán tales infracc"
+F059,20261216,e0d7015af41385df23f0,internal,decretos/558-1978,2,decretos/558-1978,articulo,27,1,"ación"", previstos en los artículos 23º, 25º, 26º y 27º del Título XXIX se denunciarán tales infracc"
+F060,20261216,f2afcf3650d8f185a2ec,internal,decretos/614-1992,2,decretos/614-1992,articulo,17-BIS,1,raciones previstas en el artículo 17 bis a que se refiere el artículo 2 de la ley 16.
+F061,20261216,f9db47d9a466f6d3e8db,internal,decretos/614-2008,10,decretos/614-2008,articulo,47,1,"cisos 4° y 5° del citado artículo 47, en la redacción dada por el artículo 20 de"
+F062,20261216,2e4cbae821b80788417a,internal,decretos/614-2008,10,decretos/614-2008,articulo,47,1,"cisos 4° y 5° del citado artículo 47, en lugar del representante de los concursan"
+F063,20261216,30d4808bd886c42b9a46,external_node_ambiguous,decretos/647-1979,1,codigo-aeronautico/14305-1974,capitulo,III,1,se la Reglamentación del Capítulo III -Registro Nacional de Aeronaves- del Título
+F064,20261216,f5f20f3465d4bdae611d,internal,decretos/69-2019,2,decretos/69-2019,articulo,26,1,"to de Gasto ""042.108""); ""ARTÍCULO 26"", Artículo 26 de la Ley N° 16.170 de 28 de d"
+F065,20261216,eb1f8d2bf308f2bfca5c,internal,decretos/69-2019,2,decretos/69-2019,articulo,302,1,"la redacción dada por el Artículo 302 de la Ley N° ocupados o vacantes, que tendrá"
+F066,20261216,4022351d5a2984e12c5a,internal,leyes/10751-1946,21,leyes/10751-1946,articulo,69,1,siciones pertinentes del artículo 69 de su ley orgánica.
+F067,20261216,580a0fd03d5950cec573,internal,leyes/10793-1946,6,leyes/10793-1946,articulo,100,1,e del sueldo respectivo (artículo 100).
+F068,20261216,3e940de1572d22dcd02e,internal,leyes/10793-1946,17,leyes/10793-1946,capitulo,V,1,"por lo dispuesto por el Libro III, Título VI, Capítulo V; Sección II del Código Civil; B) Las adjudic"
+F069,20261216,6b6d07f82db8977b36ad,external_node_ambiguous,leyes/10793-1946,17,codigo-civil/16603-1994,seccion,II,1,", Título VI, Capítulo V; Sección II del Código Civil; B) Las adjudicaciones hech"
+F070,20261216,95af516c54d0656b8eea,internal,leyes/10808-1946,163,leyes/10808-1946,articulo,341,1,", y que el inciso A) del artículo 341, que pasa a ser 344, queda redactado en la s"
+F071,20261216,db1bb1024dc1fad80bf5,internal,leyes/10940-1947,51,leyes/10940-1947,capitulo,VII,1,la forma prevista en el Capítulo VII de la ley.
+F072,20261216,fe4f0cb10dad5635c86b,internal,leyes/12070-1953,19,leyes/12070-1953,articulo,50,1,establecido en el citado artículo 50 de las referidas disposiciones. Las vacantes
+F073,20261216,a64ac30d939c19c3cea1,internal,leyes/12276-1956,12,leyes/12276-1956,articulo,237,1,ones a que se refiere el artículo 237 y en forma proporcional al volumen de cada u
+F074,20261216,d4217b2fe734cde741ee,internal,leyes/12950-1961,20,leyes/12950-1961,articulo,54,1,"artículo 23, inciso j) y artículo 54; 11.708, de 17 de setiembre de 1951; 12.155,"
+F075,20261216,a77af93bafd38b6a3115,internal,leyes/13318-1964,207,leyes/13318-1964,articulo,424,1,"ades establecidas por el artículo 424 y artículo 5.o de la ley N.o 2.230, de 2 de"
+F076,20261216,85ffe27677161e39cc36,external_node,leyes/13320-1964,125,leyes/12802-1960,articulo,161,1,"rdo a lo dispuesto en el artículo 161 de la ley Nº 12.802, de 30 de noviembre de 1"
+F077,20261216,4404c9793df07684f0ab,internal,leyes/13637-1967,222,leyes/13637-1967,articulo,409,1,la redacción dada en el artículo 409 de esta ley. (*)
+F078,20261216,b62a64ed652edfb54610,internal,leyes/13737-1969,224,leyes/13737-1969,articulo,355,1,eficio establecido en el artículo 355. Serán acreedores al mismo todos los funcion
+F079,20261216,d1764c121a60951c1324,external_node,leyes/13737-1969,314,codigo-rural/10024-1941,articulo,412,1,"de las disposiciones del artículo 412 del Código Rural, las algas y demás vegetale"
+F080,20261216,9cc378c0850641b9174b,internal,leyes/13782-1969,103,leyes/13782-1969,seccion,UNICO,1,Los derechos de la Sección Unica de Promesas de Enajenación de Inmuebles a Pl
+F081,20261216,9d4d66e4ff942a4aa4f8,internal,leyes/14057-1972,84,leyes/14057-1972,articulo,172,1,"o de lo dispuesto por el artículo 172""."
+F082,20261216,6bf38dc979a1d1b834c6,external_node,leyes/14057-1972,58,leyes/13782-1969,articulo,242,1,"de las leyes N° 13.637, artículo 242, de fecha 21 de diciembre de 1967, - de la l"
+F083,20261216,05d07e73df7521373fcd,internal,leyes/14100-1972,61,leyes/14100-1972,capitulo,V,1,impuestos creados en los Capítulos II y V de la Sección I.
+F084,20261216,347454b59d1b2594419e,internal,leyes/14106-1973,83,leyes/14106-1973,capitulo,V,1,"umana en el mar (SOLAS), Capítulo V, Seguridad a la Navegación, Regla 4 (avisos"
+F085,20261216,089e8bb813362fa2dd9a,external_node,leyes/14106-1973,199,leyes/12801-1960,articulo,197,1,"vacantes de que trata el artículo 197, inciso c), se dará preferencia a los funcio"
+F086,20261216,c8bae952f67cd7bc53fb,internal,leyes/15799-1985,7,leyes/15799-1985,articulo,63,1,"alquiler prevista en sus artículos 16 a 19 y 63. La rebaja, de resultar procedente, se aplic"
+F087,20261216,0245eac5463adaad0b3a,internal_ambiguous,leyes/15903-1987,586,leyes/15903-1987,seccion,II,1,"ontos establecidos en la Sección 2 ""De los Contratos del Estado"", serán ajustad"
+F088,20261216,e51101cc60a1e597f93d,internal_ambiguous,leyes/16170-1990,659,leyes/16170-1990,capitulo,II,1,"Agréganse en el Capítulo II, ""Del Control"" del Título III de las Normas"
+F089,20261216,476b282300bc540d9f31,external_node,leyes/16226-1991,117,leyes/9624-1936,articulo,108,1,"dores comprendidos en el articulo 108, si se extinguiere su vínculo laboral y sin"
+F090,20261216,edcedb66b65b5d9df015,internal,leyes/16736-1996,93,leyes/16736-1996,seccion,II,1,"án a lo dispuesto por la Sección II, Capítulo I y la Sección VIII, Capítulos I y II de la pr"
+F091,20261216,0e6dbd67e993ecdfd8ed,internal,leyes/16736-1996,93,leyes/16736-1996,seccion,VIII,1,"ción II, Capítulo I y la Sección VIII, Capítulos I y II de la presente ley. El Poder Ejecutivo regla"
+F092,20261216,3ca6191a0cfd990e2425,internal,leyes/17016-1998,7,leyes/17016-1998,articulo,68,1,iciones contenidas en el artículo 68 incorporado por la presente ley.
+F093,20261216,3d5ee9e7b197e4b10b1e,external_node_ambiguous,leyes/17060-1998,4,codigo-penal/9155-1933,capitulo,IV,1,"ítulo IV, excluyendo los Capítulos IV y V, del Código Penal) y contra la economía y la"
+F094,20261216,f5d33bc5a3f1a4510043,external_node_ambiguous,leyes/17060-1998,4,codigo-penal/9155-1933,capitulo,V,1,"ítulo IV, excluyendo los Capítulos IV y V, del Código Penal) y contra la economía y la"
+F095,20261216,93a15c6a369a11f0dcd6,external_node,leyes/17296-2001,637,leyes/16906-1998,capitulo,VI,1,"numeral b), 13, 14 y los Capítulos VI (Normas Tributarias) y VII (Disposiciones Fi"
+F096,20261216,2d59a978e3fbcb4a0d0b,external_node_ambiguous,leyes/17738-2004,126,codigo-tributario/14306-1974,seccion,I,1,nidas en el Capítulo V - Sección Primera del Código Tributario (decreto-ley Nº 14.306
+F097,20261216,767c776979d51bd3e7cf,internal,leyes/17951-2006,13,leyes/17951-2006,articulo,310,1,"delitos previstos en los artículos 310 (homicidio), 316 (lesiones personales), 317"
+F098,20261216,0b9be8671260d2f54ffc,external_node,leyes/18046-2006,89,leyes/17556-2002,seccion,III,1,"o de lo dispuesto por la Sección III, Capítulo IV, de la Ley Nº 17.556, de 18 de setiembre de"
+F099,20261216,49b23b80e5528a89a775,internal,leyes/18187-2007,4,leyes/18187-2007,articulo,70,1,xtremos requeridos en el artículo 70 en la redacción dada por el artículo 15 de l
+F100,20261216,114cc67cc89a300896dd,external_node_ambiguous,leyes/18401-2008,50,leyes/17613-2002,capitulo,II,1,"a las establecidas en el Capítulo II de la Ley N° 17.613, de 27 de diciembre de 2"
+F101,20261216,8576b6b34c0824ffd6ec,internal,leyes/18930-2012,11,leyes/18930-2012,articulo,91,1,nciso segundo del citado artículo 91. El producido de lo recaudado por las multas
+F102,20261216,1f10a740318463ac3442,internal,leyes/18937-2012,1,leyes/18937-2012,articulo,68,1,"ón a que alude el citado artículo 68, son únicamente las principales. La interpre"
+F103,20261216,b519ccd755fab80a4732,external_node,leyes/18996-2012,33,leyes/18172-2007,seccion,II,1,"ibutivos dispuesta en la Sección II del Capítulo III de la Ley N° 18.172, de 31 de agosto de 2007"
+F104,20261216,bdda603c1ed1d138aedd,external_node_ambiguous,leyes/19355-2015,523,leyes/19121-2013,capitulo,I,1,"ipios establecidos en el capítulo I de la Ley N° 19.121, de 20 de agosto de 2013"
+F105,20261216,fa9fd31ac754115a80db,internal,leyes/19775-2019,146,leyes/19775-2019,articulo,310,1,"l del Hombre"" Capítulo I artículo 310 (Homicidio); y Ley N° 18.026, de 25 de setie"
+F106,20261216,78fe3888368c70ca3304,internal_ambiguous,leyes/19775-2019,166,leyes/19775-2019,capitulo,I,1,"to del Personal Militar"" Capítulos I, II (Sección 3), III, IV, V, VI, VII, VIII, IX,"
+F107,20261216,df18df120363c4d2f5ba,internal_ambiguous,leyes/19775-2019,166,leyes/19775-2019,capitulo,II,1,"to del Personal Militar"" Capítulos I, II (Sección 3), III, IV, V, VI, VII, VIII, IX,"
+F108,20261216,850529702a45cc0e0eb4,internal_ambiguous,leyes/19775-2019,166,leyes/19775-2019,seccion,III,1,"ilitar"" Capítulos I, II (Sección 3), III, IV, V, VI, VII, VIII, IX, hasta la pr"
+F109,20261216,4dd68f4eeb8b95fc3108,external_node_ambiguous,leyes/19820-2019,13,leyes/16060-1989,seccion,III,1,las disposiciones de la Sección III o de la Sección V del Capítulo I de la Ley N
+F110,20261216,07fd9890830d2a39cf08,internal,leyes/19848-2019,10,leyes/19848-2019,articulo,44,1,"iterales A), B) y C) del artículo 44 o que se creen con posterioridad y que se en"
+F111,20261216,146a83d5a252ed87516a,external_node,leyes/19889-2020,183,leyes/18437-2008,capitulo,XIX,1,"El Capítulo XIX del Título VIII ""COORDINACIÓN DEL SISTEMA NACIONAL DE EDUCAC"
+F112,20261216,b12c17b2c3662ffc89ca,internal,leyes/20130-2023,10,leyes/20130-2023,seccion,IV,1,s por vejez e invalidez (Sección IV del Capítulo IV del Título VII). E) El adicional a las prestaciones no cont
+F113,20261216,4829c5b626ab86a251d7,internal,leyes/20130-2023,10,leyes/20130-2023,seccion,V,1,por discapacidad severa (Sección V del Capítulo IV del Título VII). F) El suplemento solidario creado por la p
+F114,20261216,55946e41e5e90ad9b09e,external_node,leyes/20130-2023,10,leyes/18241-2007,capitulo,II,1,entarias y concordantes (Capítulo II del Título VII). B) La prestación no contributiva por inval
+F115,20261216,06273aba68ba27bdfa6f,external_node,leyes/20208-2023,15,leyes/16713-1995,seccion,III,1,"desempleo previsto en la Sección III de la Ley N° 16.713, de 3 de setiembre de 19"
+F116,20261216,6a4d78face8882a55b4b,internal,leyes/20531-2026,73,leyes/20531-2026,articulo,69-BIS,1,"el siguiente artículo: ""ARTÍCULO 69 BIS. (Requisito de formación para el ascenso a S"
+F117,20261216,f5a17ed876b075bdd2eb,internal,leyes/20531-2026,307,leyes/20531-2026,articulo,88-BIS,1,"el siguiente artículo: ""Artículo 88-BIS. (Interoperabilidad).- Facúltese al Banco Ce"
+F118,20261216,46fc64f3de6355f742ec,external_node,leyes/20531-2026,106,codigo-penal/9155-1933,articulo,365-BIS,1,"de diciembre de 1933, el artículo 365 BIS),"
+F119,20261216,5595e4987a8711cd6862,external_node_ambiguous,leyes/20531-2026,106,codigo-penal/9155-1933,capitulo,IV,1,Agrégase al Capítulo IV - DE LAS FALTAS CONTRA LA INTEGRIDAD FÍSICA
+F120,20261216,a065a6548780268b52e1,internal,leyes/5392-1916,5,leyes/5392-1916,articulo,1545,1,ición del inciso 2.° del artículo 1545 no será aplicada sino después de transcurrid
+F121,20261216,4cede558f10926d2c452,external_node,leyes/5392-1916,1,codigo-comercio/817-1865,seccion,I,1,iones comprendidas en la Sección I del Libro IV del Código de Comercio vigente (artículos 15
+F122,20261216,8bbd449f0726db6eee3b,external_node,leyes/5392-1916,6,codigo-comercio/817-1865,seccion,II,1,Las disposiciones de la Sección Segunda del Libro IV del Código de Comercio señaladas actualmente
+F123,20261216,1eabe350408f62025fc4,internal_ambiguous,leyes/7690-1924,55,leyes/7690-1924,seccion,IV,1,"pción, de acuerdo con la Sección IV de esta ley."
+F124,20261216,814d349f54eeeaa2efc2,internal,leyes/7690-1924,134,leyes/7690-1924,articulo,1924,1,"l delito que previene el artículo 1924, en sus numerales 3.º y 4.º, y estará sujeto"
+F125,20261216,edfca9f08bb847371bcc,external_node_ambiguous,leyes/9624-1936,15,codigo-general-proceso/15982-1988,capitulo,I,1,rme al procedimiento del Capítulo I del Título VI del Código General del Proceso. En dicho cer
+F126,20261216,15a1393eb6c6945e54c3,internal,tocaf2012/150-2012,44,tocaf2012/150-2012,articulo,482,1,"ones establecidas en los artículos 482 y 486 de esta ley, amplíase para los Entes Autónom"
+F127,20261216,ce650d9896a6845df4b3,internal,tocaf2012/150-2012,44,tocaf2012/150-2012,articulo,486,1,"ones establecidas en los artículos 482 y 486 de esta ley, amplíase para los Entes Autónom"
+F128,20261216,6572fdd700cf63cde2f8,internal,tocaf2012/150-2012,65,tocaf2012/150-2012,articulo,505,1,isos noveno y décimo del artículo 505 de la presente ley (artículo 66 del TOCAF).
+F129,20261216,297d9df2bfeca2f4669f,internal,tocaf2012/150-2012,123,tocaf2012/150-2012,articulo,482,1,"os casos previstos en el artículo 482 de esta ley, cuando la naturaleza de la oper"

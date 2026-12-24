@@ -1,0 +1,308 @@
+{
+  "phase": 4,
+  "seed": 20261217,
+  "judged_at": "2026-12-16",
+  "notes": "Muestra estratificada (30 external_in_scope + 30 internal) re-sorteada tras las correcciones del extractor del 2026-12-16 sobre las 1.685 normas (28.545 citas Track B). Veredictos propuestos por Claude, ligados por identidad; 8 reutilizados del corte c95e641 por identidad igual. Falta segunda revisión independiente. Muestra anterior en results/history/precision-c95e641-20261215/.",
+  "verdicts": {
+    "S001": {
+      "identity": "858710f07b0eb1ff1f2f",
+      "verdict": "tp",
+      "note": "Rango \"artículos 243 a 251 del Código Civil\"; el 245 existe (adopción)."
+    },
+    "S002": {
+      "identity": "50e9c4661b66e7346d88",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 445 de leyes/17930-2005, que existe en IMPO. Cita: \"idas establecidas en los artículos 445 y 446 de la Ley Nº 17.930, de 19 de diciembre de 2\""
+    },
+    "S003": {
+      "identity": "710701ebc4cc73218dbe",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 373 de leyes/18719-2010, que existe en IMPO. Cita: \"efectúen en el marco del artículo 373 de la Ley N° 18.719, de 27 de diciembre de 2\""
+    },
+    "S004": {
+      "identity": "29c827de80b3c40b4f47",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 168 de constitucion/1967-1967, que existe en IMPO. Cita: \"o por el numeral 10° del artículo 168 de la Constitución de la República. Las sanc\""
+    },
+    "S005": {
+      "identity": "57c9ecad90aae6dd466b",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 469 de codigo-general-proceso/15982-1988, que existe en IMPO. Cita: \"les, lo dispuesto en los artículos 452 a 471 del Código General del Proceso (concurso civ\""
+    },
+    "S006": {
+      "identity": "a7c2743c7580f2de3b8a",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 714 de leyes/16736-1996, que existe en IMPO. Cita: \"alización creadas por el artículo 714 de la Ley N° 16.736, de 5 de enero de 1996,\""
+    },
+    "S007": {
+      "identity": "314f003bfb1ff948152c",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 283 de leyes/13032-1961, que existe en IMPO. Cita: \"tación establecida en el artículo 283 de la Ley Nº 13.032, de 7 de diciembre de 19\""
+    },
+    "S008": {
+      "identity": "3180e963a67d2879a6c2",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 131 de leyes/14106-1973, que existe en IMPO. Cita: \"mismos grados actuales (artículo 131 de la Ley Nº 14.106, de 14 de marzo de 1973)\""
+    },
+    "S009": {
+      "identity": "d93c7458326b6e2dcbf4",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 15 de leyes/17930-2005, que existe en IMPO. Cita: \"nto a lo dispuesto en el artículo 15 de la Ley Nº 17.930 de fecha 19 de diciembre\""
+    },
+    "S010": {
+      "identity": "04b2f18ec85af23b3417",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 37 de leyes/9202-1934, que existe en IMPO. Cita: \"cipios contenidos en los artículos 35º, 36º y 37º de la ley 9.202, de 12 de enero de 1934. El\""
+    },
+    "S011": {
+      "identity": "5331602633f929a942e0",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 64 de decretos-ley/14985-1979, que existe en IMPO. Cita: \"ión Nacional de Aduanas (artículo 64 de la Ley N° 14.985 de 28 de diciembre de 19\""
+    },
+    "S012": {
+      "identity": "a0ae79289a8508a5e0a2",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 346 de codigo-general-proceso/15982-1988, que existe en IMPO. Cita: \"imiento indicado por los artículos 346 y siguientes del Código General del Proceso.\""
+    },
+    "S013": {
+      "identity": "fef126c757943b2474fa",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 159 de leyes/16736-1996, que existe en IMPO. Cita: \"ficativas. Deróganse los artículos 159, 160, 161, 163, 164 y 165 de la Ley N° 16.736, de 5 de enero de 1996.\""
+    },
+    "S014": {
+      "identity": "1463d0cc5e7e0526d19e",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 367 de leyes/18362-2008, que existe en IMPO. Cita: \"rés Social creada por el artículo 367 de la Ley N° 18.362, de 6 de octubre de 2008\""
+    },
+    "S015": {
+      "identity": "aeda3989958745916aa4",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 544 de leyes/18719-2010, que existe en IMPO. Cita: \"la redacción dada por el artículo 544 de la Ley N° 18.719, de 27 de diciembre de 2\""
+    },
+    "S016": {
+      "identity": "eca91cc1d14ad022aa77",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 338 de leyes/20446-2025, que existe en IMPO. Cita: \"la redacción dada por el artículo 338 de la Ley N° 20.446, de 16 de diciembre de 2\""
+    },
+    "S017": {
+      "identity": "75b055e1a913e66717e6",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 311 de codigo-general-proceso/15982-1988, que existe en IMPO. Cita: \"vares, las normas de los artículos 311 y siguientes del Código General del Proceso\""
+    },
+    "S018": {
+      "identity": "e8b307779a1dd839b468",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 201 de leyes/19535-2017, que existe en IMPO. Cita: \"iembre de 2012, y por el artículo 201 de la Ley N° 19.535, de 25 de setiembre de 2\""
+    },
+    "S019": {
+      "identity": "93bf8351d1cdbc8514d6",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 501 de leyes/15903-1987, que existe en IMPO. Cita: \"Deróganse los artículos 494, 495, 501, 509, 512, 514, 519, 520, 521, 522 de la ley 15.903, de 10 de noviembre de 1987\""
+    },
+    "S020": {
+      "identity": "93ab7a6236f1d9ab3060",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 239 de leyes/17930-2005, que existe en IMPO. Cita: \"de la Ley 17.930 en sus artículos 235 a 253, de las normas reglamentarias de la misma, a\""
+    },
+    "S021": {
+      "identity": "ca841b714696faa5bd2b",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 653 de leyes/16170-1990, que existe en IMPO. Cita: \"la redacción dada por el artículo 653 de la Ley N° 16.170, de 28 de diciembre de 1\""
+    },
+    "S022": {
+      "identity": "635876facfcda76a740c",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 163-TER de codigo-penal/9155-1933, que existe en IMPO. Cita: \"5 de junio de 2009 y los artículos 163 a 163 quater del Código Penal en cuanto corresponda.\""
+    },
+    "S023": {
+      "identity": "574030763e34f23a44fa",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 260 de leyes/13737-1969, que existe. Cita: \"erógase el inciso 1º del artículo 260 de la ley 13.737, de 9 de enero de 1969. A p\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S024": {
+      "identity": "3df8853c8656308a1ce2",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 653 de leyes/16170-1990, que existe en IMPO. Cita: \"irecta establecida en el artículo 653 de la Ley N° 16.170, de 28 de diciembre de 1\""
+    },
+    "S025": {
+      "identity": "e1d7c2a9d825fd6d366d",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 88 de leyes/16134-1990, que existe en IMPO. Cita: \"judicial previsto en los artículos 87 a 98 de la Ley Nº 16.134, de 24 de setiembre de 1\""
+    },
+    "S026": {
+      "identity": "e2c2f957cd156e361ae0",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 124 de leyes/13835-1970, que existe en IMPO. Cita: \"las disposiciones de los artículos 122 a 126 de la Ley Nº 13.835, de 7 enero de 1970, con\""
+    },
+    "S027": {
+      "identity": "225f259c0f1a65cff5ac",
+      "verdict": "tp",
+      "note": "\"impuesto establecido por el artículo 32 de la Ley 13.420\": IMPO guarda ese artículo como 32-1 y su texto crea el impuesto."
+    },
+    "S028": {
+      "identity": "d8f4db37e2ec448bf99a",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 48 de leyes/18172-2007, que existe en IMPO. Cita: \"do a lo dispuesto en los artículos 21 y 28 a 50 de la Ley Nº 18.172, de 31 de agosto de 2007\""
+    },
+    "S029": {
+      "identity": "07f65006fcd0ff0f1570",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 110 de leyes/18315-2008, que existe en IMPO. Cita: \"os, Sección I, Denuncia, Artículos 92 a 111).\""
+    },
+    "S030": {
+      "identity": "a1a5749e28fdc1dee40a",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 244 de decretos-ley/14189-1974, que existe en IMPO. Cita: \"del Fondo creado por el artículo 244 del Decreto-Ley Nº 14.189, de 30 de abril de\""
+    },
+    "S031": {
+      "identity": "bae6333fa1a83872c426",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 1175, que existe. Cita: \"aria de los legatarios. (Artículo 1175). Sin embargo, el cónyuge a quien por cuenta\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S032": {
+      "identity": "a28ea39cc2942f795c28",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 263, que existe. Cita: \"con lo dispuesto por los artículos 262 a 267. (*)\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S033": {
+      "identity": "66dbfaae82e32e5a186b",
+      "verdict": "fp",
+      "note": "FP: \"artículo 153 referido\" remite al art. 153 del Decreto-Ley 14.859 (Código de Aguas, faja de defensa de costas), nombrado antes en el mismo artículo; no al art. 153 de la Ley 16.736."
+    },
+    "S034": {
+      "identity": "515ad13af1214220e010",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 125 de leyes/7690-1924, que existe en IMPO. Cita: \"s numerales 1, 3 y 4 del artículo 125, si no fueren comprobadas por medio de docum\""
+    },
+    "S035": {
+      "identity": "959f17a83c733ced41f9",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 19 de decretos/236-2025, que existe en IMPO. Cita: \"ido en el literal d) del artículo 19, el beneficio fiscal se aplicará hasta la co\""
+    },
+    "S036": {
+      "identity": "cccfb49ed593e23c5c1b",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 67 de leyes/18446-2008, que existe en IMPO. Cita: \"en el inciso tercero del artículo 67 de la presente ley, o de los casos en que la\""
+    },
+    "S037": {
+      "identity": "ddae02640f0afccc966d",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 49 de leyes/18651-2010, que existe en IMPO. Cita: \"igación contenida en los artículos 49 y 50 de la presente ley, se establece que: A) Se\""
+    },
+    "S038": {
+      "identity": "86e6828b7ebcfa63b5d1",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 25, que existe. Cita: \"r el asunto por equidad (artículo 25.1). (*)\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S039": {
+      "identity": "b152a483eb4ebd20b9dc",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 5 de decretos/590-2008, que existe en IMPO. Cita: \"saciones creadas por los artículos 3º y 5º se ajustarán en la misma oportunidad y con e\""
+    },
+    "S040": {
+      "identity": "b0f07e6bcf8ed83c23c7",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 8 de leyes/16017-1989, que existe en IMPO. Cita: \"ultas establecidas en el artículo 8 se duplicarán cuando los ciudadanos omisos t\""
+    },
+    "S041": {
+      "identity": "803d05da9eabd2e9f44b",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 85, que existe. Cita: \"ina, pero en el caso del artículo 85 deberá necesariamente concurrir donde fuere\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S042": {
+      "identity": "a27b0f09bb305c5b2b2c",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 1 de leyes/18195-2007, que existe en IMPO. Cita: \"en el tercer inciso del artículo 1º de la presente ley.\""
+    },
+    "S043": {
+      "identity": "a2842a064ad07ca17b33",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 24, que existe. Cita: \"sto en el numeral 5) del artículo 24. 160.3 El testigo que citado por el tribunal\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S044": {
+      "identity": "48486c726b420ba20b24",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 75 de leyes/19210-2014, que existe en IMPO. Cita: \"ción a lo previsto en el artículo 75 de la presente ley.\""
+    },
+    "S045": {
+      "identity": "9ee2672fb15fb9e989b1",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 21 de leyes/19210-2014, que existe en IMPO. Cita: \"en el inciso primero del artículo 21 de la presente ley, el acceso de todos los t\""
+    },
+    "S046": {
+      "identity": "697cdf735437ed7bd77d",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 8 de leyes/13102-1962, que existe en IMPO. Cita: \"o de lo dispuesto por el artículo 8°. Quedan exceptuados los casos de muerte del\""
+    },
+    "S047": {
+      "identity": "f0fbdcae41e9cbe2bcb2",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 22 de leyes/19841-2019, que existe en IMPO. Cita: \"sto en el literal A) del artículo 22 del presente Estatuto, de la mitad del sueld\""
+    },
+    "S048": {
+      "identity": "7cff374c202401659d38",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 139 de leyes/15750-1985, que existe en IMPO. Cita: \"ores lo dispuesto en los artículos 138 a 142.\""
+    },
+    "S049": {
+      "identity": "30c567f3c81519c04cf6",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 243 de leyes/18362-2008, que existe en IMPO. Cita: \"os literales B) a E) del artículo 243 de la presente ley serán impuestas por el Po\""
+    },
+    "S050": {
+      "identity": "62048cb22b13ca72e124",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 1505, que existe. Cita: \"s meramente personales. (Artículo 1505). (*)\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S051": {
+      "identity": "1057faa3b746dd994adf",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 663 de leyes/16170-1990, que existe en IMPO. Cita: \"s actos previstos en los artículos 663 y 664 de la presente ley sin los certificados corr\""
+    },
+    "S052": {
+      "identity": "7e834f7033890fbbc8c7",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 154 de leyes/16060-1989, que existe en IMPO. Cita: \"ente lo dispuesto por el artículo 154. Las sociedades irregulares o de hecho no se\""
+    },
+    "S053": {
+      "identity": "68720cf5609ca70f3883",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 6 de leyes/18159-2007, que existe en IMPO. Cita: \"ituación prevista por el artículo 6° de esta ley y el único perjudicado por la mi\""
+    },
+    "S054": {
+      "identity": "3adca763baf5b5701072",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 664 de leyes/16170-1990, que existe en IMPO. Cita: \"cial a que se refiere el artículo 664 de la presente ley será expedido a los contr\""
+    },
+    "S055": {
+      "identity": "aeb8c83de476f6919db2",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 35 de leyes/20130-2023, que existe en IMPO. Cita: \"l normal (literal A) del artículo 35) y las comprendidas en las causales anticipa\""
+    },
+    "S056": {
+      "identity": "dd6b17b909fb3b0f5fe1",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 46 de leyes/19695-2018, que existe en IMPO. Cita: \"dos en el numeral 1) del artículo 46 y 48 de la presente ley. B) Tantas cuarentavas pa\""
+    },
+    "S057": {
+      "identity": "ff9f8c9e3252ebc5292e",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 1052, que existe. Cita: \"rsona que lo transmite. (Artículo 1052 inciso 3º). (*)\" (veredicto del corte c95e641, misma identidad)"
+    },
+    "S058": {
+      "identity": "7c1a14efdbed970e3b4b",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 21 de leyes/17555-2002, que existe en IMPO. Cita: \"dimiento previsto en los artículos 21, 22 y 23 de la presente ley o cualquier otro legalmen\""
+    },
+    "S059": {
+      "identity": "370d7ce7473661d86de3",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 7 de decretos/112-2026, que existe en IMPO. Cita: \"Asesor a que refiere el artículo 7 del presente Decreto quien determine la exis\""
+    },
+    "S060": {
+      "identity": "790b0810493ddb78455f",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa articulo 47 de leyes/16060-1989, que existe en IMPO. Cita: \"en el inciso segundo del artículo 47. (*)\""
+    }
+  }
+}

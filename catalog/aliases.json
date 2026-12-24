@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-17",
+  "description": "Enactment wrapper law -> canonical Code aliases (MODEL.md M-10).",
+  "aliases": {
+    "decretos-ley/14305-1974": "codigo-aeronautico/14305-1974",
+    "decretos-ley/14306-1974": "codigo-tributario/14306-1974",
+    "decretos-ley/14859-1978": "codigo-aguas/14859-1978",
+    "decretos-ley/15242-1982": "codigo-mineria/15242-1982",
+    "leyes/10024-1941": "codigo-rural/10024-1941",
+    "leyes/15982-1988": "codigo-general-proceso/15982-1988",
+    "leyes/16603-1994": "codigo-civil/16603-1994",
+    "leyes/17823-2004": "codigo-ninez-adolescencia/17823-2004",
+    "leyes/19276-2014": "codigo-aduanero/19276-2014",
+    "leyes/19293-2014": "codigo-proceso-penal-2017/19293-2014",
+    "leyes/20333-2024": "codigo-contencioso-administrativo/20333-2024",
+    "leyes/817-1865": "codigo-comercio/817-1865"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "phase": 4,
+  "seed": 20261216,
+  "judged_at": "2026-12-11",
+  "notes": "Full census (46/46) of Phase 4 results/track_b_faults.csv across the 260-norm slice (254 national laws/codes + 6 landmark Executive Decrees).",
+  "verdicts": {
+    "F001": {
+      "identity": "8d0e44306490334cbafc",
+      "category": "ambiguous_valid",
+      "note": "CAROU art. 251 -> CGP 'Capítulo II del Título V' (CGP has Título V in both Libro I and Libro II)"
+    },
+    "F002": {
+      "identity": "24c40dd747fb2c753939",
+      "category": "extraction_fp",
+      "note": "Código de Aguas art. 42 -> Código Rural art. 364: valid citation to Título III of the 1875 Rural Code (arts. 337-628, 'Del dominio y aprovechamiento de las aguas'), kept in force by art. 290 of the 1941 Code until Código de Aguas art. 199 (1978); extractor binds 'Código Rural' to the 1941 Code"
+    },
+    "F003": {
+      "identity": "5cd4fdb7d9ca980f2e13",
+      "category": "extraction_fp",
+      "note": "Código de Aguas art. 42 -> Código Rural art. 365: valid citation to Título III of the 1875 Rural Code (arts. 337-628, 'Del dominio y aprovechamiento de las aguas'), kept in force by art. 290 of the 1941 Code until Código de Aguas art. 199 (1978); extractor binds 'Código Rural' to the 1941 Code"
+    },
+    "F004": {
+      "identity": "a04beb38fb135cba141e",
+      "category": "ambiguous_valid",
+      "note": "Civil Code art. 947 -> 'Capítulo III, Título II del Libro Cuarto' (Libro IV has Parte I and Parte II, both with Título II)"
+    },
+    "F005": {
+      "identity": "8605bea9357dcdad5a29",
+      "category": "ambiguous_valid",
+      "note": "Civil Code art. 1168 -> 'Capítulo I, Título II del Libro Cuarto' (Libro IV has Parte I and Parte II, both with Título II)"
+    },
+    "F006": {
+      "identity": "26405b94d53818d6ba80",
+      "category": "ambiguous_valid",
+      "note": "Civil Code art. 1313 -> 'Capítulo IV del siguiente Título' (relative container)"
+    },
+    "F007": {
+      "identity": "0a1d7f5e7a8fefb3640e",
+      "category": "extraction_fp",
+      "note": "CPP art. 81-BIS -> art. 344-BIS inside long Código Penal crime list beyond 420-char before_clause window"
+    },
+    "F008": {
+      "identity": "ada9e0bf2cc170e74116",
+      "category": "extraction_fp",
+      "note": "Código Rural art. 206 -> 'Capítulo III, Sección III, de este Código' (comma-inverted rank where Sección > Capítulo)"
+    },
+    "F009": {
+      "identity": "8fa0db240389e5fe3979",
+      "category": "extraction_fp",
+      "note": "Código Rural art. 290 -> 'Título I. Sección XVI': the article itself cites the 1875 Rural Code 'con los números que actualmente tienen' (Sección XVI = arts. 174-243 of 1875); extractor binds it internally to the 1941 Code"
+    },
+    "F010": {
+      "identity": "c7ba4884c5b653f3200b",
+      "category": "ambiguous_valid",
+      "note": "Código Rural art. 51 -> Civil Code 'Sección II, Título IV, Libro II' (omits Capítulo within Título IV)"
+    },
+    "F011": {
+      "identity": "b0c2419d611052c594cb",
+      "category": "extraction_fp",
+      "note": "Decreto 146/009 art. 2 -> 'numeral 4) del artículo 7' implicitly refers to regulated Ley 18.387, not Decree 146/009"
+    },
+    "F012": {
+      "identity": "2b89a0261a8df47e4c46",
+      "category": "extraction_fp",
+      "note": "Decreto 146/009 art. 3 -> 'artículo 7° numeral 4' implicitly refers to regulated Ley 18.387, not Decree 146/009"
+    },
+    "F013": {
+      "identity": "b62a64ed652edfb54610",
+      "category": "extraction_fp",
+      "note": "Ley 13.737 art. 224 -> 'artículo 355' of an external budget law named in an earlier clause"
+    },
+    "F014": {
+      "identity": "d1764c121a60951c1324",
+      "category": "extraction_fp",
+      "note": "Ley 13.737 art. 314 -> Código Rural art. 412: valid citation to Título III of the 1875 Rural Code (arts. 337-628, 'Del dominio y aprovechamiento de las aguas'), kept in force by art. 290 of the 1941 Code until Código de Aguas art. 199 (1978); extractor binds 'Código Rural' to the 1941 Code"
+    },
+    "F015": {
+      "identity": "347454b59d1b2594419e",
+      "category": "extraction_fp",
+      "note": "Ley 14.106 art. 83 -> international SOLAS convention 'Capítulo V'"
+    },
+    "F016": {
+      "identity": "0245eac5463adaad0b3a",
+      "category": "ambiguous_valid",
+      "note": "Ley 15.903 art. 586 -> 'Sección 2 \"De los Contratos del Estado\"' (multiple Sección II exist)"
+    },
+    "F017": {
+      "identity": "e51101cc60a1e597f93d",
+      "category": "ambiguous_valid",
+      "note": "Ley 16.170 art. 659 -> 'Capítulo II, \"Del Control\" del Título III' (multiple Título III/Capítulo II exist)"
+    },
+    "F018": {
+      "identity": "3ca6191a0cfd990e2425",
+      "category": "extraction_fp",
+      "note": "Ley 17.016 art. 7 -> 'artículo 68 incorporado por la presente ley' (incorporated into Decreto-Ley 14.294, not Ley 17.016)"
+    },
+    "F019": {
+      "identity": "3d5ee9e7b197e4b10b1e",
+      "category": "ambiguous_valid",
+      "note": "Ley 17.060 art. 4 -> Código Penal 'Título IV, excluyendo los Capítulos IV y V' omits Libro II"
+    },
+    "F020": {
+      "identity": "f5d33bc5a3f1a4510043",
+      "category": "ambiguous_valid",
+      "note": "Ley 17.060 art. 4 -> Código Penal 'Título IV, excluyendo los Capítulos IV y V' omits Libro II"
+    },
+    "F021": {
+      "identity": "767c776979d51bd3e7cf",
+      "category": "extraction_fp",
+      "note": "Ley 17.951 art. 13 -> 'artículos 310 (homicidio)...' of Código Penal (parenthetical crime descriptions intervened)"
+    },
+    "F022": {
+      "identity": "fe4b1245b5407ba770c1",
+      "category": "extraction_fp",
+      "note": "Ley 18.590 art. 4 -> 'artículo 134' of CNA named in previous sentence"
+    },
+    "F023": {
+      "identity": "b519ccd755fab80a4732",
+      "category": "genuine_missing",
+      "note": "Ley 18.996 art. 33 -> 'Sección II del Capítulo III de la Ley N° 18.172' (inverted hierarchy; Ley 18.172 has Capítulo III of Sección II)"
+    },
+    "F024": {
+      "identity": "d0cf8b8b0fa371c7dd8c",
+      "category": "extraction_fp",
+      "note": "Ley 19.090 art. 3 -> 'artículo 380' of CGP amended by Ley 19.090"
+    },
+    "F025": {
+      "identity": "fa9fd31ac754115a80db",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 146 -> 'artículo 310 (Homicidio)' of Código Penal across semicolon-separated crime titles"
+    },
+    "F026": {
+      "identity": "78fe3888368c70ca3304",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 166 -> external 'Estatuto del Personal Militar' Capítulo I"
+    },
+    "F027": {
+      "identity": "df18df120363c4d2f5ba",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 166 -> external 'Estatuto del Personal Militar' Capítulo II"
+    },
+    "F028": {
+      "identity": "850529702a45cc0e0eb4",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 166 -> external 'Estatuto del Personal Militar' Sección 3"
+    },
+    "F029": {
+      "identity": "146a83d5a252ed87516a",
+      "category": "genuine_missing",
+      "note": "Ley 19.889 (LUC) art. 183 -> 'Capítulo XIX del Título VIII de la Ley N° 18.437'; Ley 18.437 only has Títulos I–V and Capítulo XIX is under Título III"
+    },
+    "F030": {
+      "identity": "b12c17b2c3662ffc89ca",
+      "category": "genuine_missing",
+      "note": "Ley 20.130 art. 10 -> 'Sección IV del Capítulo IV del Título VII'; Capítulo IV has only Secciones I–III (IV–V are in Capítulo III)"
+    },
+    "F031": {
+      "identity": "4829c5b626ab86a251d7",
+      "category": "genuine_missing",
+      "note": "Ley 20.130 art. 10 -> 'Sección V del Capítulo IV del Título VII'; Capítulo IV has only Secciones I–III (IV–V are in Capítulo III)"
+    },
+    "F032": {
+      "identity": "a065a6548780268b52e1",
+      "category": "extraction_fp",
+      "note": "Ley 5.392 art. 5 -> 'artículo 1545' of Código de Comercio Libro IV amended by Ley 5.392"
+    },
+    "F033": {
+      "identity": "4cede558f10926d2c452",
+      "category": "genuine_missing",
+      "note": "Ley 5.392 art. 1 -> 'Sección I del Libro IV del Código de Comercio' (Libro IV wholly repealed and Sección I removed)"
+    },
+    "F034": {
+      "identity": "8bbd449f0726db6eee3b",
+      "category": "genuine_missing",
+      "note": "Ley 5.392 art. 6 -> 'Sección Segunda del Libro IV del Código de Comercio' (Libro IV wholly repealed and Sección II removed)"
+    },
+    "F035": {
+      "identity": "15a1393eb6c6945e54c3",
+      "category": "source_artifact",
+      "note": "TOCAF art. 44 -> 'artículos 482 y 486 de esta ley' (un-renumbered Ley 15.903 reference retained in consolidated TOCAF)"
+    },
+    "F036": {
+      "identity": "ce650d9896a6845df4b3",
+      "category": "source_artifact",
+      "note": "TOCAF art. 44 -> 'artículos 482 y 486 de esta ley' (un-renumbered Ley 15.903 reference retained in consolidated TOCAF)"
+    },
+    "F037": {
+      "identity": "6572fdd700cf63cde2f8",
+      "category": "source_artifact",
+      "note": "TOCAF art. 65 -> 'artículo 505 de la presente ley (artículo 66 del TOCAF)' (un-renumbered Ley 15.903 reference retained in TOCAF)"
+    },
+    "F038": {
+      "identity": "297d9df2bfeca2f4669f",
+      "category": "source_artifact",
+      "note": "TOCAF art. 123 -> 'artículo 482 de esta ley' (un-renumbered Ley 15.903 reference retained in consolidated TOCAF)"
+    }
+  }
+}

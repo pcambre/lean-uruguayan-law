@@ -1,0 +1,89 @@
+# Anotación manual a ciegas (sin ver la salida del extractor). Formato: ID: destino:números; ...
+# destino: int (la propia norma), L<nro> ley, DL<nro> decreto-ley, D<nro>/<año> decreto, C constitución,
+# o código por base (codigo-penal, codigo-civil...), X:<rótulo> instrumento fuera del corpus (TO, convenios, leyes sin número).
+# Números: lista con comas, rangos con guion. div:capitulo:II para divisiones. Sin citas: vacío.
+A002: L15977:7
+A003: L19355:468
+A004: L17556:39; int:5
+A007: int:13
+A013: L13350:1,2,3
+A015: L17930:261
+A016: int:30-35
+A017: L11029:45,124
+A028: L17556:29-42; L18046:48; L18172:244
+A029: L18719:441,754
+A034: codigo-penal:153,155,156,157,158,158-BIS,160
+A035: L14106:52; DL14157:137
+A036: DL14219:20,57,60; int:div:capitulo:II
+A042: codigo-civil:1737
+A044: int:61,64
+A046: int:34,64
+A049: L9940:87
+A053: int:10
+A057: L15809:6
+A060: L18731:3,1
+A065: L19175:52
+A071: int:1
+A080: L13318:79,80,81,82,84
+A081: L13135:2
+A084: L17296:611
+A085: L20383:21
+A090: int:16,57
+A094: int:42
+A096: L13737:4,6,7,8,9,10
+A101: int:102
+A104: int:8,12,14; L19210:15; L19732:4
+A108: L18719:53; L18834:12
+A111: X:TO1982-T2:10
+A129: C:168,183,230; L12802:145; L13586:17,19
+A130: DL14754:29
+A131: int:6,7
+A135: L16713:div:titulo:IX
+A136: L17296:542; L17451:7
+A137: L16871:47
+A139: L16462:217
+A140: L15903:493; L18834:34; tocaf:55
+A151 D113/1996:27; L20130:div:titulo:VI
+A159 L19175:85
+A163 L18719:570; L18834:214
+A171 L18308:76
+A172 DL15322:20,23; L16327:2
+A173 codigo-aduanero:68
+# A175 L15903:505; L18834:40 -> solo en nota FUENTE de IMPO, no en el texto: excluida
+A181 L16127:32
+A183 int:4,5
+A184 L16127:1; L16697:32
+A186 L15809:9
+A190 L10273:50
+A191 L15851:7; L15903:23; L16170:32; L16226:20; L16127:22-25
+A196 L17663:2; L19149:166
+A198 int:23
+A199 L17296:86,90,71
+A202 L10973:7
+# A202 "fijados por el artículo 3º": ambiguo (propia ley o Ley 10.973), excluido
+A208 int:294
+A211 L13637:193; L12802:48
+A213 codigo-tributario:31
+A215 L11925:26
+A216 L15809:9
+A218 int:843
+A222 L13659:105
+A224 int:1
+A225 L12803:107
+A230 L13835:343; DL14335:18
+A231 X:TO1996-T4:2
+A235 int:4,17
+A241 L16060:179
+A242 L19996:5; L19121:93,94
+# A245 cita el art. 123 dos veces en el texto (párrafos 1 y 4) y el art. 124 una vez; corregido tras revisión.
+A245 int:123,124,123
+A248 L13318:222
+A251 L13032:376
+A268 int:11
+A272 int:15
+A279 D297/2014:1
+A282 L15903:20; L16320:40
+A288 int:364
+A292 L19307:68
+A297 X:CartaOrganicaBHU:52,53,54,59,60,61
+A298 int:60,14; C:214

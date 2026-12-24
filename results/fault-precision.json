@@ -1,0 +1,25 @@
+{
+  "phase": 4,
+  "seed": 20261217,
+  "judged_at": "2026-12-18",
+  "total_faults_in_list": 156,
+  "sampled_n": 156,
+  "is_full_census": true,
+  "by_category": {
+    "ambiguous_valid": 28,
+    "extraction_fp": 60,
+    "genuine_missing": 10,
+    "source_artifact": 58
+  },
+  "genuine_missing_pct": 6.4,
+  "genuine_missing_wilson_95_ci": [
+    0.0352,
+    0.114
+  ],
+  "genuine_plus_source_artifact_pct": 43.6,
+  "genuine_plus_source_artifact_wilson_95_ci": [
+    0.3605,
+    0.5143
+  ],
+  "extraction_fp_pct": 38.5
+}

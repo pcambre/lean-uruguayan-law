@@ -1,0 +1,1072 @@
+{
+  "phase": 4,
+  "judged_at": "2026-12-18",
+  "notes": "Censo del recorte local. Se conservaron los dictámenes anteriores aún aplicables por clave. Las categorías nuevas son una revisión técnica de textos y notas IMPO del corpus. genuine_missing indica ausencia en el texto consolidado examinado. Las causas históricas son inferencias de las notas, sin cotejo de versiones originales.",
+  "verdicts": {
+    "S001": {
+      "key": "codigo-aduanero/19276-2014:272->codigo-aduanero/19276-2014:21:numeral:2",
+      "category": "pre_amendment_historical",
+      "note": "El art. 21 del CAROU fue reformulado en 2023 por la Ley 20.212 art. 204 y ya no presenta numerales."
+    },
+    "S002": {
+      "key": "codigo-civil/16603-1994:835->codigo-civil/16603-1994:216:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "Civil Code art. 216 was rewritten by Ley 19.075 (2013) into a single consolidated inciso; art. 835 cites the pre-amendment inciso 3."
+    },
+    "S003": {
+      "key": "codigo-ninez-adolescencia/17823-2004:132-1->codigo-ninez-adolescencia/17823-2004:158:literalInInciso:2:D",
+      "category": "source_artifact",
+      "note": "El literal D consta en la única lista de primer nivel. La segmentación disponible no permite confirmar un segundo inciso de prosa."
+    },
+    "S004": {
+      "key": "codigo-penal/9155-1933:322->codigo-penal/9155-1933:59:inciso:4",
+      "category": "pre_amendment_historical",
+      "note": "Penal Code art. 59 was rewritten by Ley 14.068 (1972) into 3 incisos (after its rubric); art. 322 retains the pre-1972 citation to incisos 3 and 4."
+    },
+    "S005": {
+      "key": "codigo-penal/9155-1933:359->codigo-penal/9155-1933:59:inciso:4",
+      "category": "pre_amendment_historical",
+      "note": "Penal Code art. 59 was rewritten by Ley 14.068 (1972) into 3 incisos (after its rubric); art. 359 retains the pre-1972 citation to incisos 3 and 4."
+    },
+    "S006": {
+      "key": "decretos-ley/10143-1942:8->decretos-ley/10143-1942:3:inciso:A",
+      "category": "extraction_fp",
+      "note": "«Esta última ley» remite a la ley de octubre de 1925, no al decreto ley anfitrión."
+    },
+    "S007": {
+      "key": "decretos-ley/10143-1942:8->decretos-ley/10143-1942:3:inciso:B",
+      "category": "extraction_fp",
+      "note": "«Esta última ley» remite a la ley de octubre de 1925, no al decreto ley anfitrión."
+    },
+    "S008": {
+      "key": "decretos-ley/10183-1942:8->decretos-ley/10183-1942:6:inciso:2",
+      "category": "source_artifact",
+      "note": "DL 10.183 art. 8 cita inciso 2° del art. 6°; IMPO conserva el art. 6 como un único párrafo corrido."
+    },
+    "S009": {
+      "key": "decretos-ley/14189-1974:52->leyes/14106-1973:632:inciso:H",
+      "category": "pre_amendment_historical",
+      "note": "La cita se refiere al ejercicio 1974. La redacción consolidada del art. 632 se refiere a 1977 y solo contiene A a E."
+    },
+    "S010": {
+      "key": "decretos-ley/14189-1974:219->leyes/14106-1973:163:inciso:21",
+      "category": "genuine_missing",
+      "note": "El artículo tiene 3 incisos y la nota no registra cambios; \"inciso 21\" puede ser errata de \"inciso 2º\", que trata del reintegro. Texto IMPO: \"Los recursos con que se atendían las erogaciones correspondientes\""
+    },
+    "S011": {
+      "key": "decretos-ley/14189-1974:276->leyes/13782-1969:110:inciso:B",
+      "category": "source_artifact",
+      "note": "El artículo modificativo solo contiene (*) y sus notas remiten a la disposición modificada."
+    },
+    "S012": {
+      "key": "decretos-ley/14286-1974:5->leyes/12997-1961:23:literal:B",
+      "category": "pre_amendment_historical",
+      "note": "El texto consolidado es (*). Las notas registran cambios posteriores a 1974 en la lista de literales."
+    },
+    "S013": {
+      "key": "decretos-ley/14650-1977:10->decretos-ley/14650-1977:9:literal:C",
+      "category": "pre_amendment_historical",
+      "note": "Hoy las listas llegan a B; el artículo fue reescrito en 2001 y la cita es de 1977. El literal C original exigía acreditar la inscripción en el Registro Público de Comercio (https://www.impo.com.uy/bases/decretos-leyes-originales/14650-1977). Nota IMPO: \"Redacción dada por: Ley Nº 17.296\""
+    },
+    "S014": {
+      "key": "decretos-ley/14948-1979:45->decretos-ley/14948-1979:28:numeral:1",
+      "category": "source_artifact",
+      "note": "El art. 28 anuncia modificaciones al Texto Ordenado 1976 y remite a (*) sin transcribirlas."
+    },
+    "S015": {
+      "key": "decretos-ley/15569-1984:2->decretos-ley/15569-1984:1:literal:A",
+      "category": "pre_amendment_historical",
+      "note": "La redacción de 1992 de la Ley 16.320 art. 116 sustituyó el art. 1 citado en 1984."
+    },
+    "S016": {
+      "key": "decretos-ley/15569-1984:2->decretos-ley/15569-1984:1:literal:B",
+      "category": "pre_amendment_historical",
+      "note": "La redacción de 1992 de la Ley 16.320 art. 116 sustituyó el art. 1 citado en 1984."
+    },
+    "S017": {
+      "key": "decretos-ley/15595-1984:4->decretos-ley/14747-1977:55:literal:C",
+      "category": "pre_amendment_historical",
+      "note": "El art. 55 fue sustituido en 1991 por la Ley 16.226 art. 69 y carece de literales."
+    },
+    "S018": {
+      "key": "decretos-ley/15688-1984:141->decretos-ley/15688-1984:95:literal:A",
+      "category": "genuine_missing",
+      "note": "El art. 95 describe los centros de instrucción. Remite a literales del art. 93 pero no contiene un A propio."
+    },
+    "S019": {
+      "key": "decretos/11-2020:2->decretos/11-2020:3:literal:E",
+      "category": "genuine_missing",
+      "note": "El art. 3 del propio decreto solo contiene la fórmula de comunicación y publicación."
+    },
+    "S020": {
+      "key": "decretos/114-2023:2->decretos/114-2023:1:literal:A",
+      "category": "extraction_fp",
+      "note": "El literal a) existe en línea después de «cuando:», fuera del inicio de renglón."
+    },
+    "S021": {
+      "key": "decretos/120-1997:7->decretos/639-1971:1:literal:D",
+      "category": "source_artifact",
+      "note": "El texto del destino está vacío. La ficha solo aporta anotaciones."
+    },
+    "S022": {
+      "key": "decretos/122-2011:4->decretos/35-1995:5:inciso:6",
+      "category": "source_artifact",
+      "note": "Decreto 122/011 art. 4 cita inciso 6° del art. 5° del Decreto 35/995; IMPO estructura ese artículo en numerales 1-5."
+    },
+    "S023": {
+      "key": "decretos/126-2001:26->leyes/16713-1995:124:literal:E",
+      "category": "pre_amendment_historical",
+      "note": "La redacción de 2023 del art. 124 contiene A a C. La cita es de 2001."
+    },
+    "S024": {
+      "key": "decretos/148-2002:12->decretos/600-1988:11:inciso:6",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra (*) en Decreto 600/988 art. 11 tras reformas posteriores (Dec. 293/013); la cita es de 2002."
+    },
+    "S025": {
+      "key": "decretos/148-2002:16->decretos/840-1988:32:inciso:4",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra (*) en Decreto 840/988 art. 32 tras reformas posteriores; la cita es de 2002."
+    },
+    "S026": {
+      "key": "decretos/148-2007:5-SEPTIES->decretos/148-2007:5:literal:C",
+      "category": "extraction_fp",
+      "note": "Se truncó el sufijo BIS o TER después del signo ordinal y se comprobó un artículo distinto."
+    },
+    "S027": {
+      "key": "decretos/149-2007:20->decretos/149-2007:11:literal:B",
+      "category": "pre_amendment_historical",
+      "note": "El art. 11 fue sustituido por el Decreto 128/017 art. 16. La lista consolidada emplea números romanos."
+    },
+    "S028": {
+      "key": "decretos/149-2007:38->decretos/149-2007:3:literal:C",
+      "category": "extraction_fp",
+      "note": "Se truncó el sufijo BIS o TER después del signo ordinal y se comprobó un artículo distinto."
+    },
+    "S029": {
+      "key": "decretos/150-2007:3-QUINQUIES->decretos/150-2007:7:literal:A",
+      "category": "extraction_fp",
+      "note": "Se truncó el sufijo BIS o TER después del signo ordinal y se comprobó un artículo distinto."
+    },
+    "S030": {
+      "key": "decretos/150-2007:161-QUATER->decretos/150-2007:161-BIS:literal:I",
+      "category": "extraction_fp",
+      "note": "La remisión dice literal i), pero el art. 161-BIS usa i. y ii. como apartados romanos. El apartado i. sobre producción de software está presente."
+    },
+    "S031": {
+      "key": "decretos/160-2019:6->leyes/19307-2014:68:literal:J",
+      "category": "source_artifact",
+      "note": "La ficha de la Ley 19.307 solo muestra (*) y remite al texto original. No hay inventario verificable."
+    },
+    "S032": {
+      "key": "decretos/160-2019:8->leyes/19307-2014:68:literal:O",
+      "category": "source_artifact",
+      "note": "La ficha de la Ley 19.307 solo muestra (*) y remite al texto original. No hay inventario verificable."
+    },
+    "S033": {
+      "key": "decretos/160-2019:10->leyes/19307-2014:68:literal:P",
+      "category": "source_artifact",
+      "note": "La ficha de la Ley 19.307 solo muestra (*) y remite al texto original. No hay inventario verificable."
+    },
+    "S034": {
+      "key": "decretos/160-2019:11->leyes/19307-2014:68:literal:T",
+      "category": "source_artifact",
+      "note": "La ficha de la Ley 19.307 solo muestra (*) y remite al texto original. No hay inventario verificable."
+    },
+    "S035": {
+      "key": "decretos/160-2019:14->leyes/19307-2014:68:literal:W",
+      "category": "source_artifact",
+      "note": "La ficha de la Ley 19.307 solo muestra (*) y remite al texto original. No hay inventario verificable."
+    },
+    "S036": {
+      "key": "decretos/160-2019:17->leyes/19307-2014:81:literal:D",
+      "category": "source_artifact",
+      "note": "La ficha de la Ley 19.307 solo muestra (*) y remite al texto original. No hay inventario verificable."
+    },
+    "S037": {
+      "key": "decretos/160-2019:17->leyes/19307-2014:81:literal:H",
+      "category": "source_artifact",
+      "note": "La ficha de la Ley 19.307 solo muestra (*) y remite al texto original. No hay inventario verificable."
+    },
+    "S038": {
+      "key": "decretos/160-2019:55->leyes/19307-2014:123:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra (*) en Ley 19.307 art. 123 (derogada posteriormente); la cita es de 2019."
+    },
+    "S039": {
+      "key": "decretos/160-2019:60->leyes/19307-2014:95:literal:A",
+      "category": "source_artifact",
+      "note": "La ficha de la Ley 19.307 solo muestra (*) y remite al texto original. No hay inventario verificable."
+    },
+    "S040": {
+      "key": "decretos/166-2017:3->decretos/166-2017:24:literal:C",
+      "category": "extraction_fp",
+      "note": "La oración anterior identifica el art. 24 de la ley reglamentada. Se vinculó al transitorio del decreto."
+    },
+    "S041": {
+      "key": "decretos/169-2013:33->decretos/169-2013:17:numeral:1",
+      "category": "genuine_missing",
+      "note": "El art. 17 sobre legajos contiene dos párrafos sin enumeración del informe citado."
+    },
+    "S042": {
+      "key": "decretos/180-2015:3->decretos/155-2013:2:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "El artículo 2 original del Decreto 155/013 contiene el inciso segundo sobre excepciones a la inscripción. La cita de 2015 precede a la derogación del decreto por el art. 29 del Decreto 202/024. https://www.impo.com.uy/bases/decretos-originales/155-2013/2"
+    },
+    "S043": {
+      "key": "decretos/219-2002:5->leyes/17503-2002:1:numeral:6",
+      "category": "pre_amendment_historical",
+      "note": "El art. 1 fue sustituido por la Ley 20.212 art. 254 en 2023. Las listas actuales reinician la numeración y no superan 5."
+    },
+    "S044": {
+      "key": "decretos/22-2024:2->leyes/19996-2021:46:literal:B",
+      "category": "source_artifact",
+      "note": "El destino es una disposición modificativa. La nota identifica la disposición modificada y el cuerpo remite a (*) sin reproducir la lista."
+    },
+    "S045": {
+      "key": "decretos/220-1990:2->decretos/879-1971:14:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Decreto 220/990 cita inciso 2° del art. 14 del Decreto 879/971, cuyo texto aparece vacío/derogado en IMPO."
+    },
+    "S046": {
+      "key": "decretos/220-1998:48->leyes/18996-2012:325:literal:F",
+      "category": "source_artifact",
+      "note": "El destino es una disposición modificativa. La nota identifica la disposición modificada y el cuerpo remite a (*) sin reproducir la lista."
+    },
+    "S047": {
+      "key": "decretos/220-1998:101->decretos-ley/14948-1979:28:literal:A",
+      "category": "source_artifact",
+      "note": "El art. 28 anuncia modificaciones al Texto Ordenado 1976 y remite a (*) sin transcribirlas."
+    },
+    "S048": {
+      "key": "decretos/227-2023:5->decretos/227-2023:8:numeral:2",
+      "category": "extraction_fp",
+      "note": "Se truncó el sufijo BIS o TER después del signo ordinal y se comprobó un artículo distinto."
+    },
+    "S049": {
+      "key": "decretos/232-2008:19->decretos/232-2008:14:literal:A",
+      "category": "pre_amendment_historical",
+      "note": "El Decreto 488/011 art. 3 sustituyó en 2011 el art. 14 citado en 2008."
+    },
+    "S050": {
+      "key": "decretos/256-1976:54->leyes/13963-1971:50:inciso:F",
+      "category": "genuine_missing",
+      "note": "El art. 50 de la Ley 13.963 enumera A a C y el art. 71 no declara letras. La subdivisión citada falta en el texto indicado."
+    },
+    "S051": {
+      "key": "decretos/256-1976:54->leyes/13963-1971:71:inciso:A",
+      "category": "genuine_missing",
+      "note": "El art. 50 de la Ley 13.963 enumera A a C y el art. 71 no declara letras. La subdivisión citada falta en el texto indicado."
+    },
+    "S052": {
+      "key": "decretos/267-2012:3->leyes/17503-2002:1:numeral:7",
+      "category": "pre_amendment_historical",
+      "note": "El art. 1 fue sustituido por la Ley 20.212 art. 254 en 2023. Las listas actuales reinician la numeración y no superan 5."
+    },
+    "S053": {
+      "key": "decretos/267-2012:6->leyes/17844-2004:1:numeral:8",
+      "category": "source_artifact",
+      "note": "El destino es una disposición modificativa. La nota identifica la disposición modificada y el cuerpo remite a (*) sin reproducir la lista."
+    },
+    "S054": {
+      "key": "decretos/267-2012:6->leyes/17503-2002:1:numeral:8",
+      "category": "pre_amendment_historical",
+      "note": "El art. 1 fue sustituido por la Ley 20.212 art. 254 en 2023. Las listas actuales reinician la numeración y no superan 5."
+    },
+    "S055": {
+      "key": "decretos/276-2007:11->decretos/276-2007:2:literal:B",
+      "category": "extraction_fp",
+      "note": "La cláusula invoca la ley reglamentada. Se comprobó el artículo del decreto."
+    },
+    "S056": {
+      "key": "decretos/325-1984:39->decretos-ley/15514-1983:19:inciso:4",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra (*) en DL 15.514 art. 19 (derogado posteriormente); la cita es de 1984."
+    },
+    "S057": {
+      "key": "decretos/325-1984:146->decretos-ley/15514-1983:54:inciso:5",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra (*) en DL 15.514 art. 54 (derogado posteriormente); la cita es de 1984."
+    },
+    "S058": {
+      "key": "decretos/325-1984:146->decretos-ley/15514-1983:54:inciso:6",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra (*) en DL 15.514 art. 54 (derogado posteriormente); la cita es de 1984."
+    },
+    "S059": {
+      "key": "decretos/328-1976:3->leyes/13723-1968:16:inciso:A",
+      "category": "source_artifact",
+      "note": "El artículo consolidado solo muestra (*) y remite a la versión original o a versiones anteriores."
+    },
+    "S060": {
+      "key": "decretos/328-1976:3->leyes/13723-1968:16:inciso:B",
+      "category": "source_artifact",
+      "note": "El artículo consolidado solo muestra (*) y remite a la versión original o a versiones anteriores."
+    },
+    "S061": {
+      "key": "decretos/328-1976:3->leyes/13723-1968:16:inciso:C",
+      "category": "source_artifact",
+      "note": "El artículo consolidado solo muestra (*) y remite a la versión original o a versiones anteriores."
+    },
+    "S062": {
+      "key": "decretos/328-1976:9->decretos/577-1969:8:inciso:D",
+      "category": "repealing_or_amending",
+      "note": "Modifícase introduce una modificación del propio inciso. El texto de destino está vacío."
+    },
+    "S063": {
+      "key": "decretos/34-1999:10->decretos/34-1999:4:numeral:6",
+      "category": "extraction_fp",
+      "note": "El encabezado remite expresamente a los arts. 4 y 5 de la Ley 17.011. Se comprobó el decreto."
+    },
+    "S064": {
+      "key": "decretos/34-1999:10->decretos/34-1999:5:numeral:1",
+      "category": "extraction_fp",
+      "note": "El encabezado remite expresamente a los arts. 4 y 5 de la Ley 17.011. Se comprobó el decreto."
+    },
+    "S065": {
+      "key": "decretos/34-1999:10->decretos/34-1999:5:numeral:2",
+      "category": "extraction_fp",
+      "note": "Decreto 34/999 reglamenta la Ley 17.011; cita los numerales 2º y 3º del art. 5º de la ley reglamentada, no del decreto."
+    },
+    "S066": {
+      "key": "decretos/34-1999:10->decretos/34-1999:5:numeral:3",
+      "category": "extraction_fp",
+      "note": "Decreto 34/999 reglamenta la Ley 17.011; cita los numerales 2º y 3º del art. 5º de la ley reglamentada, no del decreto."
+    },
+    "S067": {
+      "key": "decretos/342-2011:9->decretos-ley/14416-1975:346:numeral:43",
+      "category": "source_artifact",
+      "note": "El destino anuncia modificaciones al Texto Ordenado 1975 sin transcribir los numerales."
+    },
+    "S068": {
+      "key": "decretos/352-2012:7->leyes/17503-2002:1:numeral:7",
+      "category": "pre_amendment_historical",
+      "note": "El art. 1 fue sustituido por la Ley 20.212 art. 254 en 2023. Las listas actuales reinician la numeración y no superan 5."
+    },
+    "S069": {
+      "key": "decretos/354-1999:7->codigo-general-proceso/15982-1988:179:numeral:1",
+      "category": "genuine_missing",
+      "note": "El art. 179 del CGP trata la recusación de los peritos en párrafos sin numeral 1 explícito."
+    },
+    "S070": {
+      "key": "decretos/358-1993:20->leyes/16343-1992:3:numeral:4",
+      "category": "pre_amendment_historical",
+      "note": "La Ley 20.212 art. 603 sustituyó el destino en 2023. La lista actual usa letras A a H."
+    },
+    "S071": {
+      "key": "decretos/358-1993:35->decretos/358-1993:11:literal:E",
+      "category": "genuine_missing",
+      "note": "El art. 11 del propio decreto contiene prosa sobre instituciones de asistencia sin literal E."
+    },
+    "S072": {
+      "key": "decretos/359-1995:13->leyes/16713-1995:27:inciso:5",
+      "category": "pre_amendment_historical",
+      "note": "Ley 16.713 art. 27 fue reformado con posterioridad a la cita de 1995 (hoy cuenta 4 incisos)."
+    },
+    "S073": {
+      "key": "decretos/36-1977:6->leyes/12997-1961:23:numeral:A",
+      "category": "pre_amendment_historical",
+      "note": "El art. 23 consolidado solo muestra (*). Las notas registran derogaciones de literales y cambios posteriores a la cita."
+    },
+    "S074": {
+      "key": "decretos/399-1995:47->leyes/16713-1995:46:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "Ley 16.713 art. 46 fue sustituido por Ley 20.130 art. 90 (2023) pasando a estructura por literales; la cita es de 1995."
+    },
+    "S075": {
+      "key": "decretos/399-1995:50->leyes/16713-1995:46:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "Decreto 399/995 cita inciso 3 del art. 46 de la Ley 16.713; dicho art. fue reescrito por Ley 20.130 art. 90 (2023) en literales."
+    },
+    "S076": {
+      "key": "decretos/404-2007:34->decretos/404-2007:17:literal:C",
+      "category": "extraction_fp",
+      "note": "La cláusula invoca la ley reglamentada. Se comprobó el artículo del decreto."
+    },
+    "S077": {
+      "key": "decretos/41-2011:1->decretos/222-2010:2:numeral:III",
+      "category": "repealing_or_amending",
+      "note": "El Decreto 41/011 sustituye la redacción del numeral III del art. 2 del Decreto 222/010, cuyo texto consolidado se reduce a (*)."
+    },
+    "S078": {
+      "key": "decretos/45-2018:2->leyes/17930-2005:52:numeral:1",
+      "category": "genuine_missing",
+      "note": "La redacción citada del art. 52 trata el cumplimiento de sentencias en párrafos sin numeral 1 explícito."
+    },
+    "S079": {
+      "key": "decretos/452-1988:16->decretos/452-1988:24:literal:B",
+      "category": "extraction_fp",
+      "note": "El texto sobre corta de monte refiere a la autorización forestal. El art. 24 del decreto trata distancias de plantación y la nota remite en sentido inverso."
+    },
+    "S080": {
+      "key": "decretos/473-2008:3->leyes/18284-2008:5:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Ley 18.284 art. 5 fue sustituido por Ley 20.075 art. 439 (2022) pasando a literales; la cita es de 2008."
+    },
+    "S081": {
+      "key": "decretos/509-1994:3->leyes/16462-1994:63:literal:B",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 16.170\""
+    },
+    "S082": {
+      "key": "decretos/509-1994:3->leyes/16462-1994:63:literal:C",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 16.170\""
+    },
+    "S083": {
+      "key": "decretos/524-2005:18->leyes/16170-1990:3:literal:F",
+      "category": "genuine_missing",
+      "note": "El art. 3 de la Ley 16.170 regula ajustes de créditos sin un literal f sobre parques industriales."
+    },
+    "S084": {
+      "key": "decretos/588-1975:4->decretos-ley/14335-1974:4:inciso:E",
+      "category": "genuine_missing",
+      "note": "No se identifica la letra indicada en el texto del artículo, que solo contiene prosa."
+    },
+    "S085": {
+      "key": "decretos/69-2001:5->decretos/840-1988:32:inciso:4",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra (*) en Decreto 840/988 art. 32 tras reformas posteriores; la cita es de 2001."
+    },
+    "S086": {
+      "key": "decretos/70-2002:22->decretos/600-1988:11:inciso:6",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra (*) en Decreto 600/988 art. 11 tras reformas posteriores; la cita es de 2002."
+    },
+    "S087": {
+      "key": "decretos/825-2008:5->leyes/18396-2008:82:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Decreto 825/008 cita inciso 2 del art. 82 de la Ley 18.396; reformado posteriormente en IMPO."
+    },
+    "S088": {
+      "key": "decretos/832-1985:20->decretos/670-1979:2:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Decreto 832/985 cita inciso 2° del art. 2 del Decreto 670/979, derogado/sustituido (*) en IMPO."
+    },
+    "S089": {
+      "key": "decretos/89-1983:6->decretos/89-1983:1:literal:A",
+      "category": "extraction_fp",
+      "note": "La cita indica otro instrumento y se vinculó al decreto de origen."
+    },
+    "S090": {
+      "key": "decretos/931-1988:11->leyes/16002-1988:45:inciso:3",
+      "category": "extraction_fp",
+      "note": "El parser contó 2 incisos en Ley 16.002 art. 45; subconteo de párrafos en texto sin sangría."
+    },
+    "S091": {
+      "key": "decretos/96-2015:4->codigo-aduanero/19276-2014:16:numeral:3",
+      "category": "pre_amendment_historical",
+      "note": "El art. 16 del CAROU fue reformulado en 2023 por la Ley 20.212 art. 202 y solo enumera 1 y 2."
+    },
+    "S092": {
+      "key": "decretos/96-2015:5->codigo-aduanero/19276-2014:21:numeral:4",
+      "category": "pre_amendment_historical",
+      "note": "El art. 21 del CAROU fue reformulado en 2023 por la Ley 20.212 art. 204 y ya no presenta numerales."
+    },
+    "S093": {
+      "key": "decretos/96-2015:5->decretos/96-2015:16:literal:E",
+      "category": "extraction_fp",
+      "note": "El contexto remite al CAROU, cuyo art. 16 contiene E. Se comprobó el art. 16 del decreto."
+    },
+    "S094": {
+      "key": "decretos/96-2015:13->codigo-aduanero/19276-2014:21:numeral:1",
+      "category": "pre_amendment_historical",
+      "note": "El art. 21 del CAROU fue reformulado en 2023 por la Ley 20.212 art. 204 y ya no presenta numerales."
+    },
+    "S095": {
+      "key": "decretos/96-2015:16->codigo-aduanero/19276-2014:16:numeral:3",
+      "category": "pre_amendment_historical",
+      "note": "El art. 16 del CAROU fue reformulado en 2023 por la Ley 20.212 art. 202 y solo enumera 1 y 2."
+    },
+    "S096": {
+      "key": "decretos/99-1988:1-5->decretos/99-1988:1-1:literal:D",
+      "category": "pre_amendment_historical",
+      "note": "El artículo de la serie interna fue sustituido por el Decreto 26/014 art. 1 en 2014."
+    },
+    "S097": {
+      "key": "leyes/10793-1946:11->leyes/10793-1946:9:numeral:2",
+      "category": "extraction_fp",
+      "note": "La etiqueta está escrita con el formato antiguo «.o)» inmediatamente antes del texto."
+    },
+    "S098": {
+      "key": "leyes/10793-1946:11->leyes/10793-1946:4:numeral:1",
+      "category": "extraction_fp",
+      "note": "La etiqueta está escrita con el formato antiguo «.o)» inmediatamente antes del texto."
+    },
+    "S099": {
+      "key": "leyes/10808-1946:55->leyes/10808-1946:57:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Queda un solo inciso porque el final fue derogado en 1963; la cita es de 1946. Nota IMPO: \"Inciso final derogado/s por: Ley Nº 13.145\""
+    },
+    "S100": {
+      "key": "leyes/11618-1950:16->leyes/11618-1950:14:numeral:1",
+      "category": "source_artifact",
+      "note": "El destino es una disposición modificativa. La nota identifica la disposición modificada y el cuerpo remite a (*) sin reproducir la lista."
+    },
+    "S101": {
+      "key": "leyes/11618-1950:39->leyes/11618-1950:14:numeral:1",
+      "category": "source_artifact",
+      "note": "El destino es una disposición modificativa. La nota identifica la disposición modificada y el cuerpo remite a (*) sin reproducir la lista."
+    },
+    "S102": {
+      "key": "leyes/12376-1957:3->leyes/11618-1950:12:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Ley 11.618 art. 12 fue reescrito por Ley 12.543 art. 1 (1958) en un solo inciso; la cita es de 1957."
+    },
+    "S103": {
+      "key": "leyes/12376-1957:3->leyes/11618-1950:12:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "Ley 11.618 art. 12 fue reescrito por Ley 12.543 art. 1 (1958) en un solo inciso; la cita es de 1957."
+    },
+    "S104": {
+      "key": "leyes/12464-1957:76->leyes/12464-1957:1:inciso:B",
+      "category": "genuine_missing",
+      "note": "No se identifica la letra indicada en el texto del artículo, que solo contiene prosa."
+    },
+    "S105": {
+      "key": "leyes/12670-1959:8->leyes/12670-1959:7:inciso:B",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S106": {
+      "key": "leyes/12670-1959:13->leyes/9808-1939:19:inciso:A",
+      "category": "source_artifact",
+      "note": "El artículo consolidado solo muestra (*) y remite a la versión original o a versiones anteriores."
+    },
+    "S107": {
+      "key": "leyes/12670-1959:13->leyes/9808-1939:19:inciso:C",
+      "category": "source_artifact",
+      "note": "El artículo consolidado solo muestra (*) y remite a la versión original o a versiones anteriores."
+    },
+    "S108": {
+      "key": "leyes/12938-1961:15->leyes/12670-1959:7:inciso:B",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S109": {
+      "key": "leyes/13032-1961:373->leyes/12670-1959:7:inciso:E",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S110": {
+      "key": "leyes/13052-1962:1->leyes/12670-1959:7:inciso:B",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S111": {
+      "key": "leyes/13052-1962:2->leyes/12670-1959:7:inciso:B",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S112": {
+      "key": "leyes/13241-1964:14->leyes/12804-1960:71:inciso:A",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S113": {
+      "key": "leyes/13241-1964:14->leyes/12804-1960:71:inciso:C",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S114": {
+      "key": "leyes/13241-1964:14->leyes/12804-1960:71:inciso:D",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S115": {
+      "key": "leyes/13241-1964:14->leyes/12804-1960:71:inciso:E",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S116": {
+      "key": "leyes/13243-1964:2->leyes/9808-1939:18:inciso:B",
+      "category": "source_artifact",
+      "note": "El artículo consolidado solo muestra (*) y remite a la versión original o a versiones anteriores."
+    },
+    "S117": {
+      "key": "leyes/13292-1964:4->leyes/13292-1964:6:inciso:B",
+      "category": "extraction_fp",
+      "note": "La tabla presenta a) y b) como dos columnas en una misma línea. Solo a) queda al inicio."
+    },
+    "S118": {
+      "key": "leyes/13292-1964:21->leyes/13292-1964:6:inciso:B",
+      "category": "extraction_fp",
+      "note": "La tabla presenta a) y b) como dos columnas en una misma línea. Solo a) queda al inicio."
+    },
+    "S119": {
+      "key": "leyes/13292-1964:21->leyes/13292-1964:6:inciso:B",
+      "category": "extraction_fp",
+      "note": "La tabla presenta a) y b) como dos columnas en una misma línea. Solo a) queda al inicio."
+    },
+    "S120": {
+      "key": "leyes/13301-1964:1->leyes/12670-1959:7:inciso:B",
+      "category": "pre_amendment_historical",
+      "note": "El art. 7 consolidado remite a (*). La nota registra la derogación posterior del Fondo de Detracciones y Recargos."
+    },
+    "S121": {
+      "key": "leyes/13301-1964:4->leyes/12670-1959:7:inciso:B",
+      "category": "pre_amendment_historical",
+      "note": "El art. 7 consolidado remite a (*). La nota registra la derogación posterior del Fondo de Detracciones y Recargos."
+    },
+    "S122": {
+      "key": "leyes/13301-1964:6->leyes/12670-1959:7:inciso:B",
+      "category": "pre_amendment_historical",
+      "note": "El art. 7 consolidado remite a (*). La nota registra la derogación posterior del Fondo de Detracciones y Recargos."
+    },
+    "S123": {
+      "key": "leyes/13479-1966:4->leyes/13479-1966:2:inciso:A",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO identifica expresamente la derogación del literal a) por la Ley 13.586."
+    },
+    "S124": {
+      "key": "leyes/13608-1967:34->leyes/9808-1939:18:inciso:C",
+      "category": "source_artifact",
+      "note": "El artículo consolidado solo muestra (*) y remite a la versión original o a versiones anteriores."
+    },
+    "S125": {
+      "key": "leyes/13608-1967:44->leyes/13608-1967:2:inciso:C",
+      "category": "extraction_fp",
+      "note": "La terminación antigua 2.o corta la cláusula antes de la mención explícita a la Ley 13.479."
+    },
+    "S126": {
+      "key": "leyes/13608-1967:44->leyes/13608-1967:2:inciso:D",
+      "category": "extraction_fp",
+      "note": "La terminación antigua 2.o corta la cláusula antes de la mención explícita a la Ley 13.479."
+    },
+    "S127": {
+      "key": "leyes/13637-1967:100->leyes/12804-1960:375:numeral:I",
+      "category": "extraction_fp",
+      "note": "El numeral I) corresponde a la mora del numeral arábigo 1. El comprobador buscó la letra I."
+    },
+    "S128": {
+      "key": "leyes/13637-1967:220->leyes/12997-1961:23:inciso:A",
+      "category": "pre_amendment_historical",
+      "note": "El art. 23 consolidado solo muestra (*). Las notas registran derogaciones de literales y cambios posteriores a la cita."
+    },
+    "S129": {
+      "key": "leyes/13637-1967:220->leyes/12997-1961:23:inciso:H",
+      "category": "pre_amendment_historical",
+      "note": "El art. 23 consolidado solo muestra (*). Las notas registran derogaciones de literales y cambios posteriores a la cita."
+    },
+    "S130": {
+      "key": "leyes/13737-1969:293->leyes/13640-1967:385:inciso:13",
+      "category": "pre_amendment_historical",
+      "note": "Hoy la lista llega al numeral 11; el artículo fue reescrito en 1973 y la cita es de 1969. Nota IMPO: \"Redacción dada por: Ley Nº 14.106\""
+    },
+    "S131": {
+      "key": "leyes/13782-1969:7->leyes/12804-1960:41:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra \"(*)\": el impuesto fue derogado en 1974 y la cita es de 1969. Nota IMPO: \"derogado/s por: Decreto Ley Nº 14.252\""
+    },
+    "S132": {
+      "key": "leyes/13782-1969:62->leyes/12997-1961:23:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra \"(*)\" y la nota registra cambios y derogaciones parciales; la cita es de 1969. Nota IMPO: \"Redacción dada anteriormente por: Ley Nº 13.319\". La Ley 17.738, art. 143, derogó la Ley 12.997 en 2004."
+    },
+    "S133": {
+      "key": "leyes/13835-1970:130->leyes/13032-1961:200:inciso:3",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 12.803\""
+    },
+    "S134": {
+      "key": "leyes/13892-1970:33->leyes/13317-1964:21:inciso:A",
+      "category": "source_artifact",
+      "note": "El artículo modificativo solo contiene (*) y sus notas remiten a la disposición modificada."
+    },
+    "S135": {
+      "key": "leyes/13892-1970:33->leyes/13317-1964:21:inciso:B",
+      "category": "source_artifact",
+      "note": "El artículo modificativo solo contiene (*) y sus notas remiten a la disposición modificada."
+    },
+    "S136": {
+      "key": "leyes/13892-1970:370->leyes/13319-1964:2:inciso:12",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra \"(*)\": los incisos fueron derogados en 1972 y la cita es de 1970. Nota IMPO: \"Incisos 1º) a 16) derogado/s por: Ley Nº 14.100\""
+    },
+    "S137": {
+      "key": "leyes/13892-1970:465->leyes/13723-1968:14:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "La cita de 1970 al inciso 2º es anterior a la derogación de la Ley 13.723 por el art. 75 de la Ley 15.939 de 1987, registrada en referenciasNorma. El inciso original regula la destrucción parcial del bosque. https://impo.com.uy/bases/leyes-originales/13723-1968/14"
+    },
+    "S138": {
+      "key": "leyes/13892-1970:465->leyes/13723-1968:14:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "La cita de 1970 al inciso 3º es anterior a la derogación de la Ley 13.723 por el art. 75 de la Ley 15.939 de 1987, registrada en referenciasNorma. El inciso original regula la responsabilidad del propietario por la destrucción del bosque. https://impo.com.uy/bases/leyes-originales/13723-1968/14"
+    },
+    "S139": {
+      "key": "leyes/13939-1971:17->leyes/9515-1935:35:numeral:26",
+      "category": "extraction_fp",
+      "note": "La etiqueta figura al inicio de línea como número seguido de espacios, sin signo ordinal ni paréntesis."
+    },
+    "S140": {
+      "key": "leyes/14100-1972:22->leyes/12804-1960:23:inciso:3",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra \"(*)\": el impuesto fue derogado en 1974 y la cita es de 1972. Nota IMPO: \"derogado/s por: Decreto Ley Nº 14.252\""
+    },
+    "S141": {
+      "key": "leyes/14100-1972:128->leyes/12804-1960:261:inciso:D",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S142": {
+      "key": "leyes/14100-1972:128->leyes/12804-1960:261:inciso:E",
+      "category": "pre_amendment_historical",
+      "note": "La nota de IMPO registra la derogación del régimen o impuesto. No queda la lista citada en el texto consolidado."
+    },
+    "S143": {
+      "key": "leyes/14100-1972:200->leyes/12997-1961:23:inciso:A",
+      "category": "pre_amendment_historical",
+      "note": "El art. 23 consolidado solo muestra (*). Las notas registran derogaciones de literales y cambios posteriores a la cita."
+    },
+    "S144": {
+      "key": "leyes/14100-1972:202->leyes/12997-1961:23:inciso:C",
+      "category": "pre_amendment_historical",
+      "note": "El art. 23 consolidado solo muestra (*). Las notas registran derogaciones de literales y cambios posteriores a la cita."
+    },
+    "S145": {
+      "key": "leyes/14100-1972:203->leyes/12997-1961:23:inciso:C",
+      "category": "pre_amendment_historical",
+      "note": "El art. 23 consolidado solo muestra (*). Las notas registran derogaciones de literales y cambios posteriores a la cita."
+    },
+    "S146": {
+      "key": "leyes/14100-1972:204->leyes/12997-1961:23:inciso:F",
+      "category": "pre_amendment_historical",
+      "note": "El art. 23 consolidado solo muestra (*). Las notas registran derogaciones de literales y cambios posteriores a la cita."
+    },
+    "S147": {
+      "key": "leyes/14100-1972:205->leyes/12997-1961:23:inciso:G",
+      "category": "pre_amendment_historical",
+      "note": "El art. 23 consolidado solo muestra (*). Las notas registran derogaciones de literales y cambios posteriores a la cita."
+    },
+    "S148": {
+      "key": "leyes/14100-1972:206->leyes/12997-1961:23:inciso:G",
+      "category": "pre_amendment_historical",
+      "note": "El art. 23 consolidado solo muestra (*). Las notas registran derogaciones de literales y cambios posteriores a la cita."
+    },
+    "S149": {
+      "key": "leyes/14100-1972:208->leyes/12997-1961:23:inciso:H",
+      "category": "pre_amendment_historical",
+      "note": "El art. 23 consolidado solo muestra (*). Las notas registran derogaciones de literales y cambios posteriores a la cita."
+    },
+    "S150": {
+      "key": "leyes/15785-1985:20->leyes/9808-1939:18:literal:A",
+      "category": "source_artifact",
+      "note": "El texto disponible se limita a (*) con remisión al original. No permite verificar la subdivisión."
+    },
+    "S151": {
+      "key": "leyes/15903-1987:309->codigo-proceso-penal-2017/19293-2014:357:literal:E",
+      "category": "extraction_fp",
+      "note": "Se vinculó una cita de 1987 al Código del Proceso Penal de 2014."
+    },
+    "S152": {
+      "key": "leyes/15903-1987:566->leyes/15903-1987:128:numeral:1",
+      "category": "source_artifact",
+      "note": "IMPO consolidated Ley 19.535 art. 27's TOCAF text ('artículo 128 de este Título') directly into Ley 15.903 art. 566, so 'de este Título' binds to Ley 15.903 art. 128 instead of TOCAF art. 128."
+    },
+    "S153": {
+      "key": "leyes/15903-1987:566->leyes/15903-1987:128:numeral:2",
+      "category": "source_artifact",
+      "note": "IMPO consolidated Ley 19.535 art. 27's TOCAF text ('artículo 128 de este Título') directly into Ley 15.903 art. 566, so 'de este Título' binds to Ley 15.903 art. 128 instead of TOCAF art. 128."
+    },
+    "S154": {
+      "key": "leyes/15903-1987:628->leyes/12997-1961:23:literal:H",
+      "category": "pre_amendment_historical",
+      "note": "La nota del art. 23 registra derogaciones posteriores a la cita de 1987 y el destino se reduce a (*)."
+    },
+    "S155": {
+      "key": "leyes/15939-1987:64->leyes/5649-1918:4:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Ley 15.939 art. 64 cita inciso 2° del art. 4° de la Ley 5.649, sustituido/derogado (*) en IMPO."
+    },
+    "S156": {
+      "key": "leyes/16072-1989:50->leyes/9808-1939:27:numeral:3",
+      "category": "source_artifact",
+      "note": "El texto disponible se limita a (*) con remisión al original. No permite verificar la subdivisión."
+    },
+    "S157": {
+      "key": "leyes/16134-1990:23->leyes/13963-1971:41:literal:A",
+      "category": "pre_amendment_historical",
+      "note": "El art. 41 de la ley de 1971 fue sustituido ese año por la Ley 14.050 art. 1."
+    },
+    "S158": {
+      "key": "leyes/16211-1991:11->decretos-ley/15671-1984:11:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Ley 16.211 art. 11 cita inciso 2° del art. 11 del DL 15.671, derogado (*) en IMPO."
+    },
+    "S159": {
+      "key": "leyes/16226-1991:499->leyes/16226-1991:1:literal:A",
+      "category": "genuine_missing",
+      "note": "El art. 1 de la propia Ley 16.226 aprueba la rendición de cuentas y no enumera los regímenes de ajuste citados."
+    },
+    "S160": {
+      "key": "leyes/16226-1991:499->leyes/16226-1991:1:literal:B",
+      "category": "genuine_missing",
+      "note": "El art. 1 de la propia Ley 16.226 aprueba la rendición de cuentas y no enumera los regímenes de ajuste citados."
+    },
+    "S161": {
+      "key": "leyes/16226-1991:499->leyes/16226-1991:1:literal:C",
+      "category": "genuine_missing",
+      "note": "El art. 1 de la propia Ley 16.226 aprueba la rendición de cuentas y no enumera los regímenes de ajuste citados."
+    },
+    "S162": {
+      "key": "leyes/16320-1992:479->decretos-ley/14948-1979:28:numeral:5",
+      "category": "source_artifact",
+      "note": "El art. 28 anuncia modificaciones al Texto Ordenado 1976 y remite a (*) sin transcribirlas."
+    },
+    "S163": {
+      "key": "leyes/16713-1995:46->leyes/16713-1995:14:inciso:4",
+      "category": "source_artifact",
+      "note": "El art. 90 de la Ley 20.130 sustituyó el art. 46 de la Ley 16.713. Al consolidar el texto se conserva «de la presente ley». El inciso cuarto del art. 14 de la Ley 20.130 sí refiere a la Caja Notarial. https://www.impo.com.uy/bases/leyes-originales/20130-2023/90 y https://www.impo.com.uy/bases/leyes/20130-2023/14"
+    },
+    "S164": {
+      "key": "leyes/16713-1995:57->leyes/16713-1995:140:literal:C",
+      "category": "genuine_missing",
+      "note": "El art. 140 trata la garantía estatal en un párrafo sin literal C."
+    },
+    "S165": {
+      "key": "leyes/16736-1996:310->leyes/16170-1990:36:literal:J",
+      "category": "source_artifact",
+      "note": "El destino es una disposición modificativa. La nota identifica la disposición modificada y el cuerpo remite a (*) sin reproducir la lista."
+    },
+    "S166": {
+      "key": "leyes/16736-1996:675->leyes/16736-1996:665:literal:B",
+      "category": "source_artifact",
+      "note": "IMPO reemplaza por \"(*)\" el texto que contenía los literales. Texto IMPO: \"por el siguiente: (*)\""
+    },
+    "S167": {
+      "key": "leyes/16736-1996:675->leyes/16736-1996:665:literal:C",
+      "category": "source_artifact",
+      "note": "IMPO reemplaza por \"(*)\" el texto que contenía los literales. Texto IMPO: \"por el siguiente: (*)\""
+    },
+    "S168": {
+      "key": "leyes/17011-1998:100->leyes/9956-1940:11:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "El art. 100 de la Ley 17.011 remite al plazo de renovación del segundo inciso original. Es una regla transitoria sobre el régimen anterior, derogado por el art. 106 de la misma ley. https://www.impo.com.uy/bases/leyes-originales/9956-1940/11"
+    },
+    "S169": {
+      "key": "leyes/17164-1999:116->leyes/16736-1996:305:literal:A",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 16.170\""
+    },
+    "S170": {
+      "key": "leyes/17164-1999:116->leyes/16736-1996:305:literal:B",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 16.170\""
+    },
+    "S171": {
+      "key": "leyes/17164-1999:116->leyes/16736-1996:305:literal:C",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 16.170\""
+    },
+    "S172": {
+      "key": "leyes/17556-2002:43->decretos-ley/14189-1974:246:literal:A",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 11.923\""
+    },
+    "S173": {
+      "key": "leyes/17556-2002:43->decretos-ley/14189-1974:246:literal:B",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 11.923\""
+    },
+    "S174": {
+      "key": "leyes/17556-2002:117->decretos-ley/14206-1974:36:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "IMPO muestra \"(*)\": el artículo se reescribió varias veces después de esta cita de 2002. Nota IMPO: \"Ley Nº 17.930 de 19/12/2005 artículo 144\". La Ley 19.841, art. 43, derogó el Decreto Ley 14.206 en 2019."
+    },
+    "S175": {
+      "key": "leyes/17829-2004:2->leyes/18212-2007:12:literalInInciso:3:A",
+      "category": "extraction_fp",
+      "note": "A) figura en línea después de «dos modalidades» y B) comienza otro renglón. El inventario omite A."
+    },
+    "S176": {
+      "key": "leyes/17844-2004:8->leyes/17503-2002:1:numeral:7",
+      "category": "pre_amendment_historical",
+      "note": "El art. 1 fue sustituido por la Ley 20.212 art. 254 en 2023. Las listas actuales reinician la numeración y no superan 5."
+    },
+    "S177": {
+      "key": "leyes/17844-2004:8->leyes/17503-2002:1:numeral:6",
+      "category": "pre_amendment_historical",
+      "note": "Ley 17.503 art. 1 fue reescrito por Ley 20.212 art. 254 (2023) con numerales 1..5; la cita es de 2004."
+    },
+    "S178": {
+      "key": "leyes/17844-2004:8->leyes/17503-2002:1:numeral:8",
+      "category": "pre_amendment_historical",
+      "note": "Ley 17.503 art. 1 fue reescrito por Ley 20.212 art. 254 (2023) con numerales 1..5; la cita es de 2004."
+    },
+    "S179": {
+      "key": "leyes/17930-2005:195->leyes/17930-2005:172:inciso:2",
+      "category": "pre_amendment_historical",
+      "note": "Ley 17.930 art. 172 was rewritten by Ley 19.355 art. 333 and Ley 20.446 art. 297 into a single inciso; art. 195 (2005) cites the pre-amendment inciso 2."
+    },
+    "S180": {
+      "key": "leyes/18172-2007:94->leyes/18172-2007:88:literal:B",
+      "category": "source_artifact",
+      "note": "La nota del destino advierte que el anexo referido no se publicó adjunto."
+    },
+    "S181": {
+      "key": "leyes/18256-2008:22->leyes/9515-1935:35:numeral:24",
+      "category": "extraction_fp",
+      "note": "La etiqueta figura al inicio de línea como número seguido de espacios, sin signo ordinal ni paréntesis."
+    },
+    "S182": {
+      "key": "leyes/18283-2008:12->codigo-penal/9155-1933:366:numeral:9",
+      "category": "pre_amendment_historical",
+      "note": "La Ley 19.120 art. 7 sustituyó en 2013 el art. 366 citado en 2008."
+    },
+    "S183": {
+      "key": "leyes/18362-2008:245->leyes/18362-2008:243:literal:A",
+      "category": "genuine_missing",
+      "note": "El art. 243 contiene prosa reglamentaria sin lista de servidumbres. El art. 244 también remite a esa lista."
+    },
+    "S184": {
+      "key": "leyes/18387-2008:8->codigo-general-proceso/15982-1988:6:numeral:1",
+      "category": "extraction_fp",
+      "note": "La Ley 18.387 art. 6 numeral 1 menciona al propio deudor. El CGP se cita después para los arts. 117 y 118."
+    },
+    "S185": {
+      "key": "leyes/18446-2008:9->leyes/18446-2008:68:inciso:3",
+      "category": "genuine_missing",
+      "note": "El artículo trata del informe anual, tiene un solo inciso y la nota no registra cambios. Texto IMPO: \"(Informe anual)\""
+    },
+    "S186": {
+      "key": "leyes/18719-2010:176->leyes/18172-2007:123:literalInInciso:3:C",
+      "category": "extraction_fp",
+      "note": "La nota identifica expresamente C del inciso 3. La tabla de valores distorsiona el conteo de párrafos."
+    },
+    "S187": {
+      "key": "leyes/18732-2011:3->leyes/18211-2007:61:literalInInciso:7:B",
+      "category": "extraction_fp",
+      "note": "Los aportes de los trabajadores introducen A, B y C. Los cortes de línea del texto corrido inflan el índice de 7 a 10."
+    },
+    "S188": {
+      "key": "leyes/18732-2011:3->leyes/18211-2007:61:literalInInciso:7:C",
+      "category": "extraction_fp",
+      "note": "Los aportes de los trabajadores introducen A, B y C. Los cortes de línea del texto corrido inflan el índice de 7 a 10."
+    },
+    "S189": {
+      "key": "leyes/18788-2011:8->decretos-ley/14416-1975:346:numeral:43",
+      "category": "repealing_or_amending",
+      "note": "La oración dispone la sustitución, eliminación o derogación de la disposición citada."
+    },
+    "S190": {
+      "key": "leyes/18834-2011:132->leyes/13921-1970:5:literal:A",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 13.797\""
+    },
+    "S191": {
+      "key": "leyes/18834-2011:132->leyes/13921-1970:5:literal:B",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Ley Nº 13.797\""
+    },
+    "S192": {
+      "key": "leyes/18996-2012:305->leyes/9515-1935:35:numeral:29",
+      "category": "extraction_fp",
+      "note": "La etiqueta figura al inicio de línea como número seguido de espacios, sin signo ordinal ni paréntesis."
+    },
+    "S193": {
+      "key": "leyes/19164-2013:3->leyes/18407-2008:205:literalInNumeral:9:G",
+      "category": "pre_amendment_historical",
+      "note": "La nota del art. 205 indica que la Ley 19.164 art. 2 dio redacción a G del numeral 9. La redacción posterior de la Ley 19.181 solo contiene A a F."
+    },
+    "S194": {
+      "key": "leyes/19172-2013:8->leyes/19172-2013:5:literal:E",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Decreto Ley Nº 14.294\""
+    },
+    "S195": {
+      "key": "leyes/19172-2013:8->leyes/19172-2013:5:literal:F",
+      "category": "source_artifact",
+      "note": "IMPO muestra el artículo solo como \"(*)\"; su nota dice: \"Este artículo dio nueva redacción a: Decreto Ley Nº 14.294\""
+    },
+    "S196": {
+      "key": "leyes/19210-2014:20->codigo-general-proceso/15982-1988:381:numeral:12",
+      "category": "repealing_or_amending",
+      "note": "La oración dispone la sustitución, eliminación o derogación de la disposición citada."
+    },
+    "S197": {
+      "key": "leyes/19210-2014:30->leyes/18212-2007:12:literalInInciso:3:A",
+      "category": "extraction_fp",
+      "note": "A) figura en línea después de «dos modalidades» y B) comienza otro renglón. El inventario omite A."
+    },
+    "S198": {
+      "key": "leyes/19438-2016:30->leyes/12804-1960:338:literal:D",
+      "category": "repealing_or_amending",
+      "note": "La oración dispone la sustitución, eliminación o derogación de la disposición citada."
+    },
+    "S199": {
+      "key": "leyes/19775-2019:132->leyes/19775-2019:68:literalInNumeral:1:D",
+      "category": "genuine_missing",
+      "note": "La cita invierte los niveles. El art. 68 contiene el numeral 1 bajo el literal D, pero se pide D dentro de 1."
+    },
+    "S200": {
+      "key": "leyes/19775-2019:173->decretos-ley/15524-1984:27:numeral:5",
+      "category": "source_artifact",
+      "note": "El texto disponible se limita a (*) con remisión al original. No permite verificar la subdivisión."
+    },
+    "S201": {
+      "key": "leyes/19783-2019:5->decretos-ley/15605-1984:3:literalInNumeral:5:A",
+      "category": "pre_amendment_historical",
+      "note": "La cita de 2019 pide A dentro del numeral 5. La redacción de 2020 del art. 3 del Decreto Ley 15.605 enumera primero A y luego 1 a 10."
+    },
+    "S202": {
+      "key": "leyes/19889-2020:204->leyes/19889-2020:145:literal:M",
+      "category": "source_artifact",
+      "note": "El destino es una disposición modificativa. La nota identifica la disposición modificada y el cuerpo remite a (*) sin reproducir la lista."
+    },
+    "S203": {
+      "key": "leyes/19924-2020:383->leyes/19889-2020:202:numeral:5",
+      "category": "pre_amendment_historical",
+      "note": "El art. 202 fue sustituido por la Ley 20.446 art. 351 en 2025 y ahora enumera 1 a 4."
+    },
+    "S204": {
+      "key": "leyes/20075-2022:290->leyes/9515-1935:35:numeral:24",
+      "category": "extraction_fp",
+      "note": "La etiqueta figura al inicio de línea como número seguido de espacios, sin signo ordinal ni paréntesis."
+    },
+    "S205": {
+      "key": "leyes/20130-2023:137->leyes/20130-2023:109:numeral:5",
+      "category": "source_artifact",
+      "note": "El destino es una disposición modificativa. La nota identifica la disposición modificada y el cuerpo remite a (*) sin reproducir la lista."
+    },
+    "S206": {
+      "key": "leyes/20130-2023:137->leyes/20130-2023:109:literalInNumeral:5:C",
+      "category": "source_artifact",
+      "note": "El art. 109 remite a (*) y su nota indica que dio nueva redacción al art. 103 de la Ley 16.713. No permite comprobar C dentro de 5."
+    },
+    "S207": {
+      "key": "leyes/20130-2023:146->leyes/20130-2023:126:literal:D",
+      "category": "genuine_missing",
+      "note": "El art. 126 de la misma ley solo enumera dos modalidades, A y B."
+    },
+    "S208": {
+      "key": "leyes/20130-2023:270->decretos-ley/15524-1984:23:literal:A",
+      "category": "source_artifact",
+      "note": "El texto disponible se limita a (*) con remisión al original. No permite verificar la subdivisión."
+    },
+    "S209": {
+      "key": "leyes/20130-2023:300->leyes/16713-1995:45:literal:F",
+      "category": "genuine_missing",
+      "note": "La redacción del art. 45 dada por la propia Ley 20.130 art. 89 solo enumera A a D."
+    },
+    "S210": {
+      "key": "leyes/20212-2023:637->leyes/17556-2002:71:literal:A",
+      "category": "source_artifact",
+      "note": "El destino es una disposición modificativa. La nota identifica la disposición modificada y el cuerpo remite a (*) sin reproducir la lista."
+    },
+    "S211": {
+      "key": "leyes/5495-1916:23->leyes/5495-1916:10:inciso:B",
+      "category": "pre_amendment_historical",
+      "note": "El art. 10 fue sustituido en 1936 por la Ley 9.602 art. 1, con posterioridad a la cita de 1916."
+    },
+    "S212": {
+      "key": "leyes/9515-1935:35->leyes/9515-1935:19:numeral:30",
+      "category": "extraction_fp",
+      "note": "La etiqueta figura al inicio de línea como número seguido de espacios, sin signo ordinal ni paréntesis."
+    },
+    "S213": {
+      "key": "leyes/9940-1940:131->leyes/9940-1940:14:inciso:F",
+      "category": "extraction_fp",
+      "note": "El encabezado de recursos incorporados de leyes anteriores se vinculó al art. 14 de la propia ley sobre subsidios."
+    }
+  }
+}

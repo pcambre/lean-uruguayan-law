@@ -1,0 +1,308 @@
+{
+  "phase": 4,
+  "seed": 20261217,
+  "judged_at": "2026-12-15",
+  "notes": "Stratified random sample (30 external_in_scope + 30 internal) of Phase 4 Track B prose citations over the 1,685-norm corpus (28,816 checked). Verdicts proposed by Claude. Reviewed by Codex against golden/fixtures.",
+  "verdicts": {
+    "S001": {
+      "identity": "747fb0b59896cd2612ed",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 17 de leyes/20130-2023, que existe. Cita: \"nvergencia de regímenes (artículos 16 y 17 de la Ley N° 20.130, de 2 de mayo de 2023).\""
+    },
+    "S002": {
+      "identity": "d18d49b71b1530b33fc1",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 145 de leyes/12802-1960, que existe. Cita: \"se al inciso primero del artículo 145 de la Ley Nº 12.802, de 30 de noviembre de 1\""
+    },
+    "S003": {
+      "identity": "83c662d54e09db77930b",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 358 de codigo-general-proceso/15982-1988, que existe. Cita: \"será el previsto en los artículos 353 a 361 inclusive del Código General del Proceso.\""
+    },
+    "S004": {
+      "identity": "e175fa065d6276045769",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 752 de leyes/19355-2015, que existe. Cita: \"la redacción dada por el artículo 752 de la Ley N° 19.355 de 19 de diciembre de 20\""
+    },
+    "S005": {
+      "identity": "d41e87115a979c2a3279",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 590 de leyes/17296-2001, que existe. Cita: \"l tributo creado por los artículos 590 y siguientes de la Ley Nº 17.296, de 21 de f\""
+    },
+    "S006": {
+      "identity": "7e0d2f0759b8149fd7c5",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 220 de constitucion/1967-1967, que existe. Cita: \"ismos comprendidos en el artículo 220 de la Constitución de la República que tuvie\""
+    },
+    "S007": {
+      "identity": "b7c0d4183b6040ba4525",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 66 de constitucion/1967-1967, que existe. Cita: \"cia de lo previsto en el artículo 66 de la Constitución de la República.\""
+    },
+    "S008": {
+      "identity": "ffc06fe5fab541e60875",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 337 de leyes/13032-1961, que existe. Cita: \"a que hace referencia el artículo 337 de la Ley Nº 13.032, de 7 de diciembre de 19\""
+    },
+    "S009": {
+      "identity": "04730b9f6f865d44832b",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 54 de leyes/16226-1991, que existe. Cita: \"o 042.025 \"Prima técnica artículo 54 de la Ley Nº 16.226\", 042.067 \"Compensación\""
+    },
+    "S010": {
+      "identity": "7496859b2782be8939fd",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 474 de leyes/14106-1973, que existe. Cita: \"idas a que se refiere el artículo 474º de la ley 14.106, de 14 de marzo de 1973, co\""
+    },
+    "S011": {
+      "identity": "e86dcfa44e386a628dab",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 471 de leyes/17930-2005, que existe. Cita: \"con lo dispuesto en los artículos 471 y siguientes de la Ley 17.930 de 19 de dicie\""
+    },
+    "S012": {
+      "identity": "f12416eb22fe111f0d9e",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 9 de leyes/15739-1985, que existe. Cita: \"SERVANCIAS Deróganse los artículos 1º a 4º, 6º a 28 y 44 a 50 de la Ley Nº 15.739, de 28 de marzo de 1985;\""
+    },
+    "S013": {
+      "identity": "3fd5e5b2e69811d7b1d6",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 144 de leyes/13835-1970, que existe. Cita: \"a lo establecido en los artículos 144 de la Ley N° 13.835, de 7 de enero de 1970,\""
+    },
+    "S014": {
+      "identity": "f028b94a05265ba1cff9",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 278 de leyes/18719-2010, que existe. Cita: \"ealicen al amparo de los artículos 52, 55, 87, 106, 122, 129, 162, 174, 190, 192, 193, 278 inciso primero, 340, 366, 372, 390, 426, 432\""
+    },
+    "S015": {
+      "identity": "976a70c956b7bd73998a",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 39 de leyes/13728-1968, que existe. Cita: \"s, elaborado conforme al artículo 39 de la Ley N° 13.728, de 17 de diciembre de 1\""
+    },
+    "S016": {
+      "identity": "54103bb21b05bee75bb9",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 18 de leyes/15913-1987, que existe. Cita: \"Sustitúyese el artículo 18 de la Ley N° 15.913, de 27 de noviembre de 1\""
+    },
+    "S017": {
+      "identity": "5d0aabd36a5e7c20dea3",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 1664 de codigo-civil/16603-1994, que existe. Cita: \"alidades previstas en el artículo 1664 del Código Civil (artículo 1097 del Código C\""
+    },
+    "S018": {
+      "identity": "1ab58b3adae12aa4305f",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 645 de leyes/19924-2020, que existe. Cita: \"upuestal aprobado por el artículo 645 de la Ley N° 19.924, de 18 de diciembre de 2\""
+    },
+    "S019": {
+      "identity": "694bf78cab3cebd12ca5",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 220 de constitucion/1967-1967, que existe. Cita: \"os que se regulan por el artículo 220 de la Constitución de la República, mantendr\""
+    },
+    "S020": {
+      "identity": "23347bf9dbba2a0fb860",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 3 de decretos-ley/14411-1975, que existe. Cita: \"n, reforma y demolición (artículo 3º del Decreto-Ley Nº 14.411 de 7 de agosto de\""
+    },
+    "S021": {
+      "identity": "bc401a483136ee5a81cc",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 6 de decretos-ley/15675-1984, que existe. Cita: \"Deróganse los artículos 1°, 2°, 4° y 6° del Decreto-Ley N° 15.675, de 16 de noviembr\""
+    },
+    "S022": {
+      "identity": "27dc0776eb3f84b8be71",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 69 de leyes/19121-2013, que existe. Cita: \"iembre de 1992, y de los artículos 68 y 69 de la Ley N° 19.121, de 20 de agosto de 2013\""
+    },
+    "S023": {
+      "identity": "574030763e34f23a44fa",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 260 de leyes/13737-1969, que existe. Cita: \"erógase el inciso 1º del artículo 260 de la ley 13.737, de 9 de enero de 1969. A p\""
+    },
+    "S024": {
+      "identity": "c88fa175f3670a8bde5b",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 290 de leyes/15903-1987, que existe. Cita: \"facultad prevista en el artículo 290 de la ley 15.903, de 10 de noviembre de 1987\""
+    },
+    "S025": {
+      "identity": "89126faff8601200a66f",
+      "verdict": "fp",
+      "note": "Ley de 1991: cita el TOCAF entonces vigente y se resolvió contra el de 2012, cuyo art. 91 trata de Letras de Tesorería, no de auditoría."
+    },
+    "S026": {
+      "identity": "00ae2b4ee62629a73b7f",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 135 de leyes/13737-1969, que existe. Cita: \"de lo dispuesto por los artículos 134 a 139 de la Ley Nº 13.737, de 9 de enero de 1969,\""
+    },
+    "S027": {
+      "identity": "b00e57a29c286b23b9e1",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 5 de leyes/11638-1951, que existe. Cita: \"Derecho de análisis). E) Artículo 5º de la Ley Nº 11.638, de 16 de febrero de 195\""
+    },
+    "S028": {
+      "identity": "fd637f99498cff1ce502",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 487 de leyes/17930-2005, que existe. Cita: \"rtamental previsto en el artículo 487 de la Ley Nº 17.930, de 19 de diciembre de 2\""
+    },
+    "S029": {
+      "identity": "a020c87bb5a286e698a7",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 211 de leyes/16320-1992, que existe. Cita: \"la redacción dada por el artículo 211 de la ley 16.320, de 1º de noviembre de 1992\""
+    },
+    "S030": {
+      "identity": "3b5647d91f8ccfdddc86",
+      "verdict": "tp",
+      "note": "El texto cita de forma expresa el articulo 482 de leyes/16170-1990, que existe. Cita: \"ibuto establecido en los artículos 480 a 487 de la Ley Nº 16.170, de 28 de diciembre de 1\""
+    },
+    "S031": {
+      "identity": "bae6333fa1a83872c426",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 1175, que existe. Cita: \"aria de los legatarios. (Artículo 1175). Sin embargo, el cónyuge a quien por cuenta\""
+    },
+    "S032": {
+      "identity": "a28ea39cc2942f795c28",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 263, que existe. Cita: \"con lo dispuesto por los artículos 262 a 267. (*)\""
+    },
+    "S033": {
+      "identity": "0d29bddf40f801ac8739",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 452, que existe. Cita: \"ada en el literal a) del artículo 452 de la presente ley. (*)\""
+    },
+    "S034": {
+      "identity": "aa946744a2d3185bf2dd",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 280, que existe. Cita: \"37), retiro obligatorio (artículos 279 y 280), así como, a partir de que cumplan la edad\""
+    },
+    "S035": {
+      "identity": "61c04795617ea0d14eb6",
+      "verdict": "tp",
+      "note": "El texto cita su propio capitulo III, que existe. Cita: \"las aguas superficiales (capítulo III), de los aplicables a las aguas subterráneas\""
+    },
+    "S036": {
+      "identity": "eaa6c849d160368490a7",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 174, que existe. Cita: \"sto en el numeral 2) del artículo 174 de la presente ley, o cualquier combinación\""
+    },
+    "S037": {
+      "identity": "6d59f7dd696c15c3ecd4",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 41, que existe. Cita: \"o de lo dispuesto en los artículos 36 al 41 de la presente ley. A esos efectos se entien\""
+    },
+    "S038": {
+      "identity": "86e6828b7ebcfa63b5d1",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 25, que existe. Cita: \"r el asunto por equidad (artículo 25.1). (*)\""
+    },
+    "S039": {
+      "identity": "a6bd90137268be51e937",
+      "verdict": "tp",
+      "note": "El art. 105 cita la sección III del capítulo 1 del Decreto 413/023 sobre prestaciones del régimen de ahorro individual obligatorio."
+    },
+    "S040": {
+      "identity": "c0b48fb2d777fd51a5fd",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 15, que existe. Cita: \"Administración Central (artículos 12 a 18 de la presente ley).\""
+    },
+    "S041": {
+      "identity": "803d05da9eabd2e9f44b",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 85, que existe. Cita: \"ina, pero en el caso del artículo 85 deberá necesariamente concurrir donde fuere\""
+    },
+    "S042": {
+      "identity": "ed16b271a1d444bac721",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 124, que existe. Cita: \"cado a que se refiere el artículo 124 de esta ley, o estuvo en condiciones de obte\""
+    },
+    "S043": {
+      "identity": "a2842a064ad07ca17b33",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 24, que existe. Cita: \"sto en el numeral 5) del artículo 24. 160.3 El testigo que citado por el tribunal\""
+    },
+    "S044": {
+      "identity": "61f51d06bb4b3b67fd39",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 106, que existe. Cita: \"a lo establecido en los artículos 106, 107 y 109. (*)\""
+    },
+    "S045": {
+      "identity": "dffa8ff8a00502f11662",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 9, que existe. Cita: \"ciones requeridas por el artículo 9° de la presente ley para ser participantes de\""
+    },
+    "S046": {
+      "identity": "5cdcec4f7622f9565b9e",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 14, que existe. Cita: \"oyectos a que refiere el artículo 14 de la presente ley.\""
+    },
+    "S047": {
+      "identity": "ee4a04b5aee3ddf383b3",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 23, que existe. Cita: \"es a lo dispuesto en los artículos 20 y 23 de la presente ley, serán sancionadas discip\""
+    },
+    "S048": {
+      "identity": "9a0a77083b77dc83fe99",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 30, que existe. Cita: \"delitos previstos en los artículos 30 a 33 de la presente ley o de las actividades deli\""
+    },
+    "S049": {
+      "identity": "09d09a2363de94da2d23",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 124, que existe. Cita: \"de lo establecido en los artículos 122 a 126 de esta ley, será de aplicación para la Dire\""
+    },
+    "S050": {
+      "identity": "3bd40ab509267b59f4e1",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 45, que existe. Cita: \"me a lo dispuesto en los artículos 45 a 48 de esta ley. (*)\""
+    },
+    "S051": {
+      "identity": "62048cb22b13ca72e124",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 1505, que existe. Cita: \"s meramente personales. (Artículo 1505). (*)\""
+    },
+    "S052": {
+      "identity": "48a0ac4983799ad49f55",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 363, que existe. Cita: \"que se establecen en el artículo 363. 362.2 Podrá estipularse en el contrato soci\""
+    },
+    "S053": {
+      "identity": "df74560a7f06c191d85e",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 9, que existe. Cita: \"situación prevista en el artículo 9. Se consideran servicios de competencia de l\""
+    },
+    "S054": {
+      "identity": "771b6ca13d0a48430e78",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 2, que existe. Cita: \"dad a lo previsto en los artículos 2º y 6º de la presente ley, será oponible a terceros\""
+    },
+    "S055": {
+      "identity": "f9bb02142dea4cf85519",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 350, que existe. Cita: \"o con lo dispuesto en el artículo 350. Se confeccionará acta de cada reunión.\""
+    },
+    "S056": {
+      "identity": "52b8de864238b45a99e6",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 446, que existe. Cita: \"la redacción dada por el artículo 446 de la presente ley. Sobre lo establecido en\""
+    },
+    "S057": {
+      "identity": "365240dffb1a58251206",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 13, que existe. Cita: \"bligados previstos en el Artículo 13 de la presente ley.\""
+    },
+    "S058": {
+      "identity": "ff9f8c9e3252ebc5292e",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 1052, que existe. Cita: \"rsona que lo transmite. (Artículo 1052 inciso 3º). (*)\""
+    },
+    "S059": {
+      "identity": "d4aed388b721d11ec1f4",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 7, que existe. Cita: \"isión Asesora Registral (artículo 7º). Contra las decisiones de la Dirección Gene\""
+    },
+    "S060": {
+      "identity": "87a6715dafbc1365b959",
+      "verdict": "tp",
+      "note": "El texto cita su propio articulo 5, que existe. Cita: \"pósitos excluidos en los artículos 5° y 6° del presente Decreto. Las oportunidades y fo\""
+    }
+  }
+}

@@ -1,0 +1,2337 @@
+{
+  "seed": 20261216,
+  "judged_at": "2026-12-17",
+  "notes": "Full census (466/466) of results/track_b_faults.csv over the 3,648-norm corpus. 129 verdicts carried over by exact identity from cut-30e4321-1685; 337 new faults audited by scope, target structure, and clause context.",
+  "verdicts": {
+    "F001": {
+      "identity": "8d0e44306490334cbafc",
+      "category": "ambiguous_valid",
+      "note": "CAROU art. 251 -> CGP 'Capítulo II del Título V' (CGP has Título V in both Libro I and Libro II)"
+    },
+    "F002": {
+      "identity": "24c40dd747fb2c753939",
+      "category": "extraction_fp",
+      "note": "Código de Aguas art. 42 -> Código Rural art. 364: valid citation to Título III of the 1875 Rural Code (arts. 337-628, 'Del dominio y aprovechamiento de las aguas'), kept in force by art. 290 of the 1941 Code until Código de Aguas art. 199 (1978); extractor binds 'Código Rural' to the 1941 Code"
+    },
+    "F003": {
+      "identity": "5cd4fdb7d9ca980f2e13",
+      "category": "extraction_fp",
+      "note": "Código de Aguas art. 42 -> Código Rural art. 365: valid citation to Título III of the 1875 Rural Code (arts. 337-628, 'Del dominio y aprovechamiento de las aguas'), kept in force by art. 290 of the 1941 Code until Código de Aguas art. 199 (1978); extractor binds 'Código Rural' to the 1941 Code"
+    },
+    "F004": {
+      "identity": "a04beb38fb135cba141e",
+      "category": "ambiguous_valid",
+      "note": "Civil Code art. 947 -> 'Capítulo III, Título II del Libro Cuarto' (Libro IV has Parte I and Parte II, both with Título II)"
+    },
+    "F005": {
+      "identity": "8605bea9357dcdad5a29",
+      "category": "ambiguous_valid",
+      "note": "Civil Code art. 1168 -> 'Capítulo I, Título II del Libro Cuarto' (Libro IV has Parte I and Parte II, both with Título II)"
+    },
+    "F006": {
+      "identity": "26405b94d53818d6ba80",
+      "category": "ambiguous_valid",
+      "note": "Civil Code art. 1313 -> 'Capítulo IV del siguiente Título' (relative container)"
+    },
+    "F007": {
+      "identity": "0a1d7f5e7a8fefb3640e",
+      "category": "extraction_fp",
+      "note": "CPP art. 81-BIS -> art. 344-BIS inside long Código Penal crime list beyond 420-char before_clause window"
+    },
+    "F008": {
+      "identity": "ada9e0bf2cc170e74116",
+      "category": "extraction_fp",
+      "note": "Código Rural art. 206 -> 'Capítulo III, Sección III, de este Código' (comma-inverted rank where Sección > Capítulo)"
+    },
+    "F009": {
+      "identity": "8fa0db240389e5fe3979",
+      "category": "extraction_fp",
+      "note": "Código Rural art. 290 -> 'Título I. Sección XVI': the article itself cites the 1875 Rural Code 'con los números que actualmente tienen' (Sección XVI = arts. 174-243 of 1875); extractor binds it internally to the 1941 Code"
+    },
+    "F010": {
+      "identity": "c7ba4884c5b653f3200b",
+      "category": "ambiguous_valid",
+      "note": "Código Rural art. 51 -> Civil Code 'Sección II, Título IV, Libro II' (omits Capítulo within Título IV)"
+    },
+    "F011": {
+      "identity": "1e1a27c90c0676d38f02",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos-ley/10143-1942 art. 12 sin nodo articulo 18 (contexto de norma externa, tabla o reglamento embebido): s casos previstos por el artículo 18, la designación de substitutos de los miemb"
+    },
+    "F012": {
+      "identity": "d611c8baf7413fa13db6",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos-ley/10397-1943 art. 1 sin nodo articulo 18 (contexto de norma externa, tabla o reglamento embebido): : A) (*) B) (*) C) En el artículo 18 (*) En el inciso C) aumentar a diez por cie"
+    },
+    "F013": {
+      "identity": "6bfb515f4edbccd68ee8",
+      "category": "extraction_fp",
+      "note": "Cita externa no resuelta en decretos-ley/14189-1974 art. 182 hacia decretos/716-1971 articulo 14: de Honor de la Policía (artículo 14 del Decreto Nº 716/971, de 1º de noviembre d"
+    },
+    "F014": {
+      "identity": "fc410b88204d4e20e39f",
+      "category": "extraction_fp",
+      "note": "\"Ley 14.106, artículos 235 a 242, y artículo 247, decreto 418/973\": el 247 es de la ley."
+    },
+    "F015": {
+      "identity": "8fe41ded6c08a6ce5e2c",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos-ley/14190-1974 art. 3 sin nodo articulo 12 (contexto de norma externa, tabla o reglamento embebido): mese el inciso final del artículo 12."
+    },
+    "F016": {
+      "identity": "84f268ef516a329a1093",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos-ley/14190-1974 art. 5 sin nodo articulo 427 (contexto de norma externa, tabla o reglamento embebido): mese el inciso final del artículo 427."
+    },
+    "F017": {
+      "identity": "ddecf82a6747f7543b82",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos-ley/14190-1974 art. 7: Los artículos 597, 598 y 599 del proyecto, pasarán a llevar los números 6"
+    },
+    "F018": {
+      "identity": "f370c5fd494bd4260cd6",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos-ley/14190-1974 art. 7: Los artículos 597, 598 y 599 del proyecto, pasarán a llevar los números 6"
+    },
+    "F019": {
+      "identity": "f50077b720b906fedc29",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos-ley/14190-1974 art. 7: Los artículos 597, 598 y 599 del proyecto, pasarán a llevar los números 6"
+    },
+    "F020": {
+      "identity": "29d8e13c7641661c2e5a",
+      "category": "extraction_fp",
+      "note": "\"Sección I del Capítulo VIII\" es del propio DL 14.219."
+    },
+    "F021": {
+      "identity": "e49797abc84e83d8b01e",
+      "category": "extraction_fp",
+      "note": "\"Contratos de préstamo\": no es remisión normativa."
+    },
+    "F022": {
+      "identity": "3f72368b01b84682bf1d",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/104-1968 tiene menos artículos en IMPO que el citado (84); posible anexo o texto consolidado/derogado."
+    },
+    "F023": {
+      "identity": "a650cf9e6c660c4a63c7",
+      "category": "source_artifact",
+      "note": "DL 14.165 ratifica por referencia el Decreto 700/973; IMPO solo almacena los 4 artículos de ratificación."
+    },
+    "F024": {
+      "identity": "0045e6b1241c0107114f",
+      "category": "extraction_fp",
+      "note": "Remisión anafórica (\"citado/referido\") a una norma nombrada antes."
+    },
+    "F025": {
+      "identity": "2f1b4fea58afccd58dbd",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/14105-1973 aparece colapsada/resumida en IMPO (4 artículos)."
+    },
+    "F026": {
+      "identity": "1f472fa3be95cc9dd490",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos-ley/14348-1975 art. 1: ales a que se refiere el artículo 737 del Texto Legal Ordenado (contenidas en el"
+    },
+    "F027": {
+      "identity": "ed2056553dde72e286a0",
+      "category": "extraction_fp",
+      "note": "Remisión anafórica (\"citado/referido\") a una norma nombrada antes."
+    },
+    "F028": {
+      "identity": "9022c21a0b3142d1775d",
+      "category": "extraction_fp",
+      "note": "Probablemente DL 14.157 (verificar)."
+    },
+    "F029": {
+      "identity": "92c3bd7934bc780e33c6",
+      "category": "extraction_fp",
+      "note": "Lista con atribución única final al DL 14.219."
+    },
+    "F030": {
+      "identity": "9a3b37d110ab9a789e23",
+      "category": "extraction_fp",
+      "note": "DL de 1933 cita art. 382 del Código Penal de 1889 (versión anterior al CP 1933)."
+    },
+    "F031": {
+      "identity": "1709457bee44d8a3a7ce",
+      "category": "extraction_fp",
+      "note": "Remite a la Ley 15.903."
+    },
+    "F032": {
+      "identity": "234906a1bf7dcdfff972",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/107-1995 (leyes/13426-1965): cita a norma reglamentada atribuida como interna (articulo 32)."
+    },
+    "F033": {
+      "identity": "7b2a75a15991218826d9",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/116-1977 (decretos-ley/14629-1977): cita a norma reglamentada atribuida como interna (articulo 85)."
+    },
+    "F034": {
+      "identity": "95a1ced8d0338186a636",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/120-2019 (leyes/18256-2008): cita a norma reglamentada atribuida como interna (capitulo I)."
+    },
+    "F035": {
+      "identity": "0c74158ec7f291e44bd9",
+      "category": "source_artifact",
+      "note": "Reglamento entero embebido en el art. 1 del Decreto 110/982."
+    },
+    "F036": {
+      "identity": "05b3f24de2c83a4750db",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos/131-2004 art. 20: médica de acuerdo con la sección 8 del Estándar Internacional para la Excepción"
+    },
+    "F037": {
+      "identity": "f91daca459326d92b961",
+      "category": "extraction_fp",
+      "note": "Referencia anafórica (\"artículo 699 referido\") a la Ley 20.446, no al Decreto 141/2026."
+    },
+    "F038": {
+      "identity": "b8d36bf88d8351622452",
+      "category": "extraction_fp",
+      "note": "Referencia anafórica (\"artículo 699 referido\") a la Ley 20.446, no al Decreto 141/2026."
+    },
+    "F039": {
+      "identity": "2b89a0261a8df47e4c46",
+      "category": "extraction_fp",
+      "note": "Decreto 146/009 art. 3 -> 'artículo 7° numeral 4' implicitly refers to regulated Ley 18.387, not Decree 146/009"
+    },
+    "F040": {
+      "identity": "a6acffc1f9733e85ca85",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/147-1992 (leyes/16244-1992): cita a norma reglamentada atribuida como interna (articulo 663)."
+    },
+    "F041": {
+      "identity": "1a620bc5dbfa09b2a7ca",
+      "category": "extraction_fp",
+      "note": "list_header_norm atribuyó el art. 63 interno del Decreto 148/2007 al Decreto-Ley 14.411."
+    },
+    "F042": {
+      "identity": "624239458f7a1d150ebb",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/349-2005 aparece colapsada/resumida en IMPO (1 artículos)."
+    },
+    "F043": {
+      "identity": "0ae1521408fe24a8b8a6",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina a Capítulos II y III del Título IX del Código Aeronáutico; el paréntesis descriptivo impidió adjuntar Título IX."
+    },
+    "F044": {
+      "identity": "8de9c496e4da52020054",
+      "category": "extraction_fp",
+      "note": "Remite al título de la ley reglamentada."
+    },
+    "F045": {
+      "identity": "5204c5cde24c47077c58",
+      "category": "extraction_fp",
+      "note": "Remite a la Ley 17.164."
+    },
+    "F046": {
+      "identity": "5d182e68db60b7d44adb",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/160-2019 (leyes/19307-2014): cita a norma reglamentada atribuida como interna (articulo 117)."
+    },
+    "F047": {
+      "identity": "1594d3d628f7433074c2",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/160-2019 (leyes/19307-2014): cita a norma reglamentada atribuida como interna (articulo 100)."
+    },
+    "F048": {
+      "identity": "c9d7d5e5b85d58af77ce",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina a división homónima (capitulo IV) en leyes/19307-2014 sin contenedor explícito en la cláusula."
+    },
+    "F049": {
+      "identity": "794b14c3f766f2791793",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina a división homónima (capitulo III) en leyes/19307-2014 sin contenedor explícito en la cláusula."
+    },
+    "F050": {
+      "identity": "953ef02f058b2203fc02",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/161-2014 art. 1 sin nodo articulo 13 (contexto de norma externa, tabla o reglamento embebido): rese el art. 13 bis como art.13."
+    },
+    "F051": {
+      "identity": "2132e6abfff714353383",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/163-1986 (decretos-ley/14335-1974): cita a norma reglamentada atribuida como interna (capitulo VII)."
+    },
+    "F052": {
+      "identity": "74c08727c5a6d96abbff",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/166-2017 (leyes/19484-2017): cita a norma reglamentada atribuida como interna (capitulo II)."
+    },
+    "F053": {
+      "identity": "bd1472ab4fc14a9b2d49",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina a división homónima (seccion II) en leyes/19973-2021 sin contenedor explícito en la cláusula."
+    },
+    "F054": {
+      "identity": "1e2333fcf5c34c40d5ed",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/179-2012 (leyes/18846-2011): cita a norma reglamentada atribuida como interna (capitulo 61)."
+    },
+    "F055": {
+      "identity": "e93f1fdbf0a54f6f2728",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/179-2012 (leyes/18846-2011): cita a norma reglamentada atribuida como interna (capitulo 61)."
+    },
+    "F056": {
+      "identity": "815eb2758946f3165a30",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/179-2012 (leyes/18846-2011): cita a norma reglamentada atribuida como interna (capitulo 62)."
+    },
+    "F057": {
+      "identity": "21f6bd0942dfd774fe71",
+      "category": "extraction_fp",
+      "note": "Remite a la Ley 18.387 reglamentada."
+    },
+    "F058": {
+      "identity": "5616299cc663ecadaba6",
+      "category": "extraction_fp",
+      "note": "Remite a la Ley 18.387 reglamentada."
+    },
+    "F059": {
+      "identity": "03c677f8f40da669e5b4",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/349-2005 aparece colapsada/resumida en IMPO (1 artículos)."
+    },
+    "F060": {
+      "identity": "d1a476e8ada1091b65c9",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 215)."
+    },
+    "F061": {
+      "identity": "9c1e819b92b2caeb21d1",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (capitulo II)."
+    },
+    "F062": {
+      "identity": "da7f8e271b5547c641a1",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 131)."
+    },
+    "F063": {
+      "identity": "bbe15af7fbcdf62e88e4",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 138)."
+    },
+    "F064": {
+      "identity": "581444e074a74a71212c",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 138)."
+    },
+    "F065": {
+      "identity": "95d1d29051b3627ccf11",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 140)."
+    },
+    "F066": {
+      "identity": "315202fcf14aa10ecf3a",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 139)."
+    },
+    "F067": {
+      "identity": "7b1d09c5910a0fe8480b",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 156)."
+    },
+    "F068": {
+      "identity": "5b665cbc74cd35b8d4f4",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 157)."
+    },
+    "F069": {
+      "identity": "f564a997473f7db085cc",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 158)."
+    },
+    "F070": {
+      "identity": "1aa7fbdfa4e8ab265e05",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 159)."
+    },
+    "F071": {
+      "identity": "03c8abf248a2a15de357",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 160)."
+    },
+    "F072": {
+      "identity": "d9211f40646a5c5163c5",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 161)."
+    },
+    "F073": {
+      "identity": "292fed6340691de08ae5",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 143)."
+    },
+    "F074": {
+      "identity": "2db584a7f40910eb27db",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 144)."
+    },
+    "F075": {
+      "identity": "7e08bd4938964b7fb128",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 138)."
+    },
+    "F076": {
+      "identity": "046804f0cb3ce4a282f0",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 138)."
+    },
+    "F077": {
+      "identity": "55b990a3a0fcca02d04b",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 140)."
+    },
+    "F078": {
+      "identity": "3fce4a96c4a905c2d4aa",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 141)."
+    },
+    "F079": {
+      "identity": "ca28c43b0f9c71067907",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 143)."
+    },
+    "F080": {
+      "identity": "696ea14caa20416a7c95",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 155)."
+    },
+    "F081": {
+      "identity": "d3fc350fcc5a5bdde75b",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 165)."
+    },
+    "F082": {
+      "identity": "bedd483dc87fa9e4be0f",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 165)."
+    },
+    "F083": {
+      "identity": "458645f1f4fe931ace7d",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 165)."
+    },
+    "F084": {
+      "identity": "41c9547fe903d9f51024",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 166)."
+    },
+    "F085": {
+      "identity": "523817e1b3e6188faf07",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 172)."
+    },
+    "F086": {
+      "identity": "67af83269af57aaded54",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 172)."
+    },
+    "F087": {
+      "identity": "0cd5318111b622627496",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 172)."
+    },
+    "F088": {
+      "identity": "9fa1b42c05587a210708",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 174)."
+    },
+    "F089": {
+      "identity": "77ee9b3a50fa52346653",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 176)."
+    },
+    "F090": {
+      "identity": "1b1b92f25cdb7154a079",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 172)."
+    },
+    "F091": {
+      "identity": "10692b2a87199e6ddfac",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 173)."
+    },
+    "F092": {
+      "identity": "b2c2f0945fd713e43eab",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 174)."
+    },
+    "F093": {
+      "identity": "9662a904d8a808390c7b",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 175)."
+    },
+    "F094": {
+      "identity": "c4983a0078b6f7f2bb2a",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 176)."
+    },
+    "F095": {
+      "identity": "d745edb203207819c17b",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 178)."
+    },
+    "F096": {
+      "identity": "e8e99a60b8877bf5875c",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 213)."
+    },
+    "F097": {
+      "identity": "951da1c68aa592e0d490",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 213)."
+    },
+    "F098": {
+      "identity": "3563f25ec0a1da76da8c",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 213)."
+    },
+    "F099": {
+      "identity": "b6dea0b290a9963af11e",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 213)."
+    },
+    "F100": {
+      "identity": "98b6aa4869de6e59f99c",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 213)."
+    },
+    "F101": {
+      "identity": "76480bba121fefab3434",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 213)."
+    },
+    "F102": {
+      "identity": "23003e584585498e9039",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/183-2018 (leyes/18407-2008): cita a norma reglamentada atribuida como interna (articulo 213)."
+    },
+    "F103": {
+      "identity": "044cc746f1069a82e52f",
+      "category": "source_artifact",
+      "note": "El texto del art. 15 contiene el encabezado \"Artículo 16 (Potestad sancionatoria)\": artículo fusionado en IMPO."
+    },
+    "F104": {
+      "identity": "f3154b49ebcd4c1e9cdc",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/204-1986 (leyes/15809-1986): cita a norma reglamentada atribuida como interna (articulo 234)."
+    },
+    "F105": {
+      "identity": "2c8b3d69ef16c90a47c9",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/206-2010 art. 6 sin nodo articulo 31 (contexto de norma externa, tabla o reglamento embebido): eguridad de tres puntas (Artículo 31°, Literal C)."
+    },
+    "F106": {
+      "identity": "81b720ea163685f72c9f",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/206-2010 art. 7 sin nodo articulo 31 (contexto de norma externa, tabla o reglamento embebido): s en todos sus asientos (Artículo 31°, Literal D). Por excepción, los vehículos "
+    },
+    "F107": {
+      "identity": "91e28846a52b2cb1e17a",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/412-1992 tiene menos artículos en IMPO que el citado (8); posible anexo o texto consolidado/derogado."
+    },
+    "F108": {
+      "identity": "a32b3bd034a6a0969357",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos/221-2011 art. 13: l Inciso 2° del referido Artículo 55, el valor de la cuota del Fondo Nacional de"
+    },
+    "F109": {
+      "identity": "83af339e08026bd5ae81",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/223-1996 (leyes/16736-1996): cita a norma reglamentada atribuida como interna (articulo 615)."
+    },
+    "F110": {
+      "identity": "2f5a187372b0f175072e",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/223-1996 (leyes/16736-1996): cita a norma reglamentada atribuida como interna (articulo 615)."
+    },
+    "F111": {
+      "identity": "28a42a4905d49fc363d7",
+      "category": "extraction_fp",
+      "note": "Remite a la Ley 17.292."
+    },
+    "F112": {
+      "identity": "4bc18580c5a964bcf5df",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/226-2018 (leyes/19529-2017): cita a norma reglamentada atribuida como interna (articulo 31)."
+    },
+    "F113": {
+      "identity": "734bd1c2337c7556f6ff",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/226-2018 (leyes/19529-2017): cita a norma reglamentada atribuida como interna (articulo 29)."
+    },
+    "F114": {
+      "identity": "a9dcbc515edbf75c6393",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/226-2018 (leyes/19529-2017): cita a norma reglamentada atribuida como interna (articulo 40)."
+    },
+    "F115": {
+      "identity": "4ddd24e88a321dd31fec",
+      "category": "extraction_fp",
+      "note": "\"artículo 77 referido\": anafórica a la Ley 16.713 nombrada en la misma frase."
+    },
+    "F116": {
+      "identity": "a94dad68aad2d4ac5ed1",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/229-2014 art. 8 sin nodo capitulo VI (contexto de norma externa, tabla o reglamento embebido): Parte I Documento 9184 - Capítulo 6.3.5. de la O.A.C.I. La construcción del cita"
+    },
+    "F117": {
+      "identity": "913d495b3d94bac724d2",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/275-1999 aparece colapsada/resumida en IMPO (1 artículos)."
+    },
+    "F118": {
+      "identity": "777bca0238b557997d36",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/250-1991 (decretos-ley/14157-1974): cita a norma reglamentada atribuida como interna (articulo 178)."
+    },
+    "F119": {
+      "identity": "47c3b53798ccb87b2a89",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/256-2002 (leyes/15896-1987): cita a norma reglamentada atribuida como interna (articulo 81)."
+    },
+    "F120": {
+      "identity": "6d0a0cbe2d36dfa3b19e",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/266-2009 (leyes/18384-2008): cita a norma reglamentada atribuida como interna (articulo 10)."
+    },
+    "F121": {
+      "identity": "5bcf40a479b254a07511",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos/270-2017 art. 1: Modificar el artículo 3ro. del Decreto 100/014 de 22 de abril de 201"
+    },
+    "F122": {
+      "identity": "da8cff239551823665b1",
+      "category": "extraction_fp",
+      "note": "\"Art. 291\" de la reglamentación de guías avícolas, no del decreto."
+    },
+    "F123": {
+      "identity": "f744615c622643b09747",
+      "category": "extraction_fp",
+      "note": "Arts. 54 y 87 de la Ley 19.775 nombrada antes."
+    },
+    "F124": {
+      "identity": "ca254be88315a3470b50",
+      "category": "ambiguous_valid",
+      "note": "Contenedor repetido en la norma destino; la cita es válida pero ambigua."
+    },
+    "F125": {
+      "identity": "016f47df137db35dff4b",
+      "category": "ambiguous_valid",
+      "note": "Contenedor repetido en la norma destino; la cita es válida pero ambigua."
+    },
+    "F126": {
+      "identity": "2982caf924b4f1a367e1",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/296-1989 (leyes/16002-1988): cita a norma reglamentada atribuida como interna (articulo 34)."
+    },
+    "F127": {
+      "identity": "fedeb3987326499e37a1",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/296-1989 (leyes/16002-1988): cita a norma reglamentada atribuida como interna (articulo 34)."
+    },
+    "F128": {
+      "identity": "63657ad39cf740c480fe",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/3-2026 art. 1 sin nodo articulo 87 (contexto de norma externa, tabla o reglamento embebido): DEL ASUNTO EN $ VALOR $ ARTÍCULO 87 Hasta 115.969 130 De más de 115.969 a 227.80"
+    },
+    "F129": {
+      "identity": "a4a340c395dba0d71ae9",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/3-2026 art. 1 sin nodo articulo 90 (contexto de norma externa, tabla o reglamento embebido): y Juzgados Letrados 789 ARTÍCULO 90 Literal A) Intimación de pago de alquiler: A"
+    },
+    "F130": {
+      "identity": "b2cf5475d88a63f7eab1",
+      "category": "extraction_fp",
+      "note": "\"(Título IV, excluyendo los Capítulos IV y V del Código Penal)\": el Libro II, Título IV del Código Penal tiene Capítulos IV y V; el extractor no lleva el Título IV como contenedor y queda ambiguo."
+    },
+    "F131": {
+      "identity": "7ff63d5034a3bdca5f7f",
+      "category": "extraction_fp",
+      "note": "\"(Título IV, excluyendo los Capítulos IV y V del Código Penal)\": el Libro II, Título IV del Código Penal tiene Capítulos IV y V; el extractor no lleva el Título IV como contenedor y queda ambiguo."
+    },
+    "F132": {
+      "identity": "40fd578e0d092f4fca3b",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/30-2015 (todgi1996/338-1996): cita a norma reglamentada atribuida como interna (articulo 52)."
+    },
+    "F133": {
+      "identity": "6ce6c661baab2f37f367",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos/309-2018 art. 15: rme a lo dispuesto en el artículo 1° ter de la Ley. La Dirección General Imposit"
+    },
+    "F134": {
+      "identity": "c491fdc2b5235269410f",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/317-2003 art. 5 sin nodo capitulo I (contexto de norma externa, tabla o reglamento embebido): gración de Capital\", del Capítulo 1.4 \"Garantías\", de la Sección 1 \"Marco Genera"
+    },
+    "F135": {
+      "identity": "50c345863b4020f2648b",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/317-2003 art. 5 sin nodo seccion I (contexto de norma externa, tabla o reglamento embebido): o 1.4 \"Garantías\", de la Sección 1 \"Marco General\", del \"Régimen de Gestión Int"
+    },
+    "F136": {
+      "identity": "7b39fc3196f35faa97f6",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/317-2003 art. 8 sin nodo capitulo I (contexto de norma externa, tabla o reglamento embebido): miento de Contrato\", del Capítulo 1.4 \"Garantías\", Sección 1 \"Marco General\", de"
+    },
+    "F137": {
+      "identity": "331485c34bd17e214e66",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/317-2003 art. 8 sin nodo seccion I (contexto de norma externa, tabla o reglamento embebido): apítulo 1.4 \"Garantías\", Sección 1 \"Marco General\", del \"Régimen de Gestión Int"
+    },
+    "F138": {
+      "identity": "02177ab55c8009bc2718",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/317-2003 art. 9 sin nodo seccion IV (contexto de norma externa, tabla o reglamento embebido): meral 4.7 \"Canon\", de la Sección 4 \"Condiciones de la Gestión Integral del A.I."
+    },
+    "F139": {
+      "identity": "4b545a0a4d008f573bc2",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/317-2003 art. 10 sin nodo seccion II (contexto de norma externa, tabla o reglamento embebido): n y contratación\", de la Sección 2 \"Operador Aeroportuario\", del \"Régimen de Ge"
+    },
+    "F140": {
+      "identity": "83b3253456a2aae2c98a",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/317-2003 art. 12 sin nodo seccion IV (contexto de norma externa, tabla o reglamento embebido): Gestión Integral\", de la Sección 4 \"Condiciones de Gestión Integral del AIC\", d"
+    },
+    "F141": {
+      "identity": "ae8f708a318263fbcf09",
+      "category": "ambiguous_valid",
+      "note": "Ley 18.315 Título III, Capítulo V, Sección I: válido."
+    },
+    "F142": {
+      "identity": "52d269f558abb37cfae6",
+      "category": "extraction_fp",
+      "note": "Capítulos del Reglamento Nacional de Faena (otra norma)."
+    },
+    "F143": {
+      "identity": "3e77153c9cf47e411d94",
+      "category": "extraction_fp",
+      "note": "Ley 17.292 Sección VII Título III existe (anidado)."
+    },
+    "F144": {
+      "identity": "b7cca48e7b6ecab32d33",
+      "category": "extraction_fp",
+      "note": "Ley 17.292 Sección VII Título III existe (anidado)."
+    },
+    "F145": {
+      "identity": "8b6771b90d52cb119b9e",
+      "category": "extraction_fp",
+      "note": "Atribución cruzada de artículo/división entre normas contiguas en decretos/325-1984 art. 122."
+    },
+    "F146": {
+      "identity": "00fd16fdc2c1856213cf",
+      "category": "extraction_fp",
+      "note": "Atribución cruzada de artículo/división entre normas contiguas en decretos/325-1984 art. 139."
+    },
+    "F147": {
+      "identity": "cfffc3bebea29c02ae39",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario de la Ley 16.060; el número no existe en el decreto (evidencia débil sobre la ley citada)."
+    },
+    "F148": {
+      "identity": "dd9c1ed24aa672cc70cc",
+      "category": "extraction_fp",
+      "note": "Remite a la Ley 16.060 reglamentada."
+    },
+    "F149": {
+      "identity": "373861a4d7e7492536ef",
+      "category": "extraction_fp",
+      "note": "Subsección VI de la Sección V del Capítulo II de la Ley 16.060 (anidado)."
+    },
+    "F150": {
+      "identity": "980109260237b39d7f1d",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos/341-1997 art. 11: ralor reglamentado en el artículo 43º del Decreto del Poder Ejecutivo de 21 de a"
+    },
+    "F151": {
+      "identity": "0dd88288185487238a9a",
+      "category": "source_artifact",
+      "note": "IMPO solo trae capítulos I a IV del decreto; el texto cita capítulos posteriores."
+    },
+    "F152": {
+      "identity": "5761692cb4312739e289",
+      "category": "source_artifact",
+      "note": "IMPO solo trae capítulos I a IV del decreto; el texto cita capítulos posteriores."
+    },
+    "F153": {
+      "identity": "c9031328053a16535643",
+      "category": "extraction_fp",
+      "note": "\"(Título IV, excluyendo los Capítulos IV y V del Código Penal)\": el Libro II, Título IV del Código Penal tiene Capítulos IV y V; el extractor no lleva el Título IV como contenedor y queda ambiguo."
+    },
+    "F154": {
+      "identity": "96d1d4defa9771797545",
+      "category": "extraction_fp",
+      "note": "\"(Título IV, excluyendo los Capítulos IV y V del Código Penal)\": el Libro II, Título IV del Código Penal tiene Capítulos IV y V; el extractor no lleva el Título IV como contenedor y queda ambiguo."
+    },
+    "F155": {
+      "identity": "b76ae29485cde71736f0",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/359-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 27)."
+    },
+    "F156": {
+      "identity": "4673dd70112aca25ae04",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/359-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 28)."
+    },
+    "F157": {
+      "identity": "f42f809d3b83fc2d6d9d",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/359-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 28)."
+    },
+    "F158": {
+      "identity": "9eef1f3b52cb7121978e",
+      "category": "source_artifact",
+      "note": "\"Capítulo VIII-\" es un encabezado dentro del texto del artículo."
+    },
+    "F159": {
+      "identity": "8adf6a317d21cca7744c",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/379-1993 art. 1 sin nodo articulo 5 (contexto de norma externa, tabla o reglamento embebido): rógase el literal d) del artículo 5 de la reglamentación del artículo 116 del Có"
+    },
+    "F160": {
+      "identity": "e0f8a3310afa52020328",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/435-1994 aparece colapsada/resumida en IMPO (1 artículos)."
+    },
+    "F161": {
+      "identity": "576fabc7f3c78e412c8e",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/381-2009 (leyes/18412-2008): cita a norma reglamentada atribuida como interna (articulo 27)."
+    },
+    "F162": {
+      "identity": "cad76f389561af3b3eba",
+      "category": "extraction_fp",
+      "note": "Atribución cruzada de artículo/división entre normas contiguas en decretos/383-1978 art. 1-29."
+    },
+    "F163": {
+      "identity": "71039cca104d6e8bbe64",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 96)."
+    },
+    "F164": {
+      "identity": "448f19ec55595f6a652c",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 97)."
+    },
+    "F165": {
+      "identity": "b769f50bf96c3c9a2778",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 111)."
+    },
+    "F166": {
+      "identity": "4ab1b22fb78e4f2607b3",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 121)."
+    },
+    "F167": {
+      "identity": "a9f12aaa0054545c7b2d",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 137)."
+    },
+    "F168": {
+      "identity": "9ae5c61691ef09703d5a",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 138)."
+    },
+    "F169": {
+      "identity": "3ce1eb39a50b5a09db8a",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 129)."
+    },
+    "F170": {
+      "identity": "69a2262cf059c11259f1",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 142)."
+    },
+    "F171": {
+      "identity": "779b5f5ebc0b1c31a013",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 136)."
+    },
+    "F172": {
+      "identity": "34793ad44a2fa9fa28f7",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 116)."
+    },
+    "F173": {
+      "identity": "432e13c55b0924f3e2dc",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 119)."
+    },
+    "F174": {
+      "identity": "a5245d3ac030d8ecf3c3",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 120)."
+    },
+    "F175": {
+      "identity": "fbfd100e5e440c392a30",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 122)."
+    },
+    "F176": {
+      "identity": "ae5bb9ae3e23fc95e6e9",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 136)."
+    },
+    "F177": {
+      "identity": "b546da45aaa8e9f09706",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/399-1995 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 126)."
+    },
+    "F178": {
+      "identity": "c98c287effa6cd59504d",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/403-2023 (leyes/18396-2008): cita a norma reglamentada atribuida como interna (articulo 3)."
+    },
+    "F179": {
+      "identity": "237df7ef3954396fd04f",
+      "category": "extraction_fp",
+      "note": "\"artículo 337 de la norma legal citada\" = Ley 18.172 reglamentada."
+    },
+    "F180": {
+      "identity": "061c3be9941b4997a485",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos/411-2019 art. 3: cia de la aplicación del artículo 16, literales \"e\", \"f\" y \"g\" del Decreto N° 39"
+    },
+    "F181": {
+      "identity": "73fb1baa79ef6230cd7e",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos/412-2018 art. 8: erógase el inciso 2° del artículo 26, y los artículos 27 y 28 del Decreto 431/01"
+    },
+    "F182": {
+      "identity": "1aa73d7d2390d251e3d0",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/413-2004 (leyes/17738-2004): cita a norma reglamentada atribuida como interna (articulo 54)."
+    },
+    "F183": {
+      "identity": "5be5c24bd96e6052a6d8",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/413-2004 (leyes/17738-2004): cita a norma reglamentada atribuida como interna (articulo 145)."
+    },
+    "F184": {
+      "identity": "57ff55e6f13ac785aa18",
+      "category": "extraction_fp",
+      "note": "Remite a la Ley 16.713."
+    },
+    "F185": {
+      "identity": "162f05f13353a41e984d",
+      "category": "genuine_missing",
+      "note": "El decreto tiene 106 artículos; el número citado no existe."
+    },
+    "F186": {
+      "identity": "03e0cb55a73c1656983d",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/427-1988 (leyes/15851-1986): cita a norma reglamentada atribuida como interna (articulo 207)."
+    },
+    "F187": {
+      "identity": "05f896185b58da5669ad",
+      "category": "source_artifact",
+      "note": "IMPO devuelve arts. 1 y 3 a 11 del decreto; falta el 2."
+    },
+    "F188": {
+      "identity": "75e37e7cb814d60a67ec",
+      "category": "ambiguous_valid",
+      "note": "Título IV Capítulo I de la Ley 15.939: válido, desambiguado por el título."
+    },
+    "F189": {
+      "identity": "fa2668296521644ab511",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/52-1975 (decretos-ley/14252-1974): cita a norma reglamentada atribuida como interna (articulo 331)."
+    },
+    "F190": {
+      "identity": "4e6e17be47c09a1fea63",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/520-1990 (leyes/16127-1990): cita a norma reglamentada atribuida como interna (articulo 32)."
+    },
+    "F191": {
+      "identity": "fe9b4e1557a70c76bfd5",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/520-1990 (leyes/16127-1990): cita a norma reglamentada atribuida como interna (articulo 35)."
+    },
+    "F192": {
+      "identity": "bf8c2a07912120f65aba",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/520-1990 (leyes/16127-1990): cita a norma reglamentada atribuida como interna (articulo 32)."
+    },
+    "F193": {
+      "identity": "beb3c05a956692eb6666",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/526-1996 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 45)."
+    },
+    "F194": {
+      "identity": "96454d133c9b5760860e",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/526-1996 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 52)."
+    },
+    "F195": {
+      "identity": "dbbd693b976b3f0c7f44",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/526-1996 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 54)."
+    },
+    "F196": {
+      "identity": "7c549af03a2b8f5311f8",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/526-1996 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 58)."
+    },
+    "F197": {
+      "identity": "9f885109ca378e3c19fb",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/526-1996 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 122)."
+    },
+    "F198": {
+      "identity": "27177762d171076a1345",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/526-1996 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 122)."
+    },
+    "F199": {
+      "identity": "20d4baf7507275c8f6ea",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/526-1996 (leyes/16713-1995): cita a norma reglamentada atribuida como interna (articulo 140)."
+    },
+    "F200": {
+      "identity": "55b3c9d784f50950466f",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/548-1977 (decretos-ley/14252-1974): cita a norma reglamentada atribuida como interna (articulo 3)."
+    },
+    "F201": {
+      "identity": "94523598c9e59d9f0f23",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/548-1977 (decretos-ley/14252-1974): cita a norma reglamentada atribuida como interna (articulo 4)."
+    },
+    "F202": {
+      "identity": "4a6bc26638b4e1890b6c",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/553-1986 (decretos-ley/15167-1981): cita a norma reglamentada atribuida como interna (seccion UNICO)."
+    },
+    "F203": {
+      "identity": "60e1150e6776c6ef47e0",
+      "category": "extraction_fp",
+      "note": "Cita arts. 23, 25, 26 y 27 del Título XXIX (Texto Ordenado 1976), no artículos del Decreto 558/978."
+    },
+    "F204": {
+      "identity": "83598dba4e0e5283ad6a",
+      "category": "extraction_fp",
+      "note": "Cita arts. 23, 25, 26 y 27 del Título XXIX (Texto Ordenado 1976), no artículos del Decreto 558/978."
+    },
+    "F205": {
+      "identity": "fe755c9473f623b58e35",
+      "category": "extraction_fp",
+      "note": "Cita arts. 23, 25, 26 y 27 del Título XXIX (Texto Ordenado 1976), no artículos del Decreto 558/978."
+    },
+    "F206": {
+      "identity": "e0d7015af41385df23f0",
+      "category": "extraction_fp",
+      "note": "Cita arts. 23, 25, 26 y 27 del Título XXIX (Texto Ordenado 1976), no artículos del Decreto 558/978."
+    },
+    "F207": {
+      "identity": "4ff9e9942948e59bdaba",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/573-1979 (decretos-ley/14747-1977): cita a norma reglamentada atribuida como interna (capitulo 50)."
+    },
+    "F208": {
+      "identity": "f2afcf3650d8f185a2ec",
+      "category": "extraction_fp",
+      "note": "Art. 17 bis del DL 15.322 reglamentado."
+    },
+    "F209": {
+      "identity": "f9db47d9a466f6d3e8db",
+      "category": "extraction_fp",
+      "note": "Remite a la Ley 18.172."
+    },
+    "F210": {
+      "identity": "2e4cbae821b80788417a",
+      "category": "extraction_fp",
+      "note": "Remite a la Ley 18.172."
+    },
+    "F211": {
+      "identity": "30d4808bd886c42b9a46",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina al Capítulo III del Título IV del Código Aeronáutico; el título entre guiones impidió adjuntar Título IV."
+    },
+    "F212": {
+      "identity": "c47edeea9fbddcb0747f",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/67-2005 (leyes/17738-2004): cita a norma reglamentada atribuida como interna (articulo 71)."
+    },
+    "F213": {
+      "identity": "f5f20f3465d4bdae611d",
+      "category": "extraction_fp",
+      "note": "Remite a la Ley 16.170."
+    },
+    "F214": {
+      "identity": "eb1f8d2bf308f2bfca5c",
+      "category": "source_artifact",
+      "note": "Texto de IMPO roto en ese punto."
+    },
+    "F215": {
+      "identity": "665ab2103cef4af1b58b",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/691-1990 (leyes/16134-1990): cita a norma reglamentada atribuida como interna (articulo 78)."
+    },
+    "F216": {
+      "identity": "7f1dcf05ca94bd75d9f0",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/79-2020 art. 2 sin nodo seccion C (contexto de norma externa, tabla o reglamento embebido): iales comprendidas en la sección C, divisiones 10 a 33 y las clases 38210, 3822"
+    },
+    "F217": {
+      "identity": "d96d9e6dcf80ba3552d2",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos/8-2020 art. 2: anciones previstas en el artículo 10 del mencionado Reglamento, en lo pertinente"
+    },
+    "F218": {
+      "identity": "11be9233ab09a9936ff2",
+      "category": "extraction_fp",
+      "note": "Cita externa no resuelta en decretos/800-1987 art. 2 hacia decretos/762-1973 articulo 14: cido en el Inciso 1º del artículo 14 del decreto 762/973, de 13 de setiembre de "
+    },
+    "F219": {
+      "identity": "008ba26ce6616ac211da",
+      "category": "source_artifact",
+      "note": "Texto IMPO de leyes/17016-1998 no conserva encabezados de capitulo (XII)."
+    },
+    "F220": {
+      "identity": "a84168296e1670741514",
+      "category": "source_artifact",
+      "note": "Texto IMPO de leyes/17016-1998 no conserva encabezados de capitulo (XIII)."
+    },
+    "F221": {
+      "identity": "8e6181f74c3c28a19a19",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/825-2008 (leyes/18396-2008): cita a norma reglamentada atribuida como interna (articulo 67)."
+    },
+    "F222": {
+      "identity": "81ae010a5b8c8922ab88",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en decretos/86-1978 art. 1: tado. REGLAMENTACION DEL ARTICULO 60º DE LA LEY PRESUPUESTAL 13.640 A) Tendrá de"
+    },
+    "F223": {
+      "identity": "176a79023966ae5715bd",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/94-1988 (decretos-ley/15703-1985): cita a norma reglamentada atribuida como interna (articulo 27)."
+    },
+    "F224": {
+      "identity": "47bf56d3fac934367dcf",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/94-1988 (decretos-ley/15703-1985): cita a norma reglamentada atribuida como interna (capitulo VI)."
+    },
+    "F225": {
+      "identity": "bd47ba9fa2992b8f95b1",
+      "category": "extraction_fp",
+      "note": "Decreto reglamentario decretos/951-1975 (decretos-ley/14411-1975): cita a norma reglamentada atribuida como interna (articulo 27)."
+    },
+    "F226": {
+      "identity": "a3ebc8e1e14fdbe63e46",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/412-1992 tiene menos artículos en IMPO que el citado (8); posible anexo o texto consolidado/derogado."
+    },
+    "F227": {
+      "identity": "61382f3f9f8a10f69d88",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en decretos/98-1994 art. 33 sin nodo articulo 52 (contexto de norma externa, tabla o reglamento embebido): edimiento previsto en el artículo 52 del denominado Acto Institucional Nº 9, de "
+    },
+    "F228": {
+      "identity": "4022351d5a2984e12c5a",
+      "category": "extraction_fp",
+      "note": "Art. 69 de la ley orgánica del Banco Hipotecario (no resuelta)."
+    },
+    "F229": {
+      "identity": "7aa3417fb876897502cc",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/10789-1946 art. 23 sin nodo articulo 53 (contexto de norma externa, tabla o reglamento embebido): a la hora fijada por el artículo 53. Uno de los duplicados del Acta será remitid"
+    },
+    "F230": {
+      "identity": "cb5055b9bf113a49a1fb",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/10789-1946 art. 23 sin nodo articulo 59 (contexto de norma externa, tabla o reglamento embebido): con lo establecido en el artículo 59. La Junta Electoral enviará estas comunicac"
+    },
+    "F231": {
+      "identity": "580a0fd03d5950cec573",
+      "category": "genuine_missing",
+      "note": "Ley 10.793 tiene 72 artículos en IMPO; art. 6 cita (artículo 100) sin mencionar otra norma."
+    },
+    "F232": {
+      "identity": "3e940de1572d22dcd02e",
+      "category": "extraction_fp",
+      "note": "Código Civil Libro III Título VI Capítulo V Sección II existe; contenedor anidado mal resuelto."
+    },
+    "F233": {
+      "identity": "6b6d07f82db8977b36ad",
+      "category": "extraction_fp",
+      "note": "Código Civil Libro III Título VI Capítulo V Sección II existe; contenedor anidado mal resuelto."
+    },
+    "F234": {
+      "identity": "95af516c54d0656b8eea",
+      "category": "extraction_fp",
+      "note": "\"ley de 27 de julio de 1946\": ley nombrada por fecha."
+    },
+    "F235": {
+      "identity": "99d357041e35980fe256",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/10895-1947 art. 5 sin nodo seccion C (contexto de norma externa, tabla o reglamento embebido): 2 a la Sección B; 1 a la Sección C, Pagos Fijos; 1 a Pagos Variables, de la mis"
+    },
+    "F236": {
+      "identity": "6fe673a99b73eb1351b1",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/10895-1947 art. 5 sin nodo seccion C (contexto de norma externa, tabla o reglamento embebido): , Sección B, Gastos; 1 a Sección C, Pagos de la misma División y 1 a División C"
+    },
+    "F237": {
+      "identity": "0b6f0a18f9f827a7182b",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/10895-1947 art. 5 sin nodo seccion C (contexto de norma externa, tabla o reglamento embebido): ar 4º (C) _____ \" 900.00 Sección C - Pagos A) Fijos: 1 Ayudante (figuraba con i"
+    },
+    "F238": {
+      "identity": "db1bb1024dc1fad80bf5",
+      "category": "source_artifact",
+      "note": "El texto IMPO de la Ley 10.940 no incluye encabezado de Capítulo VII."
+    },
+    "F239": {
+      "identity": "5d2cabb9050e479c9a05",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/10976-1947 art. 14 sin nodo articulo 52 (contexto de norma externa, tabla o reglamento embebido): ay, con excepción de los artículos 52 (inc. G), 53, 54, 59, 60 y 61, apartados 1"
+    },
+    "F240": {
+      "identity": "1431a498ba52d84c3bcd",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/11182-1948 art. 1 sin nodo articulo 18 (contexto de norma externa, tabla o reglamento embebido): ia (leyes números 2.910, artículo 18; 3.057, artículos 6º y 9º; 6.894, artículo "
+    },
+    "F241": {
+      "identity": "7a1b9bf5046c7600ef31",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/11182-1948 art. 1 sin nodo articulo 20 (contexto de norma externa, tabla o reglamento embebido): 894, artículo 13; 7.986, artículo 20; 11.430, artículo 10), y los especiales (le"
+    },
+    "F242": {
+      "identity": "1f480d58c8403b754b66",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/11452-1950 art. 2: mo de ellos en lugar del artículo 20 derogado por los artículos 2º y 9º de la le"
+    },
+    "F243": {
+      "identity": "0b073fd7be6dc1f04de0",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/11925-1953 art. 60: ánica Militar Nº 10.757, artículos 353 a 357 inclusive; y el Capítulo V, del Tít"
+    },
+    "F244": {
+      "identity": "375122b3c89cc1089ead",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/11925-1953 art. 60: ánica Militar Nº 10.757, artículos 353 a 357 inclusive; y el Capítulo V, del Tít"
+    },
+    "F245": {
+      "identity": "c7cbd0289352b3418432",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/11925-1953 art. 60: ánica Militar Nº 10.757, artículos 353 a 357 inclusive; y el Capítulo V, del Tít"
+    },
+    "F246": {
+      "identity": "64916b7129e7badff87e",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/11925-1953 art. 60: ánica Militar Nº 10.757, artículos 353 a 357 inclusive; y el Capítulo V, del Tít"
+    },
+    "F247": {
+      "identity": "a4e183d82f7ff568565e",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/11925-1953 art. 60: ánica Militar Nº 10.757, artículos 353 a 357 inclusive; y el Capítulo V, del Tít"
+    },
+    "F248": {
+      "identity": "49cce5d570a01167f702",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/11925-1953 art. 63 sin nodo articulo 160 (contexto de norma externa, tabla o reglamento embebido): entes, o de las penales (artículo 160) en que hubieren incurrido. El Juez de la "
+    },
+    "F249": {
+      "identity": "cc2539e2f456f9dcbf1b",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/11925-1953 art. 79: de Salud Pública por el artículo 244 de la ley Presupuestal de esta fecha se dep"
+    },
+    "F250": {
+      "identity": "40eb3e51d64840122174",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11490-1950 tiene menos artículos en IMPO que el citado (111); posible anexo o texto consolidado/derogado."
+    },
+    "F251": {
+      "identity": "48cf0e1eef574cc716d1",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11490-1950 tiene menos artículos en IMPO que el citado (121); posible anexo o texto consolidado/derogado."
+    },
+    "F252": {
+      "identity": "8c67dffaed01374cc8a8",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11490-1950 tiene menos artículos en IMPO que el citado (131); posible anexo o texto consolidado/derogado."
+    },
+    "F253": {
+      "identity": "f36f917d8bf67b6ee8a8",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11490-1950 tiene menos artículos en IMPO que el citado (134); posible anexo o texto consolidado/derogado."
+    },
+    "F254": {
+      "identity": "b240439be4626fd438c1",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11490-1950 tiene menos artículos en IMPO que el citado (135); posible anexo o texto consolidado/derogado."
+    },
+    "F255": {
+      "identity": "8d6448945241eb66f43c",
+      "category": "source_artifact",
+      "note": "Texto IMPO de leyes/10757-1946 no conserva encabezados de capitulo (VI)."
+    },
+    "F256": {
+      "identity": "fe4f0cb10dad5635c86b",
+      "category": "extraction_fp",
+      "note": "\"ley de 27 de marzo de 1953\": ley nombrada por fecha."
+    },
+    "F257": {
+      "identity": "ceb2836dbca95705d62d",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12071-1953 art. 3 sin nodo articulo 282 (contexto de norma externa, tabla o reglamento embebido): iormente con respecto al artículo 282), en determinada jerarquía de alguno de lo"
+    },
+    "F258": {
+      "identity": "0fe4d6fb2f24c53baa1f",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12079-1953 art. 37 sin nodo articulo 224 (contexto de norma externa, tabla o reglamento embebido): lárase comprendido en el artículo 224 al personal secundario de vigilancia y ser"
+    },
+    "F259": {
+      "identity": "260f62149c7fce9331de",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12079-1953 art. 38 sin nodo articulo 255 (contexto de norma externa, tabla o reglamento embebido): ltades que le acuerda el artículo 255, incorpore al Presupuesto de Gastos en el "
+    },
+    "F260": {
+      "identity": "a8b9e9b4fc97ba1b9fe1",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12079-1953 art. 40 sin nodo articulo 228 (contexto de norma externa, tabla o reglamento embebido): o estímulo creado por el artículo 228, las siguiente Oficinas: Ministerio de Hac"
+    },
+    "F261": {
+      "identity": "0fdc0b12be11bb5c156e",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12079-1953 art. 44 sin nodo articulo 244 (contexto de norma externa, tabla o reglamento embebido): cas 1953\", creada por el artículo 244: Para compra de medidores de agua ($ 700.0"
+    },
+    "F262": {
+      "identity": "3e86dfab24bbf1ee0529",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/12079-1953 art. 44: orizados por el referido artículo 244, aplicándose la reducción a la atención de"
+    },
+    "F263": {
+      "identity": "6a151f80b497d513b4ce",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12185-1955 art. 5 sin nodo articulo 256 (contexto de norma externa, tabla o reglamento embebido): iciones exigidas por los artículos 256 y 62 de las leyes 10.757 y 10.808, respec"
+    },
+    "F264": {
+      "identity": "5ec3cd4b2aea9dbd9078",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12185-1955 art. 5 sin nodo articulo 62 (contexto de norma externa, tabla o reglamento embebido): iciones exigidas por los artículos 256 y 62 de las leyes 10.757 y 10.808, respec"
+    },
+    "F265": {
+      "identity": "a64ac30d939c19c3cea1",
+      "category": "extraction_fp",
+      "note": "\"de la ley referida\": anafórica."
+    },
+    "F266": {
+      "identity": "8765f08998f65cdd78d1",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12381-1957 art. 5 sin nodo articulo 178 (contexto de norma externa, tabla o reglamento embebido): rmidad con la escala del artículo 178 y las limitaciones del artículo 179 de aqu"
+    },
+    "F267": {
+      "identity": "3a0f09eeeeea673132d9",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12691-1959 art. 3 sin nodo articulo 54 (contexto de norma externa, tabla o reglamento embebido): 5 de diciembre de 1957 (artículo 54); N° 12.463, de 5 de diciembre de 1957 (artí"
+    },
+    "F268": {
+      "identity": "85480a20407ea27ce424",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12691-1959 art. 3 sin nodo articulo 60 (contexto de norma externa, tabla o reglamento embebido): 26 de diciembre de 1957 (artículos 60 y 61); N° 12.497 de 24 de abril de 1958; N"
+    },
+    "F269": {
+      "identity": "1e63a9d2c93eaa2fad25",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12691-1959 art. 3 sin nodo articulo 61 (contexto de norma externa, tabla o reglamento embebido): 26 de diciembre de 1957 (artículos 60 y 61); N° 12.497 de 24 de abril de 1958; N"
+    },
+    "F270": {
+      "identity": "f4cc7431e76bbd41b849",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12738-1960 art. 6 sin nodo capitulo V (contexto de norma externa, tabla o reglamento embebido): con cargo al inciso 25, Capítulo V, \"Servicios Generales\" del Presupuesto Gener"
+    },
+    "F271": {
+      "identity": "1000b83bf1fc57b1bc0e",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12815-1960 art. 19 sin nodo articulo 31 (contexto de norma externa, tabla o reglamento embebido): es a que se refieren los artículos 21 y 31 de decreto-ley Nº 10.331, de 29 de en"
+    },
+    "F272": {
+      "identity": "a632eec5edf839b8023c",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12839-1960 art. 5 sin nodo articulo 18-BIS (contexto de norma externa, tabla o reglamento embebido): , en lo que refieren los artículos 18 y 18 bis, en él determinados, aplicándose "
+    },
+    "F273": {
+      "identity": "d4217b2fe734cde741ee",
+      "category": "extraction_fp",
+      "note": "Lista de leyes: \"12.463 ... artículo 23, inciso j) y artículo 54\"."
+    },
+    "F274": {
+      "identity": "8324f136a163ea46a9be",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12990-1961 art. 1 sin nodo articulo 132 (contexto de norma externa, tabla o reglamento embebido): 1.o de febrero de 1960. Artículo 132. En los Cuadros correspondientes a los Cuer"
+    },
+    "F275": {
+      "identity": "22546175e5b3e7553854",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12990-1961 art. 2 sin nodo articulo 22 (contexto de norma externa, tabla o reglamento embebido): s en la siguiente forma: Artículo 22. CUADRO - B Cuerpo General Grado Efectivos "
+    },
+    "F276": {
+      "identity": "d9d2450de53e17e9fb8b",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12990-1961 art. 3 sin nodo articulo 82 (contexto de norma externa, tabla o reglamento embebido): e ley a excepción de los artículos 82 y 83, entrarán en vigencia el 1.o de febre"
+    },
+    "F277": {
+      "identity": "898c47ba3db940f1b9ce",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/12990-1961 art. 3 sin nodo articulo 83 (contexto de norma externa, tabla o reglamento embebido): e ley a excepción de los artículos 82 y 83, entrarán en vigencia el 1.o de febre"
+    },
+    "F278": {
+      "identity": "0ee64787b47c6ce9ab94",
+      "category": "extraction_fp",
+      "note": "Cita externa no resuelta en leyes/13145-1963 art. 2 hacia leyes/10050-1941 capitulo III: ulo V del Título II y el Capítulo III del Título V de la Ley Orgánica Militar N°"
+    },
+    "F279": {
+      "identity": "4e724db5647137aa81ac",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/12275-1956 aparece colapsada/resumida en IMPO (3 artículos)."
+    },
+    "F280": {
+      "identity": "223908c2a95b454793c4",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13229-1963 art. 4 sin nodo seccion I (contexto de norma externa, tabla o reglamento embebido): rganismos Participantes (Sección 1.02), a que se refiere la Sección 3.02 litera"
+    },
+    "F281": {
+      "identity": "401dec9815348cb68b73",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13229-1963 art. 4 sin nodo seccion III (contexto de norma externa, tabla o reglamento embebido): 02), a que se refiere la Sección 3.02 literal (a) del Contrato de Préstamo, se"
+    },
+    "F282": {
+      "identity": "a77af93bafd38b6a3115",
+      "category": "extraction_fp",
+      "note": "Art. 424 del Código de Comercio, dentro del texto que se agrega."
+    },
+    "F283": {
+      "identity": "85ffe27677161e39cc36",
+      "category": "source_artifact",
+      "note": "IMPO trae solo 149 artículos de la Ley 12.802; el 161 no está."
+    },
+    "F284": {
+      "identity": "ff8a76b9242b700f41be",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/13349-1965 art. 6: con lo establecido en el artículo 251 de la ley Presupuestal, número 13.320, de "
+    },
+    "F285": {
+      "identity": "731d649095d33571fd89",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/13349-1965 art. 7: Derógase el artículo 93 de la ley Presupuestal Nº 13.320, de 28 de d"
+    },
+    "F286": {
+      "identity": "096c8f944980ddec14ab",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13355-1965 art. 20 sin nodo articulo 688 (contexto de norma externa, tabla o reglamento embebido): stos, cuando procediese (artículo 688, ap. 2 C.C.). El fallo de segunda instanci"
+    },
+    "F287": {
+      "identity": "7c00f1b7b0ea9894a5fd",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13586-1967 art. 72 sin nodo articulo 133 (contexto de norma externa, tabla o reglamento embebido): Declárase que el artículo 133 de las modificaciones presupuestales anexas"
+    },
+    "F288": {
+      "identity": "9eadec0538ed22db7865",
+      "category": "extraction_fp",
+      "note": "Tabla presupuestal de obras (CAPITULO I/II) en leyes/13608-1967 art. 64, no división normativa."
+    },
+    "F289": {
+      "identity": "4a8bb0aa55bcab1b5cd8",
+      "category": "extraction_fp",
+      "note": "Tabla presupuestal de obras (CAPITULO I/II) en leyes/13608-1967 art. 64, no división normativa."
+    },
+    "F290": {
+      "identity": "0a68c2e8f7d65e902fd5",
+      "category": "extraction_fp",
+      "note": "Tabla presupuestal de obras (CAPITULO I/II) en leyes/13608-1967 art. 64, no división normativa."
+    },
+    "F291": {
+      "identity": "9c7329ba744f1345cc29",
+      "category": "extraction_fp",
+      "note": "Tabla presupuestal de obras (CAPITULO I/II) en leyes/13608-1967 art. 64, no división normativa."
+    },
+    "F292": {
+      "identity": "e794630da4765fd63e23",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13608-1967 art. 64 sin nodo capitulo III (contexto de norma externa, tabla o reglamento embebido): I...... $ 130.000.000.00 CAPITULO III AEROPUERTOS Numeral Designación de la obra"
+    },
+    "F293": {
+      "identity": "a9b3c337ee651bddfaa5",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13608-1967 art. 64 sin nodo capitulo III (contexto de norma externa, tabla o reglamento embebido): 0 ____________ Total del Capítulo III..... $ 50.000.000.00 CAPITULO IV OBRAS DE "
+    },
+    "F294": {
+      "identity": "cd6801af6e834d999d04",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13608-1967 art. 64 sin nodo capitulo IV (contexto de norma externa, tabla o reglamento embebido): III..... $ 50.000.000.00 CAPITULO IV OBRAS DE ARQUITECTURA (II) Apartado \"a\" 1ra"
+    },
+    "F295": {
+      "identity": "6e60f191c439ceadb304",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13608-1967 art. 64 sin nodo capitulo IV (contexto de norma externa, tabla o reglamento embebido): $ 54.000.000.00 RESUMEN CAPITULO IV Total Grupo 1ra......... $ 44.700.000.00 Tot"
+    },
+    "F296": {
+      "identity": "236329882fdf61379a8b",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13608-1967 art. 64 sin nodo capitulo IV (contexto de norma externa, tabla o reglamento embebido): 000.00 ___________ Total Capítulo IV........$ 98.700.000.00 _____________ RESUME"
+    },
+    "F297": {
+      "identity": "0ec807bffbe524720859",
+      "category": "extraction_fp",
+      "note": "Tabla presupuestal de obras (CAPITULO I/II) en leyes/13608-1967 art. 64, no división normativa."
+    },
+    "F298": {
+      "identity": "7814d65af3e0236caf49",
+      "category": "extraction_fp",
+      "note": "Tabla presupuestal de obras (CAPITULO I/II) en leyes/13608-1967 art. 64, no división normativa."
+    },
+    "F299": {
+      "identity": "a607291328b46ffab185",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13608-1967 art. 64 sin nodo capitulo III (contexto de norma externa, tabla o reglamento embebido): ........\" 130.000.000.00 Capítulo III.........................\" 50.000.000.00 Ca"
+    },
+    "F300": {
+      "identity": "35abc5c483e667c9c943",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13608-1967 art. 64 sin nodo capitulo IV (contexto de norma externa, tabla o reglamento embebido): .........\" 50.000.000.00 Capítulo IV..........................\" 98.700.000.00 __"
+    },
+    "F301": {
+      "identity": "4404c9793df07684f0ab",
+      "category": "source_artifact",
+      "note": "IMPO trae solo 261 artículos de la Ley 13.637; el 409 no está (antes candidato genuino)."
+    },
+    "F302": {
+      "identity": "de1a7fbf2c3269370637",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/13292-1964 tiene menos artículos en IMPO que el citado (89); posible anexo o texto consolidado/derogado."
+    },
+    "F303": {
+      "identity": "b62a64ed652edfb54610",
+      "category": "extraction_fp",
+      "note": "Ley 13.737 art. 224 -> 'artículo 355' of an external budget law named in an earlier clause"
+    },
+    "F304": {
+      "identity": "332146eaf3c9351ad142",
+      "category": "extraction_fp",
+      "note": "Cita externa no resuelta en leyes/13737-1969 art. 53 hacia leyes/13608-1967 capitulo III: l Título V, artículo 64, Capítulo 3, Numeral 9, de la ley N° 13.608, de 8 de set"
+    },
+    "F305": {
+      "identity": "d1764c121a60951c1324",
+      "category": "extraction_fp",
+      "note": "Ley 13.737 art. 314 -> Código Rural art. 412: valid citation to Título III of the 1875 Rural Code (arts. 337-628, 'Del dominio y aprovechamiento de las aguas'), kept in force by art. 290 of the 1941 Code until Código de Aguas art. 199 (1978); extractor binds 'Código Rural' to the 1941 Code"
+    },
+    "F306": {
+      "identity": "4ac21af8b5c3a94b9892",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/13738-1969 art. 4 sin nodo articulo 30 (contexto de norma externa, tabla o reglamento embebido): con lo dispuesto por el artículo 30 están impedidos de promover juicios de desal"
+    },
+    "F307": {
+      "identity": "9cc378c0850641b9174b",
+      "category": "extraction_fp",
+      "note": "\"Sección\" es el nombre de una sección de un registro, no un contenedor normativo."
+    },
+    "F308": {
+      "identity": "a8637a7449c2a4d02562",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/14050-1971 art. 2 sin nodo articulo 64 (contexto de norma externa, tabla o reglamento embebido): por el último inciso del artículo 64, no regirá para los cargos de Subescalafón "
+    },
+    "F309": {
+      "identity": "916e5b93da779cd899a2",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/14050-1971 art. 2 sin nodo articulo 45 (contexto de norma externa, tabla o reglamento embebido): s de Subescalafón c) del artículo 45."
+    },
+    "F310": {
+      "identity": "338138970d8c71544d3c",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/14050-1971 art. 5 sin nodo articulo 45 (contexto de norma externa, tabla o reglamento embebido): ones a), b), d) y e) del artículo 45, cuando tuvieren 25 años de servicios compu"
+    },
+    "F311": {
+      "identity": "9d4d66e4ff942a4aa4f8",
+      "category": "extraction_fp",
+      "note": "Art. 172 dentro de texto entrecomillado del Código Aeronáutico."
+    },
+    "F312": {
+      "identity": "6bf38dc979a1d1b834c6",
+      "category": "extraction_fp",
+      "note": "Lista con atribución única final a la Ley 13.637."
+    },
+    "F313": {
+      "identity": "05d07e73df7521373fcd",
+      "category": "source_artifact",
+      "note": "La Sección I de la Ley 14.100 tiene dos \"Capítulo V\" en IMPO."
+    },
+    "F314": {
+      "identity": "347454b59d1b2594419e",
+      "category": "extraction_fp",
+      "note": "Ley 14.106 art. 83 -> international SOLAS convention 'Capítulo V'"
+    },
+    "F315": {
+      "identity": "089e8bb813362fa2dd9a",
+      "category": "extraction_fp",
+      "note": "\"artículo 197 inciso a)\" es de la propia Ley 14.106 (que sí tiene art. 197)."
+    },
+    "F316": {
+      "identity": "3169916c0050f5113222",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/11285-1949 tiene menos artículos en IMPO que el citado (79); posible anexo o texto consolidado/derogado."
+    },
+    "F317": {
+      "identity": "7d2d0c2954e188ce829c",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/15738-1985 art. 2 sin nodo articulo 93 (contexto de norma externa, tabla o reglamento embebido): nulidad absoluta de los artículos 93 a 99 de la llamada \"Ley Especial\" 7, de 23 "
+    },
+    "F318": {
+      "identity": "f3b1d6b3a687dbcf7549",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/15738-1985 art. 2 sin nodo articulo 94 (contexto de norma externa, tabla o reglamento embebido): nulidad absoluta de los artículos 93 a 99 de la llamada \"Ley Especial\" 7, de 23 "
+    },
+    "F319": {
+      "identity": "6852e2c5cf91c97cd811",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/15738-1985 art. 2 sin nodo articulo 95 (contexto de norma externa, tabla o reglamento embebido): nulidad absoluta de los artículos 93 a 99 de la llamada \"Ley Especial\" 7, de 23 "
+    },
+    "F320": {
+      "identity": "2be252313c86c94a7e5f",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/15738-1985 art. 2 sin nodo articulo 96 (contexto de norma externa, tabla o reglamento embebido): nulidad absoluta de los artículos 93 a 99 de la llamada \"Ley Especial\" 7, de 23 "
+    },
+    "F321": {
+      "identity": "cf4c6241cfb75804145a",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/15738-1985 art. 2 sin nodo articulo 97 (contexto de norma externa, tabla o reglamento embebido): nulidad absoluta de los artículos 93 a 99 de la llamada \"Ley Especial\" 7, de 23 "
+    },
+    "F322": {
+      "identity": "8219fe2c659dbf9fd261",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/15738-1985 art. 2 sin nodo articulo 98 (contexto de norma externa, tabla o reglamento embebido): nulidad absoluta de los artículos 93 a 99 de la llamada \"Ley Especial\" 7, de 23 "
+    },
+    "F323": {
+      "identity": "bb62d56693303e95b3eb",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/15738-1985 art. 2 sin nodo articulo 99 (contexto de norma externa, tabla o reglamento embebido): nulidad absoluta de los artículos 93 a 99 de la llamada \"Ley Especial\" 7, de 23 "
+    },
+    "F324": {
+      "identity": "f5f89e2161867b8d514c",
+      "category": "source_artifact",
+      "note": "Norma destino leyes/15757-1985 tiene menos artículos en IMPO que el citado (39); posible anexo o texto consolidado/derogado."
+    },
+    "F325": {
+      "identity": "e8e1d757bf98243e4f9f",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina a división homónima (capitulo I) en constitucion/1967-1967 sin contenedor explícito en la cláusula."
+    },
+    "F326": {
+      "identity": "c8bae952f67cd7bc53fb",
+      "category": "extraction_fp",
+      "note": "\"decreto-ley 14.219 ... sus artículos 16 a 19 y 63\"."
+    },
+    "F327": {
+      "identity": "ae07c1500e994eac92f8",
+      "category": "source_artifact",
+      "note": "Norma destino decretos/104-1968 tiene menos artículos en IMPO que el citado (23); posible anexo o texto consolidado/derogado."
+    },
+    "F328": {
+      "identity": "0245eac5463adaad0b3a",
+      "category": "ambiguous_valid",
+      "note": "Ley 15.903 art. 586 -> 'Sección 2 \"De los Contratos del Estado\"' (multiple Sección II exist)"
+    },
+    "F329": {
+      "identity": "e7a82723823d35d09c02",
+      "category": "source_artifact",
+      "note": "Norma destino decretos-ley/14666-1977 tiene menos artículos en IMPO que el citado (74); posible anexo o texto consolidado/derogado."
+    },
+    "F330": {
+      "identity": "586283fcb04a5508535c",
+      "category": "source_artifact",
+      "note": "Norma destino decretos-ley/14666-1977 tiene menos artículos en IMPO que el citado (75); posible anexo o texto consolidado/derogado."
+    },
+    "F331": {
+      "identity": "997ce7a9e57d58da4555",
+      "category": "source_artifact",
+      "note": "Norma destino decretos-ley/14666-1977 tiene menos artículos en IMPO que el citado (76); posible anexo o texto consolidado/derogado."
+    },
+    "F332": {
+      "identity": "e51101cc60a1e597f93d",
+      "category": "ambiguous_valid",
+      "note": "Ley 16.170 art. 659 -> 'Capítulo II, \"Del Control\" del Título III' (multiple Título III/Capítulo II exist)"
+    },
+    "F333": {
+      "identity": "476b282300bc540d9f31",
+      "category": "extraction_fp",
+      "note": "\"artículo 108\" es de la propia Ley 16.226; la ley nombrada después es otra."
+    },
+    "F334": {
+      "identity": "edcedb66b65b5d9df015",
+      "category": "extraction_fp",
+      "note": "Las secciones de la Ley 16.736 existen; contenedor anidado mal resuelto."
+    },
+    "F335": {
+      "identity": "0e6dbd67e993ecdfd8ed",
+      "category": "extraction_fp",
+      "note": "Las secciones de la Ley 16.736 existen; contenedor anidado mal resuelto."
+    },
+    "F336": {
+      "identity": "3ca6191a0cfd990e2425",
+      "category": "extraction_fp",
+      "note": "Ley 17.016 art. 7 -> 'artículo 68 incorporado por la presente ley' (incorporated into Decreto-Ley 14.294, not Ley 17.016)"
+    },
+    "F337": {
+      "identity": "3d5ee9e7b197e4b10b1e",
+      "category": "ambiguous_valid",
+      "note": "Ley 17.060 art. 4 -> Código Penal 'Título IV, excluyendo los Capítulos IV y V' omits Libro II"
+    },
+    "F338": {
+      "identity": "f5d33bc5a3f1a4510043",
+      "category": "ambiguous_valid",
+      "note": "Ley 17.060 art. 4 -> Código Penal 'Título IV, excluyendo los Capítulos IV y V' omits Libro II"
+    },
+    "F339": {
+      "identity": "93a15c6a369a11f0dcd6",
+      "category": "extraction_fp",
+      "note": "La lista de excepciones remite a la Ley 16.072 caps. VI y VII."
+    },
+    "F340": {
+      "identity": "c093a2a9dd8e34610145",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/17519-2002 art. 2 sin nodo articulo 18 (contexto de norma externa, tabla o reglamento embebido): en el inciso quinto del artículo 18, en la redacción dada por el artículo 1º, te"
+    },
+    "F341": {
+      "identity": "2d59a978e3fbcb4a0d0b",
+      "category": "extraction_fp",
+      "note": "Código Tributario Capítulo V Sección I (anidado)."
+    },
+    "F342": {
+      "identity": "767c776979d51bd3e7cf",
+      "category": "extraction_fp",
+      "note": "Ley 17.951 art. 13 -> 'artículos 310 (homicidio)...' of Código Penal (parenthetical crime descriptions intervened)"
+    },
+    "F343": {
+      "identity": "0b9be8671260d2f54ffc",
+      "category": "extraction_fp",
+      "note": "Sección III, Capítulo IV de la Ley 17.556 (anidado)."
+    },
+    "F344": {
+      "identity": "49b23b80e5528a89a775",
+      "category": "extraction_fp",
+      "note": "Art. 70 de la Ley 11.029 (lista \"artículo 70 ... y artículos 73 y 146 de la Ley 11.029\")."
+    },
+    "F345": {
+      "identity": "114cc67cc89a300896dd",
+      "category": "ambiguous_valid",
+      "note": "Capítulo II de la Ley 17.613, arts. 14 a 21: válido."
+    },
+    "F346": {
+      "identity": "afe205579d40d8dc60f2",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 22 (contexto de norma externa, tabla o reglamento embebido): ulos 16 y 19 a 21, en el artículo 22 -a excepción del literal H)-, en los artícu"
+    },
+    "F347": {
+      "identity": "05cb823a4fe6fb6dc4f2",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 44 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F348": {
+      "identity": "03960278dfb7d81744a3",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 45 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F349": {
+      "identity": "c9473d87dca0f4422e8e",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 46 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F350": {
+      "identity": "37b9a075aa82481cf2dc",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 47 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F351": {
+      "identity": "868d5362d61a985e7bfd",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 48 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F352": {
+      "identity": "c91d2d9ec48d76c0e583",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 49 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F353": {
+      "identity": "f82b589260005cac837a",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 50 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F354": {
+      "identity": "9eebe94bcc8159606b7c",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 51 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F355": {
+      "identity": "64558ff819ec21ee4571",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 52 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F356": {
+      "identity": "a46b2af0be0db48afb7b",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 53 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F357": {
+      "identity": "e65e724c7de2eb042cfe",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 54 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F358": {
+      "identity": "79a8d547008492503b5b",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 55 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F359": {
+      "identity": "132f766cbc44fed3fe57",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 56 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F360": {
+      "identity": "f188b743beca47ad5e8c",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 57 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F361": {
+      "identity": "51a39bccc79cd76b0c91",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 58 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F362": {
+      "identity": "f40f8a4e234ab4484174",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 59 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F363": {
+      "identity": "167abab8a90aa152b3b3",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 60 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F364": {
+      "identity": "1821f343864a772b57b0",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 61 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F365": {
+      "identity": "797a1b7740d40da32d14",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 62 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F366": {
+      "identity": "3d82b65beb82622e07d8",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 63 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F367": {
+      "identity": "42cdbbfe0921141a84e5",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 64 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F368": {
+      "identity": "ff2e0b5dca406c511536",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 65 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F369": {
+      "identity": "5a3484500039d28c42b4",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 66 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F370": {
+      "identity": "cd090099b0101a30e708",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 67 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F371": {
+      "identity": "9b2affe6c5b050052925",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 68 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F372": {
+      "identity": "43168bcb5fb5fbbab433",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 69 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F373": {
+      "identity": "c1a4b435a3b7a9672cc5",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 73 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F374": {
+      "identity": "c47561161d8579f2c5c3",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 74 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F375": {
+      "identity": "9b85f68997a4bde14bce",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 75 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F376": {
+      "identity": "5044011865da11fdabcc",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 77 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F377": {
+      "identity": "a0ed705e3a2ad73094bc",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 81 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F378": {
+      "identity": "18c915037ffc487dea50",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18440-2008 art. 3 sin nodo articulo 82 (contexto de norma externa, tabla o reglamento embebido): del artículo 43, en los artículos 44 a 69, 73 a 75, 77, 81, 82 -a excepción del "
+    },
+    "F379": {
+      "identity": "c6ab5dbdbe6cd97c6526",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18731-2011 art. 23 sin nodo articulo 41 (contexto de norma externa, tabla o reglamento embebido): re el inciso segundo del artículo 41 del Dreceto-Ley N° 14.407, de 22 de julio d"
+    },
+    "F380": {
+      "identity": "161464ed85f810f66790",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/18771-2011 art. 9 sin nodo articulo 114 (contexto de norma externa, tabla o reglamento embebido): de lo establecido en el artículo 114 del \"TOCAF 1996\"."
+    },
+    "F381": {
+      "identity": "8576b6b34c0824ffd6ec",
+      "category": "extraction_fp",
+      "note": "\"citado artículo 91\" = Código Tributario."
+    },
+    "F382": {
+      "identity": "1f10a740318463ac3442",
+      "category": "extraction_fp",
+      "note": "\"citado artículo 68\": anafórica a la ley nombrada antes."
+    },
+    "F383": {
+      "identity": "b519ccd755fab80a4732",
+      "category": "genuine_missing",
+      "note": "Ley 18.996 art. 33 -> 'Sección II del Capítulo III de la Ley N° 18.172' (inverted hierarchy; Ley 18.172 has Capítulo III of Sección II)"
+    },
+    "F384": {
+      "identity": "bdda603c1ed1d138aedd",
+      "category": "ambiguous_valid",
+      "note": "Capítulo I de la Ley 19.121: válido."
+    },
+    "F385": {
+      "identity": "fa9fd31ac754115a80db",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 146 -> 'artículo 310 (Homicidio)' of Código Penal across semicolon-separated crime titles"
+    },
+    "F386": {
+      "identity": "78fe3888368c70ca3304",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 166 -> external 'Estatuto del Personal Militar' Capítulo I"
+    },
+    "F387": {
+      "identity": "df18df120363c4d2f5ba",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 166 -> external 'Estatuto del Personal Militar' Capítulo II"
+    },
+    "F388": {
+      "identity": "850529702a45cc0e0eb4",
+      "category": "extraction_fp",
+      "note": "Ley 19.775 art. 166 -> external 'Estatuto del Personal Militar' Sección 3"
+    },
+    "F389": {
+      "identity": "4dd68f4eeb8b95fc3108",
+      "category": "extraction_fp",
+      "note": "Capítulo I Sección III de la Ley 16.060 (anidado)."
+    },
+    "F390": {
+      "identity": "07fd9890830d2a39cf08",
+      "category": "extraction_fp",
+      "note": "Art. 44 de la Ley 18.362 nombrada en la misma frase."
+    },
+    "F391": {
+      "identity": "146a83d5a252ed87516a",
+      "category": "genuine_missing",
+      "note": "Ley 19.889 (LUC) art. 183 -> 'Capítulo XIX del Título VIII de la Ley N° 18.437'; Ley 18.437 only has Títulos I–V and Capítulo XIX is under Título III"
+    },
+    "F392": {
+      "identity": "b12c17b2c3662ffc89ca",
+      "category": "genuine_missing",
+      "note": "Ley 20.130 art. 10 -> 'Sección IV del Capítulo IV del Título VII'; Capítulo IV has only Secciones I–III (IV–V are in Capítulo III)"
+    },
+    "F393": {
+      "identity": "4829c5b626ab86a251d7",
+      "category": "genuine_missing",
+      "note": "Ley 20.130 art. 10 -> 'Sección V del Capítulo IV del Título VII'; Capítulo IV has only Secciones I–III (IV–V are in Capítulo III)"
+    },
+    "F394": {
+      "identity": "55946e41e5e90ad9b09e",
+      "category": "extraction_fp",
+      "note": "\"Capítulo II del Título VII\" es de la propia Ley 20.130."
+    },
+    "F395": {
+      "identity": "06273aba68ba27bdfa6f",
+      "category": "genuine_missing",
+      "note": "La Ley 16.713 no tiene Sección III (se divide en títulos); error del texto fuente."
+    },
+    "F396": {
+      "identity": "07912bc36736e3e6dfba",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/20410-2025 art. 2: o primero del mencionado artículo 58, se le aplicará una baja de 9,7561 % (nueve"
+    },
+    "F397": {
+      "identity": "89208d3f8338966da000",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/20410-2025 art. 16: revisto en el mencionado artículo 63 conservarán la bonificación en todos sus té"
+    },
+    "F398": {
+      "identity": "6a4d78face8882a55b4b",
+      "category": "extraction_fp",
+      "note": "Artículo citado dentro de texto entrecomillado que se agrega a otra ley."
+    },
+    "F399": {
+      "identity": "f5a17ed876b075bdd2eb",
+      "category": "extraction_fp",
+      "note": "Artículo citado dentro de texto entrecomillado que se agrega a otra ley."
+    },
+    "F400": {
+      "identity": "46fc64f3de6355f742ec",
+      "category": "extraction_fp",
+      "note": "Ley 20.531 art. 106 agrega el art. 365 BIS al Código Penal (\"Agrégase ... el artículo 365 BIS\"); es la cláusula que lo crea, no una remisión. La copia del Código Penal aún no lo incluye."
+    },
+    "F401": {
+      "identity": "5595e4987a8711cd6862",
+      "category": "ambiguous_valid",
+      "note": "Cita genuina al Capítulo IV (De las faltas contra la integridad física) del Libro III del Código Penal; sin Libro explícito resulta homónimo."
+    },
+    "F402": {
+      "identity": "a065a6548780268b52e1",
+      "category": "extraction_fp",
+      "note": "Ley 5.392 art. 5 -> 'artículo 1545' of Código de Comercio Libro IV amended by Ley 5.392"
+    },
+    "F403": {
+      "identity": "4cede558f10926d2c452",
+      "category": "genuine_missing",
+      "note": "Ley 5.392 art. 1 -> 'Sección I del Libro IV del Código de Comercio' (Libro IV wholly repealed and Sección I removed)"
+    },
+    "F404": {
+      "identity": "8bbd449f0726db6eee3b",
+      "category": "genuine_missing",
+      "note": "Ley 5.392 art. 6 -> 'Sección Segunda del Libro IV del Código de Comercio' (Libro IV wholly repealed and Sección II removed)"
+    },
+    "F405": {
+      "identity": "a7294da07ee583bb4909",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 33 (contexto de norma externa, tabla o reglamento embebido): o, a que se refieren los artículos 33, 34, 35, 36 y 37, en cuanto a cada caso se"
+    },
+    "F406": {
+      "identity": "9cdebb0fc560e251e6ea",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 34 (contexto de norma externa, tabla o reglamento embebido): o, a que se refieren los artículos 33, 34, 35, 36 y 37, en cuanto a cada caso se"
+    },
+    "F407": {
+      "identity": "85122dc673f6f0955152",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 35 (contexto de norma externa, tabla o reglamento embebido): o, a que se refieren los artículos 33, 34, 35, 36 y 37, en cuanto a cada caso se"
+    },
+    "F408": {
+      "identity": "5bc9aa7a32c2f3071fdd",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 36 (contexto de norma externa, tabla o reglamento embebido): o, a que se refieren los artículos 33, 34, 35, 36 y 37, en cuanto a cada caso se"
+    },
+    "F409": {
+      "identity": "7ef126742e05bab9e8d2",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 37 (contexto de norma externa, tabla o reglamento embebido): o, a que se refieren los artículos 33, 34, 35, 36 y 37, en cuanto a cada caso se"
+    },
+    "F410": {
+      "identity": "1be96faa09084e700230",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 38 (contexto de norma externa, tabla o reglamento embebido): ctiva institución, y los artículos 38, 39, 40, 41, 42, 43, 44, 45, 46 y 47. Las "
+    },
+    "F411": {
+      "identity": "fc985c37c4fa18abfcee",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 39 (contexto de norma externa, tabla o reglamento embebido): ctiva institución, y los artículos 38, 39, 40, 41, 42, 43, 44, 45, 46 y 47. Las "
+    },
+    "F412": {
+      "identity": "b8a7ba23d7e1155eb152",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 40 (contexto de norma externa, tabla o reglamento embebido): ctiva institución, y los artículos 38, 39, 40, 41, 42, 43, 44, 45, 46 y 47. Las "
+    },
+    "F413": {
+      "identity": "6c34bc22788bdc4c89f1",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 41 (contexto de norma externa, tabla o reglamento embebido): ctiva institución, y los artículos 38, 39, 40, 41, 42, 43, 44, 45, 46 y 47. Las "
+    },
+    "F414": {
+      "identity": "da3703c65957973bfe52",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 42 (contexto de norma externa, tabla o reglamento embebido): ctiva institución, y los artículos 38, 39, 40, 41, 42, 43, 44, 45, 46 y 47. Las "
+    },
+    "F415": {
+      "identity": "f8a373b92d9ffd1e869d",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 43 (contexto de norma externa, tabla o reglamento embebido): ctiva institución, y los artículos 38, 39, 40, 41, 42, 43, 44, 45, 46 y 47. Las "
+    },
+    "F416": {
+      "identity": "792979faed0882d6082d",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 44 (contexto de norma externa, tabla o reglamento embebido): ctiva institución, y los artículos 38, 39, 40, 41, 42, 43, 44, 45, 46 y 47. Las "
+    },
+    "F417": {
+      "identity": "22247488b0fc2ef1fe06",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 45 (contexto de norma externa, tabla o reglamento embebido): ctiva institución, y los artículos 38, 39, 40, 41, 42, 43, 44, 45, 46 y 47. Las "
+    },
+    "F418": {
+      "identity": "190887de22600c9712c5",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 46 (contexto de norma externa, tabla o reglamento embebido): ctiva institución, y los artículos 38, 39, 40, 41, 42, 43, 44, 45, 46 y 47. Las "
+    },
+    "F419": {
+      "identity": "e9a11afe975db9ebce72",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/5495-1916 art. 21 sin nodo articulo 47 (contexto de norma externa, tabla o reglamento embebido): ctiva institución, y los artículos 38, 39, 40, 41, 42, 43, 44, 45, 46 y 47. Las "
+    },
+    "F420": {
+      "identity": "1eabe350408f62025fc4",
+      "category": "source_artifact",
+      "note": "Ley 7.690: encabezados invertidos en IMPO."
+    },
+    "F421": {
+      "identity": "814d349f54eeeaa2efc2",
+      "category": "source_artifact",
+      "note": "Errata tipográfica en el texto IMPO de la Ley 7.690 art. 134 (\"artículo 1924\", año de la ley, en lugar del artículo de delitos electorales)."
+    },
+    "F422": {
+      "identity": "4161b63387b518290794",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/7978-1926 art. 8: Interprétase el artículo 79, letra B) de la ley de Registro Cívico Nacio"
+    },
+    "F423": {
+      "identity": "0ea615d8f857fcc71722",
+      "category": "extraction_fp",
+      "note": "Referencia externa, anafórica o arancelaria atribuida como interna en leyes/8153-1927 art. 21: azo a que se refriere el artículo 842 del Código de Procedimiento se computará d"
+    },
+    "F424": {
+      "identity": "27a81051d9d1498e74ef",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8153-1927 art. 29 sin nodo articulo 2040 (contexto de norma externa, tabla o reglamento embebido): ucará a los quince años. Artículo 2040. El marido, con el consentimiento de la m"
+    },
+    "F425": {
+      "identity": "15d092f1a85e7ac58516",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8153-1927 art. 29 sin nodo articulo 1782 (contexto de norma externa, tabla o reglamento embebido): azo máximo fijado por el artículo 1782. Si la mujer estuviera imposibilitada de "
+    },
+    "F426": {
+      "identity": "3a66bdcaeb2d2cdc1a31",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8153-1927 art. 29 sin nodo articulo 2037 (contexto de norma externa, tabla o reglamento embebido): sto en el inciso 2.° del artículo 2037.\""
+    },
+    "F427": {
+      "identity": "c9e16045cd8d6dd3b7d6",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 71 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F428": {
+      "identity": "7fa8b3e4bf7e9eef0d64",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 72 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F429": {
+      "identity": "8fd7f73b2cb0edbb0e62",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 74 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F430": {
+      "identity": "b5cfbd505b1b1b79612e",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 83 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F431": {
+      "identity": "0ccda478a5b9f6aa9825",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 84 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F432": {
+      "identity": "fdf86acbdabb965946c2",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 94 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F433": {
+      "identity": "fb3c156bfad972d0fe60",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 107 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F434": {
+      "identity": "ff79ba27f29c9a03ad4f",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 108 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F435": {
+      "identity": "20a1d3d5937a20a08466",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 109 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F436": {
+      "identity": "3531738e3a9288340f53",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 111 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F437": {
+      "identity": "57c607d72b7e5955ae99",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 115 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F438": {
+      "identity": "37027579397e697237c3",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 130 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F439": {
+      "identity": "7212aceea32c4b311ac8",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 140 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F440": {
+      "identity": "513e9260bcbe7f90bd7c",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8312-1928 art. 27 sin nodo articulo 143 (contexto de norma externa, tabla o reglamento embebido): En los artículos 15, 16, 17, 18, 19, 20, 21, 71, 72, 74, 83, 84, 94, 107, 108, 1"
+    },
+    "F441": {
+      "identity": "6911c1cedd95d95e6e1d",
+      "category": "source_artifact",
+      "note": "Norma destino codigo-penal/9155-1933 tiene menos artículos en IMPO que el citado (382); posible anexo o texto consolidado/derogado."
+    },
+    "F442": {
+      "identity": "16256b2cdeb7a84b7740",
+      "category": "source_artifact",
+      "note": "Norma destino codigo-penal/9155-1933 tiene menos artículos en IMPO que el citado (395); posible anexo o texto consolidado/derogado."
+    },
+    "F443": {
+      "identity": "b14e9591ae405a7fa25f",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/8912-1932 art. 3 sin nodo articulo 91 (contexto de norma externa, tabla o reglamento embebido): ción a que se refiere el artículo 91, pero indicándose en su exterior la causa d"
+    },
+    "F444": {
+      "identity": "202891dc5fd0ca7ed83a",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9038-1933 art. 14 sin nodo articulo 198 (contexto de norma externa, tabla o reglamento embebido): en la siguiente forma: \"Artículo 198. Siempre que las Juntas Electorales dejaran"
+    },
+    "F445": {
+      "identity": "122f42249e35f6a05d29",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9318-1934 art. 18 sin nodo articulo 198 (contexto de norma externa, tabla o reglamento embebido): en la siguiente forma: \"Artículo 198. Siempre que las Juntas Electorales dejaran"
+    },
+    "F446": {
+      "identity": "dee5ba7257ebaeba41ea",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9461-1935 art. 89 sin nodo capitulo I (contexto de norma externa, tabla o reglamento embebido): anillas que integran los capítulos I, II, III, IV y V del Presupuesto de Sueldos"
+    },
+    "F447": {
+      "identity": "a0d188fef23381b46a32",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9461-1935 art. 89 sin nodo capitulo II (contexto de norma externa, tabla o reglamento embebido): anillas que integran los capítulos I, II, III, IV y V del Presupuesto de Sueldos"
+    },
+    "F448": {
+      "identity": "b8b48ddf3992fd65f452",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9461-1935 art. 89 sin nodo capitulo III (contexto de norma externa, tabla o reglamento embebido): anillas que integran los capítulos I, II, III, IV y V del Presupuesto de Sueldos"
+    },
+    "F449": {
+      "identity": "7fb85f626805ce74e3ab",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9461-1935 art. 89 sin nodo capitulo IV (contexto de norma externa, tabla o reglamento embebido): anillas que integran los capítulos I, II, III, IV y V del Presupuesto de Sueldos"
+    },
+    "F450": {
+      "identity": "71c0dd9b63554c5240e2",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9461-1935 art. 89 sin nodo capitulo V (contexto de norma externa, tabla o reglamento embebido): anillas que integran los capítulos I, II, III, IV y V del Presupuesto de Sueldos"
+    },
+    "F451": {
+      "identity": "49e222789d2d5bf5a87a",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9526-1935 art. 8 sin nodo articulo 250 (contexto de norma externa, tabla o reglamento embebido): Asamblea de Productores (artículo 250). La Junta deberá constituirse de inmediat"
+    },
+    "F452": {
+      "identity": "edfca9f08bb847371bcc",
+      "category": "ambiguous_valid",
+      "note": "Contenedor repetido en la norma destino; la cita es válida pero ambigua."
+    },
+    "F453": {
+      "identity": "7ece9df3ec6d38ad98a8",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9784-1938 art. 7 sin nodo articulo 75 (contexto de norma externa, tabla o reglamento embebido): que él deberá someterse (artículos 75 y 33), se harán efectivos a los 15 días de"
+    },
+    "F454": {
+      "identity": "1606e3f8e2b89549c2d4",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9784-1938 art. 7 sin nodo articulo 33 (contexto de norma externa, tabla o reglamento embebido): que él deberá someterse (artículos 75 y 33), se harán efectivos a los 15 días de"
+    },
+    "F455": {
+      "identity": "6ca9f8510ba551411820",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9791-1938 art. 2 sin nodo capitulo I (contexto de norma externa, tabla o reglamento embebido): los siguientes ingresos: CAPITULO I A 1 - Impuestos directos ..................."
+    },
+    "F456": {
+      "identity": "80742a707844bd5703b5",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9791-1938 art. 2 sin nodo capitulo II (contexto de norma externa, tabla o reglamento embebido): 1.308.33 $ 69.687.364.72 CAPITULO II B 1 - Rentas de Correos ..................."
+    },
+    "F457": {
+      "identity": "6f1fbe21507a30b2eb51",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9791-1938 art. 2 sin nodo capitulo III (contexto de norma externa, tabla o reglamento embebido): 3.398.95 $ 85.620.763.67 CAPITULO III C 1 - Fondo de Obras Públicas ............"
+    },
+    "F458": {
+      "identity": "7e565865fc36bfc8f00e",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9945-1940 art. 4 sin nodo articulo 64 (contexto de norma externa, tabla o reglamento embebido): os las disposiciones del artículo 64. (*)"
+    },
+    "F459": {
+      "identity": "02128db2906d54bc6abd",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9945-1940 art. 10 sin nodo articulo 119 (contexto de norma externa, tabla o reglamento embebido): Los artículos 119, 120, 121 y 122 de esta ley regirán para todos los servicios"
+    },
+    "F460": {
+      "identity": "7703beee0dae2af941f8",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9945-1940 art. 10 sin nodo articulo 120 (contexto de norma externa, tabla o reglamento embebido): Los artículos 119, 120, 121 y 122 de esta ley regirán para todos los servicios"
+    },
+    "F461": {
+      "identity": "8cc0ce0c808956912616",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9945-1940 art. 10 sin nodo articulo 121 (contexto de norma externa, tabla o reglamento embebido): Los artículos 119, 120, 121 y 122 de esta ley regirán para todos los servicios"
+    },
+    "F462": {
+      "identity": "0011c7771a0666dfc39c",
+      "category": "extraction_fp",
+      "note": "Cita atribuida como interna en leyes/9945-1940 art. 10 sin nodo articulo 122 (contexto de norma externa, tabla o reglamento embebido): Los artículos 119, 120, 121 y 122 de esta ley regirán para todos los servicios"
+    },
+    "F463": {
+      "identity": "15a1393eb6c6945e54c3",
+      "category": "source_artifact",
+      "note": "TOCAF art. 44 -> 'artículos 482 y 486 de esta ley' (un-renumbered Ley 15.903 reference retained in consolidated TOCAF)"
+    },
+    "F464": {
+      "identity": "ce650d9896a6845df4b3",
+      "category": "source_artifact",
+      "note": "TOCAF art. 44 -> 'artículos 482 y 486 de esta ley' (un-renumbered Ley 15.903 reference retained in consolidated TOCAF)"
+    },
+    "F465": {
+      "identity": "6572fdd700cf63cde2f8",
+      "category": "source_artifact",
+      "note": "TOCAF art. 65 -> 'artículo 505 de la presente ley (artículo 66 del TOCAF)' (un-renumbered Ley 15.903 reference retained in TOCAF)"
+    },
+    "F466": {
+      "identity": "297d9df2bfeca2f4669f",
+      "category": "source_artifact",
+      "note": "TOCAF art. 123 -> 'artículo 482 de esta ley' (un-renumbered Ley 15.903 reference retained in consolidated TOCAF)"
+    }
+  }
+}
