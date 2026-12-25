@@ -5,6 +5,8 @@
 
 UyLaw takes **4,807 Uruguayan norms** (the Constitution, the codes, laws, decree-laws and 3,210 decrees) from **IMPO** open data and uses a mathematical checker to test whether the citations between them point to articles that exist and are in force.
 
+Explore this corpus online at [LeyAbierta.uy](https://leyabierta.uy/). You can search Uruguayan legislation, check citations in a text, explore links between laws and run constitutional calculators.
+
 > [!IMPORTANT]
 > **This is not an official publication of Uruguayan law and not legal advice.** It is an independent project. For the authoritative text, see [impo.com.uy](https://www.impo.com.uy).
 

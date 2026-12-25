@@ -5,6 +5,8 @@
 
 UyLaw toma **4.807 normas uruguayas** (la Constitución, los códigos, leyes, decretos-ley y 3.210 decretos) de los datos abiertos de **IMPO** y comprueba con un verificador matemático si las citas entre ellas apuntan a artículos que existen y están vigentes.
 
+En [LeyAbierta.uy](https://leyabierta.uy/) podés consultar este corpus en línea, buscar normas uruguayas, verificar las citas de un texto, explorar las relaciones entre normas y probar las calculadoras constitucionales.
+
 > [!IMPORTANT]
 > **No es una publicación oficial del derecho uruguayo ni asesoramiento jurídico.** Es un proyecto independiente. Para el texto con valor oficial, consultá [impo.com.uy](https://www.impo.com.uy).
 
